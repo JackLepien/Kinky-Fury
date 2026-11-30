@@ -1,4 +1,19 @@
 Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 06:09:49 2026 -0600
+
+    Added Character Art, Camera Follow
+
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 05:00:19 2026 -0600
+
+    Added New Damage System
+
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 03:53:08 2026 -0600
+
+    Updated gitlog, transcripts
+
+Author: Jack Lepien <jacklepien@gmail.com>
 Date:   Mon Nov 30 03:47:52 2026 -0600
 
     Added Character Controller, Whip Drawing Menu, Whip Loadout System
