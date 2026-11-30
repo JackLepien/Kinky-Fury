@@ -85,13 +85,7 @@ namespace KinkedFury.Whip
         private void Reprocess()
         {
             if (accumulator == null) return;
-            // Simplify removes hand jitter and keeps the real corners; the spline then rounds them into a smooth path.
-            var processors = new List<IStrokeProcessor>
-            {
-                new SimplifyProcessor(simplifyTolerance),
-                new SplineProcessor(splineSamplesPerSegment),
-            };
-            processed = StrokePipeline.Run(accumulator.Points, processors);
+            processed = WhipStrokeProcessing.Process(accumulator.Points, simplifyTolerance, splineSamplesPerSegment);
             stats = WhipStatCalculator.Calculate(processed, tuning);
             SetLine(processedLine, processed);
         }

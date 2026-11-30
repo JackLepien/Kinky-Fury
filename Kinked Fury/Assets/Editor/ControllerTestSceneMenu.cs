@@ -1,5 +1,6 @@
 using System.IO;
 using KinkedFury.Controller;
+using KinkedFury.Whip;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -8,9 +9,10 @@ using UnityEngine.SceneManagement;
 namespace KinkedFury.EditorTools
 {
     /// <summary>
-    /// Builds Assets/Scenes/ControllerTest.unity: a floor, a few obstacles of rising height, walls at both
-    /// ends, and the controllable placeholder player. Re-running rebuilds the scene from scratch, so the
-    /// scene is a generated test fixture: tune the controller on the player's Inspector, not the layout.
+    /// Sets up Assets/Scenes/ControllerTest.unity: a floor, a few obstacles of rising height, walls at both
+    /// ends, the controllable placeholder player, and the whip (loadout, attack, drawing menu, test dummy).
+    /// If the scene already exists it is opened and only missing pieces are added, so values tuned in the
+    /// Inspector (jump height, gravity, ...) survive a re-run. Delete the scene file to rebuild the layout.
     /// </summary>
     public static class ControllerTestSceneMenu
     {
@@ -20,7 +22,26 @@ namespace KinkedFury.EditorTools
         [MenuItem("Kinked Fury/Create or Update Controller Test Scene")]
         public static void CreateOrUpdate()
         {
-            Scene scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
+            Scene scene;
+            if (File.Exists(ScenePath))
+            {
+                scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+            }
+            else
+            {
+                scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
+                BuildLevel();
+            }
+
+            EnsureWhip();
+
+            Directory.CreateDirectory(Path.GetDirectoryName(ScenePath));
+            EditorSceneManager.SaveScene(scene, ScenePath);
+            Debug.Log("Controller test scene saved to " + ScenePath);
+        }
+
+        private static void BuildLevel()
+        {
             PlaceholderSprites.EnsureAll();
             Sprite square = PlaceholderSprites.Square;
 
@@ -40,10 +61,67 @@ namespace KinkedFury.EditorTools
             Obstacle("Obstacle 4 (too tall)", 15f, 4f, square);
 
             CreatePlayer(square);
+        }
 
-            Directory.CreateDirectory(Path.GetDirectoryName(ScenePath));
-            EditorSceneManager.SaveScene(scene, ScenePath);
-            Debug.Log("Controller test scene saved to " + ScenePath);
+        /// <summary>Adds whatever whip pieces the open scene is missing. Existing pieces are left untouched.</summary>
+        private static void EnsureWhip()
+        {
+            PlayerController player = Object.FindFirstObjectByType<PlayerController>();
+            if (player == null)
+            {
+                Debug.LogError("No PlayerController in the scene; cannot add the whip.");
+                return;
+            }
+            GameObject playerObject = player.gameObject;
+
+            // Hand: just outside the player's right edge, a bit above centre (same spot the whip test scene uses).
+            Transform hand = playerObject.transform.Find("Hand");
+            if (hand == null)
+            {
+                hand = new GameObject("Hand").transform;
+                hand.SetParent(playerObject.transform, false);
+                hand.localPosition = new Vector3(0.55f, 0.1f, 0f);
+            }
+
+            WhipLoadoutHolder holder = Object.FindFirstObjectByType<WhipLoadoutHolder>();
+            if (holder == null) holder = new GameObject("Whip Loadout").AddComponent<WhipLoadoutHolder>();
+
+            WhipAttack attack = playerObject.GetComponent<WhipAttack>();
+            if (attack == null) attack = playerObject.AddComponent<WhipAttack>();
+            SetReference(attack, "hand", hand);
+            SetReference(attack, "loadoutSource", holder);
+
+            WhipDrawingMenu menu = Object.FindFirstObjectByType<WhipDrawingMenu>();
+            if (menu == null) menu = new GameObject("Whip Drawing Menu").AddComponent<WhipDrawingMenu>();
+            SetReference(menu, "loadoutHolder", holder);
+            SetReference(menu, "playerVisual", playerObject.GetComponent<SpriteRenderer>());
+            SetReference(menu, "hand", hand);
+            var menuObject = new SerializedObject(menu);
+            SerializedProperty disabled = menuObject.FindProperty("disableWhileOpen");
+            disabled.arraySize = 2;
+            disabled.GetArrayElementAtIndex(0).objectReferenceValue = player;
+            disabled.GetArrayElementAtIndex(1).objectReferenceValue = attack;
+            menuObject.ApplyModifiedPropertiesWithoutUndo();
+
+            // A target for the whip: 6 units right of the player's start, within the 12-unit whip cap.
+            if (Object.FindFirstObjectByType<TestDummy>() == null)
+            {
+                var dummy = new GameObject("Test Dummy");
+                dummy.transform.position = new Vector3(-10f, 1.5f, 0f); // feet on the floor (dummy is 3 tall)
+                dummy.transform.localScale = new Vector3(1.5f, 3f, 1f);
+                var renderer = dummy.AddComponent<SpriteRenderer>();
+                renderer.sprite = PlaceholderSprites.Square;
+                renderer.color = new Color(0.55f, 0.15f, 0.2f);
+                dummy.AddComponent<BoxCollider2D>();
+                dummy.AddComponent<TestDummy>();
+            }
+        }
+
+        private static void SetReference(Object target, string propertyName, Object value)
+        {
+            var serialized = new SerializedObject(target);
+            serialized.FindProperty(propertyName).objectReferenceValue = value;
+            serialized.ApplyModifiedPropertiesWithoutUndo();
         }
 
         private static void ConfigureCamera()

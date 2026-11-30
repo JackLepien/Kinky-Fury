@@ -1,5 +1,6 @@
 ﻿<Solution>
   <Project Path="KinkedFury.Runtime.csproj" />
+  <Project Path="KinkedFury.Tests.PlayMode.csproj" />
   <Project Path="KinkedFury.Tests.EditMode.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>

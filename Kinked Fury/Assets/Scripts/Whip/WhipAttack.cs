@@ -8,13 +8,17 @@ namespace KinkedFury.Whip
     /// Plays the most recently drawn whip shape out from the player's hand: the whip sweeps out to its tip,
     /// holds briefly, then retracts (each motion shaped by an Inspector curve). Hits are found by testing a chain of overlapping circles along the visible
     /// part of the whip each frame, so spirals and tight bends register as reliably as straight lines.
-    /// Placeholder controls: F or right mouse button swings. Facing comes from a PlayerMover on the same object
-    /// if there is one; otherwise A/D (or arrow keys) just set facing.
+    /// Controls: with a Loadout Source, J/K/L each swing their own slot (the press selects the slot and swings it).
+    /// Without one (the prototype whip scene), F or right mouse swings the tester's drawing. Facing comes from a
+    /// PlayerMover on the same object if there is one; otherwise A/D (or arrow keys) just set facing.
     /// </summary>
     public class WhipAttack : MonoBehaviour
     {
         [Header("References")]
+        [Tooltip("Prototype source: swings the tester's latest drawing. Ignored when a Loadout Source is set.")]
         [SerializeField] private WhipDrawingTester shapeSource;
+        [Tooltip("Swings the loadout slots: J/K/L each swing their own slot. Takes priority over Shape Source.")]
+        [SerializeField] private WhipLoadoutHolder loadoutSource;
         [Tooltip("The whip's first point is anchored here.")]
         [SerializeField] private Transform hand;
         [SerializeField] private LayerMask targetLayers = ~0;
@@ -70,8 +74,11 @@ namespace KinkedFury.Whip
             line.positionCount = 0;
 
             if (hand == null) Debug.LogError("WhipAttack needs a hand Transform.", this);
-            if (shapeSource == null) Debug.LogError("WhipAttack needs a WhipDrawingTester to take shapes from.", this);
+            if (shapeSource == null && loadoutSource == null) Debug.LogError("WhipAttack needs a Loadout Source or a WhipDrawingTester to take shapes from.", this);
         }
+
+        /// <summary>True from the moment a swing starts until the whip has fully retracted.</summary>
+        public bool IsSwinging => swinging;
 
         private void Update()
         {
@@ -92,15 +99,36 @@ namespace KinkedFury.Whip
                 if (keyboard.dKey.wasPressedThisFrame || keyboard.rightArrowKey.wasPressedThisFrame) facing = 1;
             }
 
+            if (swinging) return; // one swing at a time; presses during a swing are ignored
+
+            if (loadoutSource != null)
+            {
+                if (keyboard == null) return;
+                for (int slot = 0; slot < WhipLoadout.SlotCount; slot++)
+                {
+                    if (!keyboard[WhipLoadoutHolder.SlotKey(slot)].wasPressedThisFrame) continue;
+                    // Select first so the HUD and the drawing menu follow the slot that was last used.
+                    loadoutSource.Loadout.Select(slot);
+                    StartSwing(); // does nothing if that slot is empty
+                    return;
+                }
+                return;
+            }
+
+            // Prototype whip scene: swing the tester's drawing.
             bool attackPressed = (keyboard != null && keyboard.fKey.wasPressedThisFrame)
                                  || (Mouse.current != null && Mouse.current.rightButton.wasPressedThisFrame);
-            if (attackPressed && !swinging) StartSwing();
+            if (attackPressed) StartSwing();
         }
 
         private void StartSwing()
         {
-            if (hand == null || shapeSource == null) return;
-            if (!shapeSource.TryGetShape(out WhipShape current)) return; // nothing drawn yet
+            if (hand == null) return;
+            WhipShape current = null;
+            bool found = loadoutSource != null
+                ? loadoutSource.TryGetSelectedShape(out current)
+                : shapeSource != null && shapeSource.TryGetShape(out current);
+            if (!found) return; // nothing drawn or saved yet
 
             shape = current;
             swingFacing = facing;
