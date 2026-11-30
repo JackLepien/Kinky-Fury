@@ -1,3 +1,59 @@
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 17:11:14 2026 -0600
+
+    Add Unity AI Assistant custom instructions file
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 17:11:13 2026 -0600
+
+    Fix order-dependent WhipFacingTests failure in full PlayMode runs
+    
+    WhipDrawingMenuSmokeTests built the menu's EventSystem outside
+    InputTestFixture, so its UI input actions bound to the real devices and
+    leaked into the next fixture test, which failed with a "statePtr"
+    ArgumentNullException only when run after it. Run the smoke tests under
+    InputTestFixture like the other menu tests. All 42 PlayMode tests pass.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 16:38:22 2026 -0600
+
+    Stop rise and fall animations flickering between mismatched poses
+    
+    Both atlas rows alternate a knees-tucked pose (frames 0, 2) with a
+    legs-dropped pose (1, 3), so looping all four flickered. Rise now loops
+    the tucked frames and fall the dropped frames, in the ControllerTest
+    scene and in the editor tooling that rebuilds the player.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 16:27:59 2026 -0600
+
+    Add Unity AI Assistant package
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 16:27:59 2026 -0600
+
+    Use standalone idle spritesheet for the player idle animation
+    
+    Re-slice hunter_idle_64px.png into uniform 64x64 cells with a feet pivot
+    and 30 PPU (matching the atlas scale), point the PlayerAnimator idle
+    frames and drawing-menu portrait in ControllerTest at it, and make the
+    editor tools load idle from the new sheet. Other states still use the atlas.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 06:13:43 2026 -0600
+
+    Added Transcripts, Updated GitLog
+
 Author: Jack Lepien <jacklepien@gmail.com>
 Date:   Mon Nov 30 06:09:49 2026 -0600
 
