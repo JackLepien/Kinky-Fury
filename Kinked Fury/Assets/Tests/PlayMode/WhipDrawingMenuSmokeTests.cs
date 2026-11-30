@@ -2,6 +2,7 @@ using System.Reflection;
 using KinkedFury.Whip;
 using NUnit.Framework;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 namespace KinkedFury.Tests
@@ -9,8 +10,11 @@ namespace KinkedFury.Tests
     /// <summary>
     /// Smoke tests for the drawing menu's open/close behaviour. They prove the code-built UI constructs without
     /// errors and that pausing and re-enabling gameplay is symmetric. They do not exercise mouse drawing.
+    /// Runs under InputTestFixture even though it simulates no input: the menu creates an EventSystem whose UI
+    /// input actions would otherwise bind to the real devices, and that state leaked into the next
+    /// InputTestFixture test (WhipFacingTests failed with "statePtr" null, but only in a full run).
     /// </summary>
-    public class WhipDrawingMenuSmokeTests
+    public class WhipDrawingMenuSmokeTests : InputTestFixture
     {
         private GameObject root;
         private WhipDrawingMenu menu;
@@ -18,9 +22,9 @@ namespace KinkedFury.Tests
         private Behaviour gameplay;
         private float originalTimeScale;
 
-        [SetUp]
-        public void SetUp()
+        public override void Setup()
         {
+            base.Setup();
             originalTimeScale = Time.timeScale;
             root = new GameObject("Test Root");
 
@@ -48,13 +52,13 @@ namespace KinkedFury.Tests
             menuObject.SetActive(true);
         }
 
-        [TearDown]
-        public void TearDown()
+        public override void TearDown()
         {
             Time.timeScale = originalTimeScale;
             Object.DestroyImmediate(root);
             var eventSystem = Object.FindFirstObjectByType<UnityEngine.EventSystems.EventSystem>();
             if (eventSystem != null) Object.DestroyImmediate(eventSystem.gameObject);
+            base.TearDown();
         }
 
         private static void Set(object target, string field, object value)
