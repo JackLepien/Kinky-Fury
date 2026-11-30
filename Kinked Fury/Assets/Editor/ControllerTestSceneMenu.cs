@@ -107,7 +107,8 @@ namespace KinkedFury.EditorTools
                 converted = true;
             }
 
-            if (HunterAtlasImporter.LoadRow("idle").Length == 0) HunterAtlasImporter.Slice();
+            if (HunterAtlasImporter.LoadRow("run").Length == 0) HunterAtlasImporter.Slice();
+            if (HunterAtlasImporter.LoadIdle().Length == 0) HunterAtlasImporter.SliceIdle();
 
             Transform visual = root.transform.Find("Visual");
             bool created = visual == null;
@@ -126,7 +127,9 @@ namespace KinkedFury.EditorTools
             var serialized = new SerializedObject(animator);
             foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing" })
             {
-                SetSprites(serialized.FindProperty(row), HunterAtlasImporter.LoadRow(row));
+                // Idle comes from the standalone idle sheet; every other state still comes from the atlas.
+                Sprite[] frames = row == "idle" ? HunterAtlasImporter.LoadIdle() : HunterAtlasImporter.LoadRow(row);
+                SetSprites(serialized.FindProperty(row), frames);
             }
             serialized.ApplyModifiedPropertiesWithoutUndo();
             if (spriteRenderer.sprite == null) spriteRenderer.sprite = animator.IdleSprite;

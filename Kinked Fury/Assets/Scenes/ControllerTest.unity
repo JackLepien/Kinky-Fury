@@ -304,14 +304,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: KinkedFury.Runtime::KinkedFury.Controller.PlayerAnimator
   spriteRenderer: {fileID: 0}
   idle:
-  - {fileID: -7657704359171749092, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -2840118253117068735, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 1172108120313692402, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 8613651854807049810, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 7128024918887519606, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 7093446791360636344, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 1086547853900197835, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -3029384323759987089, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  - {fileID: -6806596880545662756, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: 8475100609589321924, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: 3540414991196242884, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: 7166536549671441458, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: -919158785672817546, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: -7992029011063690317, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: -5528261632852158129, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: 1356201412817139860, guid: 3b17d636468776f418a8986f71df487f, type: 3}
   run:
   - {fileID: -7740355319602620887, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   - {fileID: 4715227228547554067, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
@@ -398,7 +398,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -7657704359171749092, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  m_Sprite: {fileID: -6806596880545662756, guid: 3b17d636468776f418a8986f71df487f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1319,7 +1319,7 @@ MonoBehaviour:
   loadoutHolder: {fileID: 394093669}
   playerVisual: {fileID: 194569344}
   playerRoot: {fileID: 576207238}
-  portrait: {fileID: -7657704359171749092, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  portrait: {fileID: -6806596880545662756, guid: 3b17d636468776f418a8986f71df487f, type: 3}
   hand: {fileID: 479332267}
   disableWhileOpen:
   - {fileID: 576207234}

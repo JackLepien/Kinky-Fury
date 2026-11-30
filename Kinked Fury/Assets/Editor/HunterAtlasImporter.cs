@@ -79,6 +79,72 @@ namespace KinkedFury.EditorTools
             Debug.Log($"Sliced {slices.Count} hunter frames.");
         }
 
+        // Standalone idle sheet: 8 frames of 64x64 in one row. Feet rest 3 px above the bottom of each cell and
+        // the body is centred, so the pivot is (0.5, 3/64). Same pixels-per-unit as the atlas (same art scale).
+        public const string IdlePath = "Assets/Art/hunter_idle_64px.png";
+        public const int IdleCellSize = 64;
+        public const int IdleFrames = 8;
+        private const float IdleFeetFromCellBottom = 3f;
+
+        public static string IdleFrameName(int index) => $"hunter_idle_64px_{index}";
+
+        /// <summary>Slices the standalone idle sheet on a uniform grid (keeping the existing sprite names). Safe to re-run.</summary>
+        [MenuItem("Kinked Fury/Slice Hunter Idle Sheet")]
+        public static void SliceIdle()
+        {
+            var importer = AssetImporter.GetAtPath(IdlePath) as TextureImporter;
+            if (importer == null)
+            {
+                Debug.LogError("Hunter idle sheet not found at " + IdlePath);
+                return;
+            }
+
+            importer.textureType = TextureImporterType.Sprite;
+            importer.spriteImportMode = SpriteImportMode.Multiple;
+            importer.spritePixelsPerUnit = PixelsPerUnit;
+            importer.filterMode = FilterMode.Point;
+            importer.textureCompression = TextureImporterCompression.Uncompressed;
+            importer.mipmapEnabled = false;
+            importer.alphaIsTransparency = true;
+
+            var pivot = new Vector2(0.5f, IdleFeetFromCellBottom / IdleCellSize);
+            var slices = new SpriteMetaData[IdleFrames];
+            for (int i = 0; i < IdleFrames; i++)
+            {
+                slices[i] = new SpriteMetaData
+                {
+                    name = IdleFrameName(i),
+                    rect = new Rect(i * IdleCellSize, 0, IdleCellSize, IdleCellSize),
+                    alignment = (int)SpriteAlignment.Custom,
+                    pivot = pivot,
+                };
+            }
+#pragma warning disable CS0618
+            importer.spritesheet = slices;
+#pragma warning restore CS0618
+            importer.SaveAndReimport();
+            Debug.Log($"Sliced {IdleFrames} idle frames.");
+        }
+
+        /// <summary>The standalone idle frames in order, or an empty array if the sheet is missing or not sliced.</summary>
+        public static Sprite[] LoadIdle()
+        {
+            var frames = new Sprite[IdleFrames];
+            foreach (Object asset in AssetDatabase.LoadAllAssetsAtPath(IdlePath))
+            {
+                if (!(asset is Sprite sprite)) continue;
+                for (int i = 0; i < IdleFrames; i++)
+                {
+                    if (sprite.name == IdleFrameName(i)) frames[i] = sprite;
+                }
+            }
+            foreach (Sprite frame in frames)
+            {
+                if (frame == null) return new Sprite[0];
+            }
+            return frames;
+        }
+
         /// <summary>The frames of one animation row, in order, or an empty array if the atlas has not been sliced.</summary>
         public static Sprite[] LoadRow(string rowName)
         {
