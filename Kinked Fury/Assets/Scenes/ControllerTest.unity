@@ -328,13 +328,9 @@ MonoBehaviour:
   - {fileID: 3337895501142917844, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   rise:
   - {fileID: 6247333722377115613, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -467320243397059909, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   - {fileID: -2096156012531626102, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -8957106344260487742, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   fall:
-  - {fileID: -8122490802201070404, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   - {fileID: -8644003299393397325, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 3538010837786742939, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   - {fileID: 1627040305928612799, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
   landing:
   - {fileID: -3537914756217879452, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}

@@ -128,7 +128,7 @@ namespace KinkedFury.EditorTools
             foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing" })
             {
                 // Idle comes from the standalone idle sheet; every other state still comes from the atlas.
-                Sprite[] frames = row == "idle" ? HunterAtlasImporter.LoadIdle() : HunterAtlasImporter.LoadRow(row);
+                Sprite[] frames = row == "idle" ? HunterAtlasImporter.LoadIdle() : HunterAtlasImporter.LoadAnimation(row);
                 SetSprites(serialized.FindProperty(row), frames);
             }
             serialized.ApplyModifiedPropertiesWithoutUndo();

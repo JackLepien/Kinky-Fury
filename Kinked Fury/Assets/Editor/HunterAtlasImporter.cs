@@ -33,6 +33,29 @@ namespace KinkedFury.EditorTools
 
         public static string FrameName(string row, int index) => $"hunter_{row}_{index}";
 
+        /// <summary>
+        /// Rows whose frames mix two poses that do not loop together, mapped to the frames that do.
+        /// Rise and fall both alternate a knees-tucked pose (0, 2) with a legs-dropped pose (1, 3); looping all
+        /// four flickers between them. Rise keeps the tucked pose (springing up), fall the dropped pose
+        /// (reaching for the ground, which leads into the first landing frame).
+        /// </summary>
+        public static readonly Dictionary<string, int[]> LoopFrames = new Dictionary<string, int[]>
+        {
+            { "rise", new[] { 0, 2 } },
+            { "fall", new[] { 1, 3 } },
+        };
+
+        /// <summary>The frames an animation should play: the whole row, or its <see cref="LoopFrames"/> subset.</summary>
+        public static Sprite[] LoadAnimation(string rowName)
+        {
+            Sprite[] row = LoadRow(rowName);
+            if (row.Length == 0 || !LoopFrames.TryGetValue(rowName, out int[] picks)) return row;
+
+            var frames = new Sprite[picks.Length];
+            for (int i = 0; i < picks.Length; i++) frames[i] = row[picks[i]];
+            return frames;
+        }
+
         /// <summary>Slice rectangle of a frame in texture pixels (origin at the bottom left, as Unity expects).</summary>
         public static Rect FrameRect(int rowIndex, int column)
         {
