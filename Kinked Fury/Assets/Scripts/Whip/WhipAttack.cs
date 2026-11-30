@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using KinkedFury.Controller;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
@@ -11,7 +12,8 @@ namespace KinkedFury.Whip
     /// part of the whip each frame, so spirals and tight bends register as reliably as straight lines.
     /// Controls: with a Loadout Source, J/K/L each swing their own slot (the press selects the slot and swings it).
     /// Without one (the prototype whip scene), F or right mouse swings the tester's drawing. Facing comes from a
-    /// PlayerMover on the same object if there is one; otherwise A/D (or arrow keys) just set facing.
+    /// PlayerMover or PlayerController on the same object if there is one (so the whip faces the way the sprite
+    /// does); otherwise A/D (or arrow keys) just set facing.
     /// </summary>
     public class WhipAttack : MonoBehaviour
     {
@@ -68,6 +70,7 @@ namespace KinkedFury.Whip
         private readonly List<Vector2> bodyPoints = new List<Vector2>();
         private readonly List<Vector2> tipPoints = new List<Vector2>();
         private PlayerMover mover;    // optional; supplies facing when present
+        private PlayerController controller; // optional; supplies facing when present
         private bool swinging;
         private float elapsed;
         private float sweepTime;
@@ -78,6 +81,7 @@ namespace KinkedFury.Whip
         private void Start()
         {
             mover = GetComponent<PlayerMover>();
+            controller = GetComponent<PlayerController>();
             var visual = new GameObject("Whip Visual");
             visual.transform.SetParent(transform, false);
             var sharedMaterial = new Material(Shader.Find("Sprites/Default"));
@@ -117,6 +121,10 @@ namespace KinkedFury.Whip
             if (mover != null)
             {
                 facing = mover.Facing; // the mover owns facing when present
+            }
+            else if (controller != null)
+            {
+                facing = controller.Facing; // so the whip and the sprite always face the same way
             }
             else if (keyboard != null)
             {

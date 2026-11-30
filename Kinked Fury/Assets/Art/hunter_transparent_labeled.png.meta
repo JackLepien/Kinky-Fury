@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: f577b2e67cf38304eaab32f451ac92f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 82536808779781926
+    second: hunter_transparent_labeled_0
+  - first:
+      213: -7055301579451601911
+    second: hunter_transparent_labeled_1
+  - first:
+      213: -8073145153116102000
+    second: hunter_transparent_labeled_2
+  - first:
+      213: 5240556080521291349
+    second: hunter_transparent_labeled_3
+  - first:
+      213: -8377042387834928471
+    second: hunter_transparent_labeled_4
+  - first:
+      213: -6397633601114522545
+    second: hunter_transparent_labeled_5
+  - first:
+      213: -5761868474177334144
+    second: hunter_transparent_labeled_6
+  - first:
+      213: -4038620650404472426
+    second: hunter_transparent_labeled_7
+  - first:
+      213: -6150981408266611710
+    second: hunter_transparent_labeled_8
+  - first:
+      213: -2938974387235024389
+    second: hunter_transparent_labeled_9
+  - first:
+      213: -2998874576353382737
+    second: hunter_transparent_labeled_10
+  - first:
+      213: 3925660481443338718
+    second: hunter_transparent_labeled_11
+  - first:
+      213: -6239266290306316653
+    second: hunter_transparent_labeled_12
+  - first:
+      213: 7816533939961604046
+    second: hunter_transparent_labeled_13
+  - first:
+      213: 6608319464802238106
+    second: hunter_transparent_labeled_14
+  - first:
+      213: 786409029072554265
+    second: hunter_transparent_labeled_15
+  - first:
+      213: 1720992275930269791
+    second: hunter_transparent_labeled_16
+  - first:
+      213: -1862745162160957159
+    second: hunter_transparent_labeled_17
+  - first:
+      213: -1119955438257489708
+    second: hunter_transparent_labeled_18
+  - first:
+      213: -2585134527143532098
+    second: hunter_transparent_labeled_19
+  - first:
+      213: -6138244044579943644
+    second: hunter_transparent_labeled_20
+  - first:
+      213: 8127446171505339663
+    second: hunter_transparent_labeled_21
+  - first:
+      213: -5660803418631390659
+    second: hunter_transparent_labeled_22
+  - first:
+      213: -5094107814362863564
+    second: hunter_transparent_labeled_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1244
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62796305aca352100800000000000000
+      internalID: 82536808779781926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1244
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ce8851898861e90800000000000000
+      internalID: -7055301579451601911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 1537
+        height: 1344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0922950b14d66ff80800000000000000
+      internalID: -8073145153116102000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1052
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5562cf45df13ab840800000000000000
+      internalID: 5240556080521291349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1052
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a285bce454cebb80800000000000000
+      internalID: -8377042387834928471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_5
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1052
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c377ac22a0737a0800000000000000
+      internalID: -6397633601114522545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_6
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 856
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0845322862bb900b0800000000000000
+      internalID: -5761868474177334144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 860
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699951e7aefe3f7c0800000000000000
+      internalID: -4038620650404472426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_8
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 860
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2049c3c9ff253aaa0800000000000000
+      internalID: -6150981408266611710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_9
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 856
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf192ecbd5aa637d0800000000000000
+      internalID: -2938974387235024389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 668
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faea186267bd166d0800000000000000
+      internalID: -2998874576353382737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_11
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 668
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed91839a86fba7630800000000000000
+      internalID: 3925660481443338718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 668
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3960933bd5ca969a0800000000000000
+      internalID: -6239266290306316653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_13
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 476
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec722326438e97c60800000000000000
+      internalID: 7816533939961604046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_14
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 476
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e36d57a8775bb50800000000000000
+      internalID: 6608319464802238106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_15
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 284
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919870a68d2e9ea00800000000000000
+      internalID: 786409029072554265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_16
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 284
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58c3045b5132e710800000000000000
+      internalID: 1720992275930269791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_17
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 284
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919915ee4233626e0800000000000000
+      internalID: -1862745162160957159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_18
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 284
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d83562767e1570f0800000000000000
+      internalID: -1119955438257489708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_19
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 280
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9230d18d1cf1cd0800000000000000
+      internalID: -2585134527143532098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 92
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bc722309390daa0800000000000000
+      internalID: -6138244044579943644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 92
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d2faf5b3d7ac070800000000000000
+      internalID: 8127446171505339663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_22
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 92
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ab8217849c071b0800000000000000
+      internalID: -5660803418631390659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hunter_transparent_labeled_23
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 88
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4382c5dbee71e49b0800000000000000
+      internalID: -5094107814362863564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hunter_transparent_labeled_0: 82536808779781926
+      hunter_transparent_labeled_1: -7055301579451601911
+      hunter_transparent_labeled_10: -2998874576353382737
+      hunter_transparent_labeled_11: 3925660481443338718
+      hunter_transparent_labeled_12: -6239266290306316653
+      hunter_transparent_labeled_13: 7816533939961604046
+      hunter_transparent_labeled_14: 6608319464802238106
+      hunter_transparent_labeled_15: 786409029072554265
+      hunter_transparent_labeled_16: 1720992275930269791
+      hunter_transparent_labeled_17: -1862745162160957159
+      hunter_transparent_labeled_18: -1119955438257489708
+      hunter_transparent_labeled_19: -2585134527143532098
+      hunter_transparent_labeled_2: -8073145153116102000
+      hunter_transparent_labeled_20: -6138244044579943644
+      hunter_transparent_labeled_21: 8127446171505339663
+      hunter_transparent_labeled_22: -5660803418631390659
+      hunter_transparent_labeled_23: -5094107814362863564
+      hunter_transparent_labeled_3: 5240556080521291349
+      hunter_transparent_labeled_4: -8377042387834928471
+      hunter_transparent_labeled_5: -6397633601114522545
+      hunter_transparent_labeled_6: -5761868474177334144
+      hunter_transparent_labeled_7: -4038620650404472426
+      hunter_transparent_labeled_8: -6150981408266611710
+      hunter_transparent_labeled_9: -2938974387235024389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,16 +1,19 @@
 using System.IO;
+using KinkedFury.Cameras;
 using KinkedFury.Controller;
 using KinkedFury.Whip;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
 namespace KinkedFury.EditorTools
 {
     /// <summary>
     /// Sets up Assets/Scenes/ControllerTest.unity: a floor, a few obstacles of rising height, walls at both
-    /// ends, the controllable placeholder player, and the whip (loadout, attack, drawing menu, test dummy).
+    /// ends, the controllable player (a physics root with the animated hunter sprite as a child), a pixel-perfect
+    /// camera, and the whip (loadout, attack, drawing menu, test dummy).
     /// If the scene already exists it is opened and only missing pieces are added, so values tuned in the
     /// Inspector (jump height, gravity, ...) survive a re-run. Delete the scene file to rebuild the layout.
     /// </summary>
@@ -18,6 +21,11 @@ namespace KinkedFury.EditorTools
     {
         private const string ScenePath = "Assets/Scenes/ControllerTest.unity";
         private const float FloorTopY = 0f;
+
+        // Where the hunter's hand is, relative to the centre of the 2-unit collider. Measured from the first idle
+        // frame: the fist is 14 px right of the pivot and 31 px above the feet; at 30 pixels per unit that is
+        // (0.47, 1.03) from the feet, and the collider centre is 1 unit above the feet.
+        private static readonly Vector3 HandLocalPosition = new Vector3(0.47f, 0.03f, 0f);
 
         [MenuItem("Kinked Fury/Create or Update Controller Test Scene")]
         public static void CreateOrUpdate()
@@ -33,7 +41,10 @@ namespace KinkedFury.EditorTools
                 BuildLevel();
             }
 
+            EnsurePlayerVisual();
             EnsureWhip();
+            EnsurePixelPerfectCamera();
+            EnsureCameraFollow();
 
             Directory.CreateDirectory(Path.GetDirectoryName(ScenePath));
             EditorSceneManager.SaveScene(scene, ScenePath);
@@ -60,7 +71,108 @@ namespace KinkedFury.EditorTools
             Obstacle("Obstacle 2.25 (full jump)", 11f, 2.25f, square);
             Obstacle("Obstacle 4 (too tall)", 15f, 4f, square);
 
-            CreatePlayer(square);
+            CreatePlayer();
+        }
+
+        /// <summary>
+        /// Gives the player the hunter art: the physics root keeps the collider and controller at scale 1, and a
+        /// child "Visual" holds the sprite and its animator, positioned so the sprite's feet pivot sits on the
+        /// bottom of the collider. An older scene whose root carried a scaled placeholder sprite is converted
+        /// without changing the collider's world size.
+        /// </summary>
+        private static void EnsurePlayerVisual()
+        {
+            PlayerController player = Object.FindFirstObjectByType<PlayerController>();
+            if (player == null)
+            {
+                Debug.LogError("No PlayerController in the scene; cannot add the player sprite.");
+                return;
+            }
+            GameObject root = player.gameObject;
+
+            // Convert the old placeholder: a sprite on the root, with the root scaled to make it 1x2.
+            bool converted = false;
+            SpriteRenderer legacySprite = root.GetComponent<SpriteRenderer>();
+            if (legacySprite != null)
+            {
+                Object.DestroyImmediate(legacySprite);
+                converted = true;
+            }
+            if (root.transform.localScale != Vector3.one)
+            {
+                Vector3 oldScale = root.transform.localScale;
+                root.transform.localScale = Vector3.one;
+                BoxCollider2D oldBox = root.GetComponent<BoxCollider2D>();
+                if (oldBox != null) oldBox.size = Vector2.Scale(oldBox.size, oldScale); // same world size as before
+                converted = true;
+            }
+
+            if (HunterAtlasImporter.LoadRow("idle").Length == 0) HunterAtlasImporter.Slice();
+
+            Transform visual = root.transform.Find("Visual");
+            bool created = visual == null;
+            if (created)
+            {
+                visual = new GameObject("Visual").transform;
+                visual.SetParent(root.transform, false);
+            }
+            if (created || converted) visual.localPosition = new Vector3(0f, -1f, 0f); // feet on the collider's bottom
+
+            SpriteRenderer spriteRenderer = visual.GetComponent<SpriteRenderer>();
+            if (spriteRenderer == null) spriteRenderer = visual.gameObject.AddComponent<SpriteRenderer>();
+            PlayerAnimator animator = visual.GetComponent<PlayerAnimator>();
+            if (animator == null) animator = visual.gameObject.AddComponent<PlayerAnimator>();
+
+            var serialized = new SerializedObject(animator);
+            foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing" })
+            {
+                SetSprites(serialized.FindProperty(row), HunterAtlasImporter.LoadRow(row));
+            }
+            serialized.ApplyModifiedPropertiesWithoutUndo();
+            if (spriteRenderer.sprite == null) spriteRenderer.sprite = animator.IdleSprite;
+
+            Transform hand = root.transform.Find("Hand");
+            if (hand != null && converted) hand.localPosition = HandLocalPosition;
+        }
+
+        private static void SetSprites(SerializedProperty array, Sprite[] sprites)
+        {
+            array.arraySize = sprites.Length;
+            for (int i = 0; i < sprites.Length; i++) array.GetArrayElementAtIndex(i).objectReferenceValue = sprites[i];
+        }
+
+        /// <summary>
+        /// Pixel-perfect camera: 960x540 reference at 30 pixels per unit. It only allows whole-number zooms, so at
+        /// 1080p each art pixel is exactly 2 screen pixels and the view is 18 units tall and 32 wide (a 4K screen
+        /// gets 4 screen pixels per art pixel, the same view). Larger reference sizes show more of the level but
+        /// make the hunter smaller: 1920x1080 would show 36 units tall. Added once; later tweaks are kept.
+        /// The camera is moved left so the player's start is in view; the camera does not follow the player.
+        /// </summary>
+        private static void EnsurePixelPerfectCamera()
+        {
+            Camera camera = Camera.main;
+            if (camera == null || camera.GetComponent<PixelPerfectCamera>() != null) return;
+
+            var pixelPerfect = camera.gameObject.AddComponent<PixelPerfectCamera>();
+            pixelPerfect.assetsPPU = (int)HunterAtlasImporter.PixelsPerUnit;
+            pixelPerfect.refResolutionX = 960;
+            pixelPerfect.refResolutionY = 540;
+            camera.transform.position = new Vector3(-4f, 4f, -10f); // view spans x -20..12 and y -5..13
+        }
+
+        /// <summary>
+        /// Makes the camera follow the player, kept inside the level: the walls' outer edges at x = -20 and 20,
+        /// from below the floor upward. Added once; its settings are then edited in the Inspector.
+        /// </summary>
+        private static void EnsureCameraFollow()
+        {
+            Camera camera = Camera.main;
+            PlayerController player = Object.FindFirstObjectByType<PlayerController>();
+            if (camera == null || player == null) return;
+
+            CameraFollow follow = camera.GetComponent<CameraFollow>();
+            if (follow == null) follow = camera.gameObject.AddComponent<CameraFollow>();
+            SetReference(follow, "target", player.transform);
         }
 
         /// <summary>Adds whatever whip pieces the open scene is missing. Existing pieces are left untouched.</summary>
@@ -80,7 +192,7 @@ namespace KinkedFury.EditorTools
             {
                 hand = new GameObject("Hand").transform;
                 hand.SetParent(playerObject.transform, false);
-                hand.localPosition = new Vector3(0.55f, 0.1f, 0f);
+                hand.localPosition = HandLocalPosition;
             }
 
             WhipLoadoutHolder holder = Object.FindFirstObjectByType<WhipLoadoutHolder>();
@@ -94,7 +206,10 @@ namespace KinkedFury.EditorTools
             WhipDrawingMenu menu = Object.FindFirstObjectByType<WhipDrawingMenu>();
             if (menu == null) menu = new GameObject("Whip Drawing Menu").AddComponent<WhipDrawingMenu>();
             SetReference(menu, "loadoutHolder", holder);
-            SetReference(menu, "playerVisual", playerObject.GetComponent<SpriteRenderer>());
+            SpriteRenderer visualRenderer = playerObject.GetComponentInChildren<SpriteRenderer>();
+            SetReference(menu, "playerVisual", visualRenderer);
+            SetReference(menu, "playerRoot", playerObject.transform);
+            SetReference(menu, "portrait", visualRenderer.GetComponent<PlayerAnimator>().IdleSprite);
             SetReference(menu, "hand", hand);
             var menuObject = new SerializedObject(menu);
             SerializedProperty disabled = menuObject.FindProperty("disableWhileOpen");
@@ -149,17 +264,14 @@ namespace KinkedFury.EditorTools
             block.AddComponent<BoxCollider2D>();
         }
 
-        private static void CreatePlayer(Sprite square)
+        private static void CreatePlayer()
         {
             var player = new GameObject("Player");
             player.transform.position = new Vector3(-16f, 1f, 0f); // feet on the floor (player is 2 tall)
-            player.transform.localScale = new Vector3(1f, 2f, 1f);
-            var renderer = player.AddComponent<SpriteRenderer>();
-            renderer.sprite = square;
-            renderer.color = new Color(0.3f, 0.85f, 0.95f);
             player.AddComponent<Rigidbody2D>();
-            player.AddComponent<BoxCollider2D>();
+            player.AddComponent<BoxCollider2D>().size = new Vector2(1f, 2f);
             player.AddComponent<PlayerController>();
+            // The sprite is added by EnsurePlayerVisual.
         }
     }
 }

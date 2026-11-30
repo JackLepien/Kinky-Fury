@@ -19,8 +19,12 @@ namespace KinkedFury.Whip
     {
         [Header("References")]
         [SerializeField] private WhipLoadoutHolder loadoutHolder;
-        [Tooltip("The player's sprite; shown in the centre of the drawing panel at its in-game size.")]
+        [Tooltip("The player's sprite renderer; drawn in the drawing panel at its in-game size.")]
         [SerializeField] private SpriteRenderer playerVisual;
+        [Tooltip("The player's physics root, drawn at the centre of the panel. Leave empty if the sprite renderer is the root.")]
+        [SerializeField] private Transform playerRoot;
+        [Tooltip("The still pose shown in the panel (for example the first idle frame). Leave empty to show the renderer's current sprite.")]
+        [SerializeField] private Sprite portrait;
         [Tooltip("The in-game hand (where the whip launches). The anchor ring is pinned to the same spot on the sprite.")]
         [SerializeField] private Transform hand;
         [Tooltip("Gameplay components to switch off while the menu is open (player controller, whip attack, ...).")]
@@ -327,7 +331,8 @@ namespace KinkedFury.Whip
 
             // The anchor sits where the hand is relative to the player, in the same facing-right frame the
             // drawn whip uses, so what the player sees here is where the whip will leave the character.
-            Vector2 handOffset = hand.position - playerVisual.transform.position;
+            Transform origin = playerRoot != null ? playerRoot : playerVisual.transform;
+            Vector2 handOffset = hand.position - origin.position;
 
             // Zoom as far as the panel allows while a full-length whip still fits with the configured margin.
             float fitUnitPixels = WhipDrawingSpace.FitPixelsPerUnit(PanelSize, handOffset, tuning.maxLength, edgeMarginUnits);
@@ -341,12 +346,29 @@ namespace KinkedFury.Whip
             laidOutScale = canvas.scaleFactor;
             laidOutPanelCentre = panelRect.position;
 
-            // Player sprite at its in-game size, centred.
-            playerImage.sprite = playerVisual.sprite;
+            // Player sprite at its in-game size, with its pivot where the sprite's pivot sits relative to the
+            // player's root in the game, so the hand lands on the same spot of the art as it does in play.
+            Sprite sprite = portrait != null ? portrait : playerVisual.sprite;
+            Vector3 spriteScale = playerVisual.transform.lossyScale;
+            Vector2 worldSize;
+            Vector2 imagePivot;
+            if (sprite != null)
+            {
+                worldSize = sprite.rect.size / sprite.pixelsPerUnit;
+                imagePivot = sprite.pivot / sprite.rect.size;
+            }
+            else
+            {
+                worldSize = Vector2.one; // no sprite: a plain 1x1-unit block scaled by the transform
+                imagePivot = new Vector2(0.5f, 0.5f);
+            }
+            playerImage.sprite = sprite;
             playerImage.color = playerVisual.color;
-            Vector3 playerScale = playerVisual.transform.lossyScale;
-            playerImage.rectTransform.sizeDelta = new Vector2(Mathf.Abs(playerScale.x), Mathf.Abs(playerScale.y)) * unitPixels;
-            playerImage.rectTransform.anchoredPosition = Vector2.zero;
+            playerImage.rectTransform.pivot = imagePivot;
+            playerImage.rectTransform.sizeDelta =
+                new Vector2(worldSize.x * Mathf.Abs(spriteScale.x), worldSize.y * Mathf.Abs(spriteScale.y)) * unitPixels;
+            Vector2 spriteOffset = playerVisual.transform.position - origin.position;
+            playerImage.rectTransform.anchoredPosition = spriteOffset * unitPixels;
 
             // Grid lines are aligned to the anchor, so a cell is one unit measured from the hand. Each line is
             // exactly one screen pixel wide and centred on a pixel (floor + 0.5); a line centred on a pixel

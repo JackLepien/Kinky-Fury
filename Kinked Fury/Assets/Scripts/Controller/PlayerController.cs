@@ -9,7 +9,7 @@ namespace KinkedFury.Controller
     /// and gravity/jump height are tuned in the Inspector in world units.
     /// </summary>
     [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
-    public class PlayerController : MonoBehaviour
+    public class PlayerController : MonoBehaviour, IPlayerMotion
     {
         [Header("Movement")]
         [Tooltip("Horizontal speed in world units per second.")]
@@ -42,6 +42,9 @@ namespace KinkedFury.Controller
         /// <summary>1 = facing right, -1 = facing left. Keeps its last value while standing still.</summary>
         public int Facing { get; private set; } = 1;
         public bool IsGrounded { get; private set; }
+
+        /// <summary>Current velocity of the physics body, in world units per second.</summary>
+        public Vector2 Velocity => body != null ? body.linearVelocity : Vector2.zero;
 
         private Rigidbody2D body;
         private BoxCollider2D box;
