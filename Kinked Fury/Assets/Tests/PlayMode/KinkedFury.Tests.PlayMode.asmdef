@@ -5,6 +5,7 @@
         "UnityEngine.TestRunner",
         "KinkedFury.Runtime",
         "UnityEngine.UI",
+        "Unity.TextMeshPro",
         "Unity.InputSystem",
         "Unity.InputSystem.TestFramework"
     ],

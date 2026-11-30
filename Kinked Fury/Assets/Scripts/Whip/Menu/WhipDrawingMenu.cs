@@ -210,11 +210,18 @@ namespace KinkedFury.Whip
             drawing = false;
             List<Vector2> processed = WhipStrokeProcessing.Process(accumulator.Points, simplifyTolerance, splineSamplesPerSegment);
             WhipStats stats = WhipStatCalculator.Calculate(processed, tuning);
-            draftShape = WhipShape.FromPoints(processed, stats);
+            // The length that counts is the processed whip's (smoothing can shave a little off the raw stroke).
+            bool longEnough = stats.Length >= tuning.MinLength;
+            draftShape = longEnough ? WhipShape.FromPoints(processed, stats) : null;
             accumulator = null;
-            SetStatus(draftShape != null
-                ? $"Drawing ready. Save it to slot {WhipLoadoutHolder.SlotLabel(Loadout.Selected)}."
-                : "Too short to be a whip. Draw a longer line.");
+            if (draftShape != null)
+            {
+                SetStatus($"Drawing ready. Save it to slot {WhipLoadoutHolder.SlotLabel(Loadout.Selected)}.");
+            }
+            else
+            {
+                SetStatus($"Too short: {stats.Length:0.0} of the {tuning.MinLength:0.0} minimum. Draw a longer line.");
+            }
             uiDirty = true;
         }
 
@@ -263,7 +270,7 @@ namespace KinkedFury.Whip
             for (int i = 0; i < WhipLoadout.SlotCount; i++)
             {
                 WhipShape saved = Loadout.GetShape(i);
-                string contents = saved == null ? "Empty" : $"Length {saved.Stats.Length:0.0}   Damage {saved.Stats.Damage:0.0}";
+                string contents = saved == null ? "Empty" : $"Length {saved.Stats.Length:0.0}   Height {saved.Stats.Height:0.0}";
                 slotTexts[i].text = $"{WhipLoadoutHolder.SlotLabel(i)}   {contents}";
                 ColorBlock colors = slotButtons[i].colors;
                 colors.normalColor = i == Loadout.Selected ? ButtonSelected : ButtonNormal;
@@ -286,18 +293,18 @@ namespace KinkedFury.Whip
             if (drawing && accumulator != null)
             {
                 string cap = accumulator.IsCapped ? "  (LENGTH CAP)" : "";
-                statsText.text = $"Drawing...\nLength {accumulator.Length:0.0} / {tuning.maxLength:0.0}{cap}";
+                statsText.text = $"Drawing...\nLength {accumulator.Length:0.0} / {tuning.maxLength:0.0}{cap}\nMinimum {tuning.MinLength:0.0}";
             }
             else if (shown != null)
             {
                 WhipStats s = shown.Stats;
                 string header = draftShape != null ? "Draft (not saved)" : $"Slot {slotLabel} (saved)";
                 statsText.text = $"{header}\n" +
-                                 $"Length {s.Length:0.0} / {tuning.maxLength:0.0}\n" +
+                                 $"Length {s.Length:0.0} / {tuning.maxLength:0.0} (min {tuning.MinLength:0.0})\n" +
                                  $"Width {s.Width:0.0}   Height {s.Height:0.0}\n" +
                                  $"Defense {s.Defense:0.00}\n" +
                                  $"Hitbox radius {s.HitboxRadius:0.00}\n" +
-                                 $"Damage {s.Damage:0.0}";
+                                 $"Damage: root {s.Zones.DamageAt(0f, s.Length):0.#}, body {s.Zones.BaseDamage:0.#}, tip {s.Zones.DamageAt(s.Length, s.Length):0.#}";
             }
             else
             {

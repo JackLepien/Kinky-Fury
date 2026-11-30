@@ -298,23 +298,25 @@ namespace KinkedFury.Tests
         }
 
         [Test]
-        public void Stats_LongerWhip_HasSmallerHitbox()
+        public void Stats_HitboxThickness_IsTheSameForEveryLength()
         {
             var tuning = new WhipStatTuning();
-            WhipStats shortWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(2, 0), 4), tuning);
-            WhipStats longWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(10, 0), 20), tuning);
+            WhipStats shortWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(4, 0), 8), tuning);
+            WhipStats longWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(12, 0), 24), tuning);
 
-            Assert.Less(longWhip.HitboxRadius, shortWhip.HitboxRadius);
+            Assert.AreEqual(tuning.hitboxRadius, shortWhip.HitboxRadius);
+            Assert.AreEqual(tuning.hitboxRadius, longWhip.HitboxRadius);
         }
 
         [Test]
-        public void Stats_DamageLengthPenalty_LowersDamageWhenHitboxBonusIsOff()
+        public void Stats_BaseDamage_IsTheSameForEveryLength()
         {
-            var tuning = new WhipStatTuning { smallHitboxDamageBonus = 0f };
-            WhipStats shortWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(2, 0), 4), tuning);
-            WhipStats longWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(10, 0), 20), tuning);
+            var tuning = new WhipStatTuning();
+            WhipStats shortWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(4, 0), 8), tuning);
+            WhipStats longWhip = WhipStatCalculator.Calculate(Line(Vector2.zero, new Vector2(12, 0), 24), tuning);
 
-            Assert.Less(longWhip.Damage, shortWhip.Damage);
+            Assert.AreEqual(tuning.baseDamage, shortWhip.Damage);
+            Assert.AreEqual(tuning.baseDamage, longWhip.Damage);
         }
 
         [Test]

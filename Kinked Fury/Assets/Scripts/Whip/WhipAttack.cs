@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
 namespace KinkedFury.Whip
 {
@@ -41,13 +42,31 @@ namespace KinkedFury.Whip
         [Tooltip("If off, the whip is harmless while pulling back (the visible line still moves).")]
         [SerializeField] private bool hitWhileRetracting = false;
         [SerializeField] private float lineWidth = 0.1f;
-        [SerializeField] private Color lineColor = new Color(0f, 0.9f, 1f, 1f);
 
-        private readonly HashSet<IDamageable> hitThisSwing = new HashSet<IDamageable>();
+        [Header("Damage zone colours")]
+        [Tooltip("First third of the whip: reduced damage.")]
+        [SerializeField] private Color rootColor = new Color(0.55f, 0.4f, 1f, 1f);
+        [Tooltip("Middle of the whip: base damage.")]
+        [FormerlySerializedAs("lineColor")]
+        [SerializeField] private Color bodyColor = new Color(0f, 0.9f, 1f, 1f);
+        [Tooltip("Last stretch of the whip: extra damage.")]
+        [SerializeField] private Color tipColor = new Color(1f, 0.45f, 0.1f, 1f);
+        [Tooltip("How much a zone fades to grey while it cannot hurt anything (the tip while extending, everything while retracting). 0 = no fade.")]
+        [Range(0f, 1f)]
+        [SerializeField] private float inactiveFade = 0.65f;
+
+        // Highest damage each target has taken this swing, so a higher-zone contact only adds the difference.
+        private readonly Dictionary<IDamageable, float> damageDealt = new Dictionary<IDamageable, float>();
+        private readonly Dictionary<IDamageable, float> bestThisFrame = new Dictionary<IDamageable, float>();
         private readonly Collider2D[] overlapBuffer = new Collider2D[16];
         private List<Vector2> worldCenters = new List<Vector2>();
         private WhipShape shape;
-        private LineRenderer line;
+        // The visible whip is drawn as three solid-colour lines (root, body, tip) split at the exact zone
+        // boundaries; one line with a colour gradient would blend the colours between vertices.
+        private readonly LineRenderer[] zoneLines = new LineRenderer[3];
+        private readonly List<Vector2> rootPoints = new List<Vector2>();
+        private readonly List<Vector2> bodyPoints = new List<Vector2>();
+        private readonly List<Vector2> tipPoints = new List<Vector2>();
         private PlayerMover mover;    // optional; supplies facing when present
         private bool swinging;
         private float elapsed;
@@ -59,19 +78,25 @@ namespace KinkedFury.Whip
         private void Start()
         {
             mover = GetComponent<PlayerMover>();
-            var lineObject = new GameObject("Whip Visual");
-            lineObject.transform.SetParent(transform, false);
-            line = lineObject.AddComponent<LineRenderer>();
-            line.useWorldSpace = true;
-            line.material = new Material(Shader.Find("Sprites/Default"));
-            line.startColor = lineColor;
-            line.endColor = lineColor;
-            line.startWidth = lineWidth;
-            line.endWidth = lineWidth;
-            line.numCapVertices = 4;
-            line.numCornerVertices = 4;
-            line.sortingOrder = 5;
-            line.positionCount = 0;
+            var visual = new GameObject("Whip Visual");
+            visual.transform.SetParent(transform, false);
+            var sharedMaterial = new Material(Shader.Find("Sprites/Default"));
+            string[] zoneNames = { "Root", "Body", "Tip" };
+            for (int i = 0; i < zoneLines.Length; i++)
+            {
+                var zoneObject = new GameObject(zoneNames[i]);
+                zoneObject.transform.SetParent(visual.transform, false);
+                LineRenderer zoneLine = zoneObject.AddComponent<LineRenderer>();
+                zoneLine.useWorldSpace = true;
+                zoneLine.material = sharedMaterial;
+                zoneLine.startWidth = lineWidth;
+                zoneLine.endWidth = lineWidth;
+                zoneLine.numCapVertices = 0; // flat ends so neighbouring zones meet cleanly without overlapping
+                zoneLine.numCornerVertices = 4;
+                zoneLine.sortingOrder = 5;
+                zoneLine.positionCount = 0;
+                zoneLines[i] = zoneLine;
+            }
 
             if (hand == null) Debug.LogError("WhipAttack needs a hand Transform.", this);
             if (shapeSource == null && loadoutSource == null) Debug.LogError("WhipAttack needs a Loadout Source or a WhipDrawingTester to take shapes from.", this);
@@ -134,7 +159,7 @@ namespace KinkedFury.Whip
             swingFacing = facing;
             elapsed = 0f;
             sweepTime = Mathf.Max(shape.Stats.Length / Mathf.Max(sweepSpeed, 0.01f), minSweepTime);
-            hitThisSwing.Clear();
+            damageDealt.Clear();
             swinging = true;
         }
 
@@ -152,7 +177,8 @@ namespace KinkedFury.Whip
             // overshooting curve can't ask for more than the whole whip or less than none of it.
             float fraction;
             bool canHit = true;
-            if (elapsed < sweepTime)
+            bool extending = elapsed < sweepTime;
+            if (extending)
             {
                 fraction = extendCurve.Evaluate(elapsed / sweepTime);
             }
@@ -173,11 +199,7 @@ namespace KinkedFury.Whip
             Vector2 handOffset = hand.position - transform.position;
             if (swingFacing < 0) handOffset.x = -handOffset.x;
             Vector2 handPosition = (Vector2)transform.position + handOffset;
-            line.positionCount = visibleLocal.Count;
-            for (int i = 0; i < visibleLocal.Count; i++)
-            {
-                line.SetPosition(i, WhipSweep.ToWorld(visibleLocal[i], handPosition, swingFacing));
-            }
+            DrawZones(visibleLocal, handPosition, canHit, extending);
 
             // Hit circles along the visible line.
             if (!canHit)
@@ -186,27 +208,78 @@ namespace KinkedFury.Whip
                 return;
             }
             float radius = shape.Stats.HitboxRadius;
-            List<Vector2> localCenters = WhipSweep.CircleCenters(visibleLocal, radius);
+            WhipDamageProfile zones = shape.Stats.Zones;
+            float totalLength = shape.Stats.Length;
+            List<Vector2> localCenters = WhipSweep.CircleChain(visibleLocal, radius, out List<float> distances);
             worldCenters = localCenters;
+            bestThisFrame.Clear();
             var filter = new ContactFilter2D { useLayerMask = true, layerMask = targetLayers, useTriggers = true };
             for (int c = 0; c < localCenters.Count; c++)
             {
                 Vector2 center = WhipSweep.ToWorld(localCenters[c], handPosition, swingFacing);
                 worldCenters[c] = center;
+
+                // The tip deals no damage while the whip is still extending; it starts hitting once fully out.
+                if (extending && zones.IsTip(distances[c], totalLength)) continue;
+
+                float damage = zones.DamageAt(distances[c], totalLength);
                 int count = Physics2D.OverlapCircle(center, radius, filter, overlapBuffer);
                 for (int i = 0; i < count; i++)
                 {
                     IDamageable target = overlapBuffer[i].GetComponentInParent<IDamageable>();
-                    // Each target is hit at most once per swing.
-                    if (target != null && hitThisSwing.Add(target)) target.TakeHit(shape.Stats.Damage);
+                    if (target == null) continue;
+                    // A target touching several zones takes the highest damage.
+                    if (!bestThisFrame.TryGetValue(target, out float best) || damage > best) bestThisFrame[target] = damage;
                 }
             }
+
+            // Hit on first contact; if a higher zone reaches the same target later in the swing, add only the
+            // difference, so the total for one swing equals the highest damage it touched.
+            foreach (KeyValuePair<IDamageable, float> contact in bestThisFrame)
+            {
+                damageDealt.TryGetValue(contact.Key, out float already);
+                if (contact.Value <= already) continue;
+                damageDealt[contact.Key] = contact.Value;
+                contact.Key.TakeHit(contact.Value - already);
+            }
+        }
+
+        /// <summary>
+        /// Draws the visible whip with each damage zone in its own colour so it is clear where a hit lands.
+        /// Zones that cannot hurt anything right now are faded: the tip while the whip is extending, and
+        /// everything while retracting (unless hit-while-retracting is on).
+        /// </summary>
+        private void DrawZones(List<Vector2> visibleLocal, Vector2 handPosition, bool canHit, bool extending)
+        {
+            float visibleLength = WhipSweep.Length(visibleLocal);
+            shape.Stats.Zones.ZoneBoundaries(shape.Stats.Length, visibleLength, out float rootEnd, out float tipStart);
+            WhipSweep.SplitByDistance(visibleLocal, rootEnd, tipStart, rootPoints, bodyPoints, tipPoints);
+
+            SetZoneLine(zoneLines[0], rootPoints, FadeIf(rootColor, !canHit), handPosition);
+            SetZoneLine(zoneLines[1], bodyPoints, FadeIf(bodyColor, !canHit), handPosition);
+            SetZoneLine(zoneLines[2], tipPoints, FadeIf(tipColor, !canHit || extending), handPosition);
+        }
+
+        private void SetZoneLine(LineRenderer zoneLine, List<Vector2> localPoints, Color color, Vector2 handPosition)
+        {
+            zoneLine.positionCount = localPoints.Count;
+            zoneLine.startColor = color;
+            zoneLine.endColor = color;
+            for (int i = 0; i < localPoints.Count; i++)
+            {
+                zoneLine.SetPosition(i, WhipSweep.ToWorld(localPoints[i], handPosition, swingFacing));
+            }
+        }
+
+        private Color FadeIf(Color color, bool fade)
+        {
+            return fade ? Color.Lerp(color, new Color(0.55f, 0.55f, 0.6f, 1f), inactiveFade) : color;
         }
 
         private void EndSwing()
         {
             swinging = false;
-            line.positionCount = 0;
+            foreach (LineRenderer zoneLine in zoneLines) zoneLine.positionCount = 0;
             worldCenters.Clear();
         }
 

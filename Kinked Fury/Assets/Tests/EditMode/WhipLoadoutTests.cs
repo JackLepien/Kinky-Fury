@@ -171,5 +171,22 @@ namespace KinkedFury.Tests
             // And it is "just enough": less than one extra whip unit of slack beyond the requested margin.
             Assert.LessOrEqual(tightest - maxLength, margin + 1f, "the panel is zoomed out more than needed");
         }
+
+        // ---------- minimum whip length ----------
+
+        [Test]
+        public void MinLength_IsThirtyPercentOfMaxByDefault()
+        {
+            var tuning = new WhipStatTuning();
+            Assert.AreEqual(0.3f, tuning.minLengthFraction, 0.0001f);
+            Assert.AreEqual(3.6f, tuning.MinLength, 0.0001f); // 30% of the default 12
+        }
+
+        [Test]
+        public void MinLength_FollowsMaxLength()
+        {
+            var tuning = new WhipStatTuning { maxLength = 20f };
+            Assert.AreEqual(6f, tuning.MinLength, 0.0001f);
+        }
     }
 }
