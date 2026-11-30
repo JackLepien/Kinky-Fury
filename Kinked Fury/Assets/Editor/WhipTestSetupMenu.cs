@@ -21,8 +21,8 @@ namespace KinkedFury.EditorTools
         [MenuItem("Kinked Fury/Create or Update Whip Test Setup")]
         private static void CreateOrUpdate()
         {
-            Sprite square = AssetDatabase.GetBuiltinExtraResource<Sprite>("UI/Skin/UISprite.psd");
-            if (square == null) Debug.LogWarning("Built-in square sprite not found; placeholders will be invisible.");
+            Sprite square = PlaceholderSprites.Square;
+            if (square == null) Debug.LogWarning("Placeholder square sprite could not be created; placeholders will be invisible.");
 
             WhipDrawingTester tester = Object.FindFirstObjectByType<WhipDrawingTester>();
             if (tester == null)
