@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa6fce385ceb5c14ebb9f2829bd95937, type: 3}
+  m_Name: eye_clips
+  m_EditorClassIdentifier: KinkedFury.Runtime::KinkedFury.Animation.SpriteClipSet
+  clips:
+  - name: fly
+    frames:
+    - {fileID: -2401820056766853710, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: 581921136792080755, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: -6092804924661835068, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: -8246545044640266702, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: 3535477751316410404, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: -1054236747111563641, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: 8215489585438957607, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    - {fileID: 4877013879041564171, guid: aa56f72e79fc630469e3562b32160a71, type: 3}
+    framesPerSecond: 12
+    loop: 1
+  - name: attack
+    frames:
+    - {fileID: -4993641002998956755, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: -4823543346547201594, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: -8554257536080788208, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: 5623203296867129870, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: -4810706713793292307, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: -8495588036211363802, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: -8460418386161206948, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    - {fileID: 925479340982527564, guid: 31c33fd94e139934cb003723da9b58d4, type: 3}
+    framesPerSecond: 12
+    loop: 0
+  - name: hurt
+    frames:
+    - {fileID: -520775616379109086, guid: 9823270c6f27def419dae78cf3d4b20f, type: 3}
+    - {fileID: 110293392276905343, guid: 9823270c6f27def419dae78cf3d4b20f, type: 3}
+    - {fileID: 6827106633944386609, guid: 9823270c6f27def419dae78cf3d4b20f, type: 3}
+    - {fileID: 2834795734564601888, guid: 9823270c6f27def419dae78cf3d4b20f, type: 3}
+    framesPerSecond: 12
+    loop: 0
+  - name: death
+    frames:
+    - {fileID: 6929677819510990952, guid: 4a88c1ff8f48e9d4f8d8a9f4b1c27d64, type: 3}
+    - {fileID: 2098628476092239220, guid: 4a88c1ff8f48e9d4f8d8a9f4b1c27d64, type: 3}
+    - {fileID: -4522355147067887619, guid: 4a88c1ff8f48e9d4f8d8a9f4b1c27d64, type: 3}
+    - {fileID: 7231091747532728416, guid: 4a88c1ff8f48e9d4f8d8a9f4b1c27d64, type: 3}
+    framesPerSecond: 8
+    loop: 0
+  artFacesRight: 1

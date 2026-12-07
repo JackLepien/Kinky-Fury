@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace KinkedFury.Controller
 {
-    public enum PlayerAnimState { Idle, Run, Jump, Rise, Fall, Landing }
+    public enum PlayerAnimState { Idle, Run, Jump, Rise, Fall, Landing, Hurt, Dead }
 
     /// <summary>
     /// Chooses which animation the player should be playing from what the controller is doing. Plain C# with no
@@ -11,6 +11,8 @@ namespace KinkedFury.Controller
     /// Ground: idle or run by horizontal speed. Leaving the ground upward plays the one-shot jump frames, then the
     /// rise loop; leaving it any other way, or passing the top of the jump, plays the fall loop. Touching down plays
     /// the one-shot landing frames, which never delay movement: starting to move cuts them short.
+    /// Being hurt or dead overrides all of that: dead wins over hurt, and both win over movement. The hurt pose
+    /// lasts as long as the player is hurt; death stays until the player is alive again.
     /// </summary>
     public class PlayerAnimationLogic
     {
@@ -43,9 +45,15 @@ namespace KinkedFury.Controller
         }
 
         /// <summary>Advances the clock and picks the state for this frame.</summary>
-        public void Tick(float deltaTime, bool grounded, float velocityX, float velocityY)
+        public void Tick(float deltaTime, bool grounded, float velocityX, float velocityY, bool hurt = false, bool dead = false)
         {
             TimeInState += deltaTime;
+
+            if (dead || hurt)
+            {
+                SetState(dead ? PlayerAnimState.Dead : PlayerAnimState.Hurt);
+                return;
+            }
 
             // Rising counts as airborne even while the ground check still reports contact on the launch frame.
             bool rising = velocityY > verticalThreshold;
@@ -87,11 +95,14 @@ namespace KinkedFury.Controller
                 next = moving ? PlayerAnimState.Run : PlayerAnimState.Idle;
             }
 
-            if (next != State)
-            {
-                State = next;
-                TimeInState = 0f;
-            }
+            SetState(next);
+        }
+
+        private void SetState(PlayerAnimState next)
+        {
+            if (next == State) return;
+            State = next;
+            TimeInState = 0f;
         }
 
         /// <summary>

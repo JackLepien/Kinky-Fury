@@ -13,6 +13,8 @@ namespace KinkedFury.EditorTools
     ///   spearwoman_run_64px   PSD row 3 (8 frames)
     ///   spearwoman_air_64px   PSD rows 7, 8 and 9 (3 frames each, 9 in total)
     ///   spearwoman_whip_64px  the whip throw (6 frames): AI-generated, then edited by Tools/build_whip_throw_sheet.py
+    ///   spearwoman_hurt_64px  PSD row 24 (4 frames: a white flash, then the recoil)
+    ///   spearwoman_death_96x64 PSD row 25 (9 frames in wider 96x64 cells: the flash, then the fall to the floor)
     /// The air sheet's frames are shared out between jump, rise, fall and landing by <see cref="States"/>.
     /// The PSD has no dedicated landing row, so landing is a single frame.
     /// </summary>
@@ -31,14 +33,20 @@ namespace KinkedFury.EditorTools
         {
             public string Name;
             public int Frames;
+            public int CellWidth;   // cells are always 64 tall
+            public float PivotX;    // 0..1 across the cell
         }
 
         private static readonly Sheet[] Sheets =
         {
-            new Sheet { Name = "spearwoman_idle_64px", Frames = 8 },
-            new Sheet { Name = "spearwoman_run_64px", Frames = 8 },
-            new Sheet { Name = "spearwoman_air_64px", Frames = 9 },
-            new Sheet { Name = "spearwoman_whip_64px", Frames = 6 },
+            new Sheet { Name = "spearwoman_idle_64px", Frames = 8, CellWidth = 64, PivotX = 0.5f },
+            new Sheet { Name = "spearwoman_run_64px", Frames = 8, CellWidth = 64, PivotX = 0.5f },
+            new Sheet { Name = "spearwoman_air_64px", Frames = 9, CellWidth = 64, PivotX = 0.5f },
+            new Sheet { Name = "spearwoman_whip_64px", Frames = 6, CellWidth = 64, PivotX = 0.5f },
+            new Sheet { Name = "spearwoman_hurt_64px", Frames = 4, CellWidth = 64, PivotX = 0.5f },
+            // Wider cells: she falls backwards and lies down to the left of where she stood, so the pivot sits on
+            // the body column (55 of 96), keeping her anchored in place.
+            new Sheet { Name = "spearwoman_death_96x64", Frames = 9, CellWidth = 96, PivotX = 55f / 96f },
         };
 
         /// <summary>Animation state, the sheet it plays from, and the frames used (indices into that sheet).</summary>
@@ -53,6 +61,10 @@ namespace KinkedFury.EditorTools
             // Whip throw: wind-up, throw start, throw, full extension (held while the whip is out), pull back,
             // recovery. The first four frames play while the whip extends and the last two while it retracts.
             ("whip", "spearwoman_whip_64px", new[] { 0, 1, 2, 3, 4, 5 }),
+            // Hit: a white flash, then the recoil (PSD row 24). Death: the same flash, then the fall to the
+            // floor (PSD row 25); the last frame is held while she is dead.
+            ("hurt", "spearwoman_hurt_64px", new[] { 0, 1, 2, 3 }),
+            ("death", "spearwoman_death_96x64", new[] { 0, 1, 2, 3, 4, 5, 6, 7, 8 }),
         };
 
         /// <summary>
@@ -115,6 +127,7 @@ namespace KinkedFury.EditorTools
         [MenuItem("Kinked Fury/Slice Player Sprite Sheets")]
         public static void SliceAll()
         {
+            AssetDatabase.Refresh(); // pick up sheets just written by Tools/export_player_sheets.py
             foreach (Sheet sheet in Sheets)
             {
                 var importer = AssetImporter.GetAtPath(PathOf(sheet.Name)) as TextureImporter;
@@ -132,14 +145,14 @@ namespace KinkedFury.EditorTools
                 importer.mipmapEnabled = false;
                 importer.alphaIsTransparency = true;
 
-                var pivot = new Vector2(0.5f, FeetFromCellBottom / CellSize);
+                var pivot = new Vector2(sheet.PivotX, FeetFromCellBottom / CellSize);
                 var slices = new SpriteMetaData[sheet.Frames];
                 for (int i = 0; i < slices.Length; i++)
                 {
                     slices[i] = new SpriteMetaData
                     {
                         name = $"{sheet.Name}_{i}",
-                        rect = new Rect(i * CellSize, 0, CellSize, CellSize),
+                        rect = new Rect(i * sheet.CellWidth, 0, sheet.CellWidth, CellSize),
                         alignment = (int)SpriteAlignment.Custom,
                         pivot = pivot,
                     };

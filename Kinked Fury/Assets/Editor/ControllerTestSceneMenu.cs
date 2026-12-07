@@ -80,7 +80,7 @@ namespace KinkedFury.EditorTools
         /// bottom of the collider. An older scene whose root carried a scaled placeholder sprite is converted
         /// without changing the collider's world size.
         /// </summary>
-        private static void EnsurePlayerVisual()
+        public static void EnsurePlayerVisual()
         {
             PlayerController player = Object.FindFirstObjectByType<PlayerController>();
             if (player == null)
@@ -124,12 +124,13 @@ namespace KinkedFury.EditorTools
             if (animator == null) animator = visual.gameObject.AddComponent<PlayerAnimator>();
 
             var serialized = new SerializedObject(animator);
-            foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing", "whip" })
+            foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing", "whip", "hurt", "death" })
             {
                 SetSprites(serialized.FindProperty(row), PlayerSpriteSheets.Load(row));
             }
             serialized.ApplyModifiedPropertiesWithoutUndo();
             if (spriteRenderer.sprite == null) spriteRenderer.sprite = animator.IdleSprite;
+            if (root.GetComponent<PlayerHealth>() == null) root.AddComponent<PlayerHealth>();
 
             Transform hand = root.transform.Find("Hand");
             if (hand != null && converted) hand.localPosition = HandLocalPosition;

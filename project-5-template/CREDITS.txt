@@ -1,19 +1,27 @@
 CREDITS
 
-Whip Sound Effects
+Whip Sound Effects/Music
 -Universfield (via Pixabay)
-https://unil.ink/universfield
+-https://unil.ink/universfield
 
 Character Sprites
 -Dreamir (via Itch.io)
-https://itch.io/profile/dreamir
+-https://itch.io/profile/dreamir
 
 BG/Level Art
 -Blueberry Assets (via Itch.io)
-https://blueberry-assets.itch.io/
+-https://blueberry-assets.itch.io/
 
 -SastiPriyan (via Itch.io)
-https://sastipriyan.itch.io/
+-https://sastipriyan.itch.io/
 
 -EmmaJaunt (via Itch.io)
-https://emmajaunt.itch.io/
+-https://emmajaunt.itch.io/
+
+Enemy Sprites
+-LuizMelo (via Itch.io)
+-https://luizmelo.itch.io/
+
+VFX
+-Frostwindz (via Itch.io)
+-https://frostwindz.itch.io/

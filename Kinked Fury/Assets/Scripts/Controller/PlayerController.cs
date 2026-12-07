@@ -43,6 +43,9 @@ namespace KinkedFury.Controller
         public int Facing { get; private set; } = 1;
         public bool IsGrounded { get; private set; }
 
+        /// <summary>True while a knockback is taking away control (see <see cref="Knockback"/>).</summary>
+        public bool IsKnockedBack => knockbackTimer > 0f;
+
         /// <summary>Current velocity of the physics body, in world units per second.</summary>
         public Vector2 Velocity => body != null ? body.linearVelocity : Vector2.zero;
 
@@ -51,6 +54,8 @@ namespace KinkedFury.Controller
         private JumpLogic jump;
         private float baseGravityScale;
         private float moveInput;
+        private float knockbackTimer;
+        private float knockbackVelocityX;
         private bool jumpPressedSinceLastStep;
         private bool jumpReleasedSinceLastStep;
         private readonly RaycastHit2D[] groundHits = new RaycastHit2D[8];
@@ -90,12 +95,29 @@ namespace KinkedFury.Controller
             if (keyboard.wKey.wasReleasedThisFrame) jumpReleasedSinceLastStep = true;
         }
 
+        /// <summary>
+        /// Flings the player: sets the sideways speed and gives the vertical speed a lift, then takes away walking
+        /// and jumping for <paramref name="controlLockSeconds"/> so the push is felt before control returns.
+        /// </summary>
+        public void Knockback(Vector2 velocity, float controlLockSeconds)
+        {
+            knockbackVelocityX = velocity.x;
+            knockbackTimer = Mathf.Max(controlLockSeconds, 0f);
+            body.linearVelocity = new Vector2(velocity.x, Mathf.Max(velocity.y, body.linearVelocity.y));
+        }
+
         private void FixedUpdate()
         {
             IsGrounded = CheckGrounded();
 
             Vector2 velocity = body.linearVelocity;
             velocity.x = moveInput * moveSpeed;
+            if (knockbackTimer > 0f)
+            {
+                velocity.x = knockbackVelocityX;
+                knockbackTimer -= Time.fixedDeltaTime;
+                jumpPressedSinceLastStep = false; // no jumping out of a knockback
+            }
 
             if (jump.Step(Time.fixedDeltaTime, IsGrounded, jumpPressedSinceLastStep))
             {

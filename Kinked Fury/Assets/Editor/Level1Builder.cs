@@ -72,6 +72,7 @@ namespace KinkedFury.EditorTools
             DungeonTileset.Slice(); // always re-apply the import settings so the sprites match this code
 
             RemoveTestRoom();
+            ControllerTestSceneMenu.EnsurePlayerVisual(); // this scene's player gets the newest animation frames and health
             var level = new GameObject("Level").transform;
             BuildGroundAndWalls(level);
             BuildBackWall(level);

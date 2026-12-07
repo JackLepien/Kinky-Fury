@@ -213,6 +213,72 @@ namespace KinkedFury.Tests
             Assert.AreEqual(3, PlayerAnimationLogic.FrameIndex(5f, 10f, 4, false));
         }
 
+        // ---------- hurt and death ----------
+
+        private static void RunStatus(PlayerAnimationLogic logic, float seconds, bool grounded, float vx, float vy, bool hurt, bool dead)
+        {
+            int steps = (int)(seconds / Dt + 0.5f);
+            for (int i = 0; i < steps; i++) logic.Tick(Dt, grounded, vx, vy, hurt, dead);
+        }
+
+        [Test]
+        public void Hurt_OverridesRunning_ThenReturnsToTheGroundState()
+        {
+            var logic = NewLogic();
+            Run(logic, 0.2f, true, 7f, 0f);
+            RunStatus(logic, 0.1f, true, 7f, 0f, hurt: true, dead: false);
+            Assert.AreEqual(PlayerAnimState.Hurt, logic.State, "the hurt pose wins over running");
+
+            RunStatus(logic, 0.1f, true, 7f, 0f, hurt: false, dead: false);
+            Assert.AreEqual(PlayerAnimState.Run, logic.State, "still moving once the hurt ends");
+        }
+
+        [Test]
+        public void Hurt_ResetsTheClock_SoTheOneShotStartsFromItsFirstFrame()
+        {
+            var logic = NewLogic();
+            Run(logic, 0.5f, true, 0f, 0f);
+            logic.Tick(Dt, true, 0f, 0f, hurt: true);
+            Assert.AreEqual(PlayerAnimState.Hurt, logic.State);
+            Assert.AreEqual(0f, logic.TimeInState, 0.0001f);
+            RunStatus(logic, 0.2f, true, 0f, 0f, hurt: true, dead: false);
+            Assert.AreEqual(0.2f, logic.TimeInState, 0.001f, "keeps counting while hurt, so the frames advance");
+        }
+
+        [Test]
+        public void Hurt_InTheAir_ThenFalls_WhenItEnds()
+        {
+            var logic = NewLogic();
+            Run(logic, 0.1f, false, 0f, -6f);
+            RunStatus(logic, 0.1f, false, 0f, -6f, hurt: true, dead: false);
+            Assert.AreEqual(PlayerAnimState.Hurt, logic.State);
+
+            RunStatus(logic, 0.1f, false, 0f, -6f, hurt: false, dead: false);
+            Assert.AreEqual(PlayerAnimState.Fall, logic.State);
+        }
+
+        [Test]
+        public void Dead_WinsOverHurt_AndStaysDead()
+        {
+            var logic = NewLogic();
+            RunStatus(logic, 0.1f, true, 0f, 0f, hurt: true, dead: false);
+            RunStatus(logic, 0.1f, true, 0f, 0f, hurt: true, dead: true);
+            Assert.AreEqual(PlayerAnimState.Dead, logic.State);
+
+            RunStatus(logic, 1f, true, 7f, 0f, hurt: false, dead: true);
+            Assert.AreEqual(PlayerAnimState.Dead, logic.State, "movement input does not get her up");
+            Assert.AreEqual(1f, logic.TimeInState, 0.01f, "the clock keeps running, so the death plays through");
+        }
+
+        [Test]
+        public void Revived_ReturnsToIdle()
+        {
+            var logic = NewLogic();
+            RunStatus(logic, 0.5f, true, 0f, 0f, hurt: false, dead: true);
+            RunStatus(logic, 0.1f, true, 0f, 0f, hurt: false, dead: false);
+            Assert.AreEqual(PlayerAnimState.Idle, logic.State);
+        }
+
         // ---------- whip pose ----------
 
         [Test]

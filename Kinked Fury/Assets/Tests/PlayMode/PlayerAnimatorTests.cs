@@ -26,6 +26,15 @@ namespace KinkedFury.Tests
             public Vector2 Velocity => CurrentVelocity;
         }
 
+        private class FakeStatus : MonoBehaviour, IPlayerStatus
+        {
+            public bool Hurt;
+            public bool Dead;
+
+            public bool IsHurt => Hurt;
+            public bool IsDead => Dead;
+        }
+
         private class FakeSwing : MonoBehaviour, ISwingPose
         {
             public SwingPhase CurrentPhase;
@@ -44,6 +53,7 @@ namespace KinkedFury.Tests
 
         private GameObject root;
         private FakeSwing swing;
+        private FakeStatus status;
         private Transform hand;
         private FakeMotion motion;
         private PlayerAnimator animator;
@@ -57,6 +67,7 @@ namespace KinkedFury.Tests
             root.SetActive(false); // wire everything before Awake runs
             motion = root.AddComponent<FakeMotion>();
             swing = root.AddComponent<FakeSwing>();
+            status = root.AddComponent<FakeStatus>();
             hand = new GameObject("Hand").transform;
             hand.SetParent(root.transform, false);
             hand.localPosition = RestHand;
@@ -71,6 +82,8 @@ namespace KinkedFury.Tests
                 SetField(state, MakeFrames(state, 4));
             }
             SetField("whip", MakeFrames("whip", 6)); // four frames for the extension, two for the retraction
+            SetField("hurt", MakeFrames("hurt", 4));
+            SetField("death", MakeFrames("death", 5));
             SetField("hand", hand);
             SetField("whipHandOffsets", FistOffsets);
             visual.SetActive(true);
@@ -295,6 +308,55 @@ namespace KinkedFury.Tests
             yield return null;
             StringAssert.StartsWith("fall_", spriteRenderer.sprite.name);
             Assert.AreEqual(RestHand.x, hand.localPosition.x, 0.0001f);
+        }
+
+        [UnityTest]
+        public IEnumerator Hurt_ShowsTheHurtFrames_ThenGoesBackToIdle()
+        {
+            yield return null;
+            Stand();
+
+            status.Hurt = true;
+            yield return null;
+            Assert.AreEqual(PlayerAnimState.Hurt, animator.State);
+            Assert.AreEqual("hurt_0", spriteRenderer.sprite.name, "starts on the white flash");
+
+            yield return new WaitForSeconds(0.8f); // 4 frames at 5.33 fps = 0.75 s
+            Assert.AreEqual("hurt_3", spriteRenderer.sprite.name, "a one-shot: holds its last frame");
+
+            status.Hurt = false;
+            yield return null;
+            StringAssert.StartsWith("idle_", spriteRenderer.sprite.name);
+        }
+
+        [UnityTest]
+        public IEnumerator Dead_PlaysTheFall_AndHoldsTheLastFrame_FacingTheSameWay()
+        {
+            yield return null;
+            RunLeft();
+            yield return null;
+            Stand();
+            motion.FacingDirection = -1;
+
+            status.Dead = true;
+            yield return null;
+            Assert.AreEqual("death_0", spriteRenderer.sprite.name);
+
+            yield return new WaitForSeconds(0.8f); // 5 frames at 10 fps
+            Assert.AreEqual(PlayerAnimState.Dead, animator.State);
+            Assert.AreEqual("death_4", spriteRenderer.sprite.name, "lies on the floor");
+            Assert.IsTrue(spriteRenderer.flipX, "she falls the way she was facing");
+        }
+
+        [UnityTest]
+        public IEnumerator WhipSwing_DoesNotShowWhileHurt()
+        {
+            yield return null;
+            Stand();
+            status.Hurt = true;
+            swing.CurrentPhase = SwingPhase.Holding;
+            yield return null;
+            StringAssert.StartsWith("hurt_", spriteRenderer.sprite.name);
         }
 
         [UnityTest]

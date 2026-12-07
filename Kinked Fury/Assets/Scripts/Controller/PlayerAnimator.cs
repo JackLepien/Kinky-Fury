@@ -30,6 +30,10 @@ namespace KinkedFury.Controller
         [SerializeField] private Sprite[] landing;
         [Tooltip("Whip throw, in order. The first Whip Extend Frames play while the whip extends, the rest while it retracts.")]
         [SerializeField] private Sprite[] whip;
+        [Tooltip("One-shot. The first frame is a white flash. Plays while the player is hurt (see PlayerHealth).")]
+        [SerializeField] private Sprite[] hurt;
+        [Tooltip("One-shot. Falls backwards and lies down; holds the last frame while the player is dead.")]
+        [SerializeField] private Sprite[] death;
 
         [Header("Frame rates (frames per second)")]
         [SerializeField, Min(0.1f)] private float idleFps = 8f;
@@ -38,6 +42,9 @@ namespace KinkedFury.Controller
         [SerializeField, Min(0.1f)] private float riseFps = 10f;
         [SerializeField, Min(0.1f)] private float fallFps = 10f;
         [SerializeField, Min(0.1f)] private float landingFps = 16f;
+        [Tooltip("The hurt animation should last about as long as Hurt Duration on PlayerHealth (frames / fps).")]
+        [SerializeField, Min(0.1f)] private float hurtFps = 5.33f; // 4 frames over 0.75 s
+        [SerializeField, Min(0.1f)] private float deathFps = 10f;
 
         [Header("Whip throw")]
         [Tooltip("How many of the whip frames play while the whip extends; the last of them is held while it stays out.")]
@@ -55,6 +62,7 @@ namespace KinkedFury.Controller
         private PlayerAnimationLogic logic;
         private IPlayerMotion motion;
         private ISwingPose swingPose;
+        private IPlayerStatus status;
         private Vector3 restHandPosition;
 
         /// <summary>First idle frame: a neutral pose to show where the player is drawn statically (the drawing menu).</summary>
@@ -67,6 +75,7 @@ namespace KinkedFury.Controller
             if (spriteRenderer == null) spriteRenderer = GetComponent<SpriteRenderer>();
             motion = GetComponentInParent<IPlayerMotion>();
             swingPose = GetComponentInParent<ISwingPose>(); // optional: without it there is no whip pose
+            status = GetComponentInParent<IPlayerStatus>(); // optional: without it there is no hurt or death
             if (hand != null) restHandPosition = hand.localPosition;
 
             if (spriteRenderer == null || motion == null)
@@ -84,7 +93,8 @@ namespace KinkedFury.Controller
         private void Update()
         {
             Vector2 velocity = motion.Velocity;
-            logic.Tick(Time.deltaTime, motion.IsGrounded, velocity.x, velocity.y);
+            logic.Tick(Time.deltaTime, motion.IsGrounded, velocity.x, velocity.y,
+                status != null && status.IsHurt, status != null && status.IsDead);
             Show();
         }
 
@@ -129,6 +139,8 @@ namespace KinkedFury.Controller
                 case PlayerAnimState.Rise: fps = riseFps; loop = true; return rise;
                 case PlayerAnimState.Fall: fps = fallFps; loop = true; return fall;
                 case PlayerAnimState.Landing: fps = landingFps; loop = false; return landing;
+                case PlayerAnimState.Hurt: fps = hurtFps; loop = false; return hurt;
+                case PlayerAnimState.Dead: fps = deathFps; loop = false; return death;
                 default: fps = idleFps; loop = true; return idle;
             }
         }
