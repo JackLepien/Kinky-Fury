@@ -1,3 +1,25 @@
+commit f16c74a8fc797f4054ac00b93234353eb4fa2f7d
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 22:56:16 2026 -0600
+
+    Level 1: back wall with soft shading, polygon ledge colliders, ceiling vines
+    
+    Add a darkened brick back wall with fading shadow strips along the walls,
+    floor and ceiling, use pillars_a for the back panels, trace ledge colliders
+    from the cleaned-up ledge art, remove the tall wall, and hang vine garlands
+    from the ceiling. Includes the updated tileset, the masked PSD source, the
+    FadeRight placeholder and the session transcript.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit 9f13fc21aee8e54814a63e4aa14ff72e5ec17ab6
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:35:55 2026 -0600
+
+    Update commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
 commit dfca18b60b4ffe74143db1a1baafdb5b3f2a823f
 Author: Jack Lepien <jacklepien@gmail.com>
 Date:   Sun Dec 6 21:35:55 2026 -0600
