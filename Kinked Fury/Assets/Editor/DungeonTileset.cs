@@ -56,6 +56,10 @@ namespace KinkedFury.EditorTools
                 // Doorways (the first has a gold edge).
                 P("door_gold", 64, 416, 64, 96, BottomCentre),
                 P("door_plain", 160, 416, 64, 96, BottomCentre),
+                // Hanging vine garlands (top edge attaches to the ceiling), cut apart from one strip.
+                P("vine_a", 608, 480, 64, 35, TopCentre),
+                P("vine_b", 673, 480, 62, 26, TopCentre),
+                P("vine_c", 736, 480, 77, 32, TopCentre),
                 // Back-wall panels with pillars.
                 P("pillars_a", 352, 416, 96, 160, BottomCentre),
                 P("pillars_b", 480, 448, 96, 128, BottomCentre),

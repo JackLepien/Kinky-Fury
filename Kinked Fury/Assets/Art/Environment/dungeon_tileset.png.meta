@@ -140,6 +140,15 @@ TextureImporter:
   - first:
       213: -2868127248395244104
     second: brick_tile
+  - first:
+      213: 6282218860460654352
+    second: vine_a
+  - first:
+      213: 2415433712777248350
+    second: vine_b
+  - first:
+      213: 567126311311778379
+    second: vine_c
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -503,6 +512,72 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: vine_a
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 189
+        width: 64
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f340bd4ccee2750800000000000000
+      internalID: 6282218860460654352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vine_b
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 198
+        width: 62
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e379c0a28558120800000000000000
+      internalID: 2415433712777248350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vine_c
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 192
+        width: 77
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4224881066ded700800000000000000
+      internalID: 567126311311778379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: pillars_a
       rect:
         serializedVersion: 2
@@ -761,6 +836,9 @@ TextureImporter:
       torch_4: 8954718260495684846
       torch_5: 55424227239665773
       torch_6: -8049743237176467672
+      vine_a: 6282218860460654352
+      vine_b: 2415433712777248350
+      vine_c: 567126311311778379
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: ee1b4ad8a59fd594ab39aab4d1afd889
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1171231497370044463
+    second: dungeon_tileset_Masked_0
+  - first:
+      213: 8534266128235670680
+    second: dungeon_tileset_Masked_1
+  - first:
+      213: 4052118653970030278
+    second: dungeon_tileset_Masked_2
+  - first:
+      213: 4769024018142606674
+    second: dungeon_tileset_Masked_3
+  - first:
+      213: 7206950334726851608
+    second: dungeon_tileset_Masked_4
+  - first:
+      213: -3385426507316315632
+    second: dungeon_tileset_Masked_5
+  - first:
+      213: -2489481255974561381
+    second: dungeon_tileset_Masked_6
+  - first:
+      213: 3265186955410022169
+    second: dungeon_tileset_Masked_7
+  - first:
+      213: 3547131278774969724
+    second: dungeon_tileset_Masked_8
+  - first:
+      213: -7577007915932720266
+    second: dungeon_tileset_Masked_9
+  - first:
+      213: -8890042043994389876
+    second: dungeon_tileset_Masked_10
+  - first:
+      213: 4645910391485873359
+    second: dungeon_tileset_Masked_11
+  - first:
+      213: -7804934636836982873
+    second: dungeon_tileset_Masked_12
+  - first:
+      213: -1296840650763663945
+    second: dungeon_tileset_Masked_13
+  - first:
+      213: 682921004644677834
+    second: dungeon_tileset_Masked_14
+  - first:
+      213: -2670144144280445324
+    second: dungeon_tileset_Masked_15
+  - first:
+      213: 2364429966333968609
+    second: dungeon_tileset_Masked_16
+  - first:
+      213: 3598857611131807681
+    second: dungeon_tileset_Masked_17
+  - first:
+      213: -865611542308053757
+    second: dungeon_tileset_Masked_18
+  - first:
+      213: 7148886482889750394
+    second: dungeon_tileset_Masked_19
+  - first:
+      213: -795243771574024496
+    second: dungeon_tileset_Masked_20
+  - first:
+      213: -5492895529622913095
+    second: dungeon_tileset_Masked_21
+  - first:
+      213: 8509883437112654320
+    second: dungeon_tileset_Masked_22
+  - first:
+      213: -8215812294383433343
+    second: dungeon_tileset_Masked_23
+  - first:
+      213: -8165854639035184175
+    second: dungeon_tileset_Masked_24
+  - first:
+      213: -4064240544930920902
+    second: dungeon_tileset_Masked_25
+  - first:
+      213: 8447839834314681904
+    second: dungeon_tileset_Masked_26
+  - first:
+      213: 3128671272967842752
+    second: dungeon_tileset_Masked_27
+  - first:
+      213: -6182138759753371900
+    second: dungeon_tileset_Masked_28
+  - first:
+      213: -2672873938742526830
+    second: dungeon_tileset_Masked_29
+  - first:
+      213: -2328111156056283095
+    second: dungeon_tileset_Masked_30
+  - first:
+      213: -8651919619374882389
+    second: dungeon_tileset_Masked_31
+  - first:
+      213: -3383870056295712559
+    second: dungeon_tileset_Masked_32
+  - first:
+      213: 903194098826252190
+    second: dungeon_tileset_Masked_33
+  - first:
+      213: -947103853463903638
+    second: dungeon_tileset_Masked_34
+  - first:
+      213: -484924242316307280
+    second: dungeon_tileset_Masked_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 511
+        width: 258
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d772899823febfe0800000000000000
+      internalID: -1171231497370044463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 479
+        width: 194
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ca220c3ddcf6670800000000000000
+      internalID: 8534266128235670680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_2
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 575
+        width: 95
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce1e9d52740c3830800000000000000
+      internalID: 4052118653970030278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_3
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 511
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25532beb31afe2240800000000000000
+      internalID: 4769024018142606674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_4
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 319
+        width: 130
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cc647352b340460800000000000000
+      internalID: 7206950334726851608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_5
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 319
+        width: 130
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a3832478c8401d0800000000000000
+      internalID: -3385426507316315632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_6
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 417
+        width: 55
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9994aeccf5937dd0800000000000000
+      internalID: -2489481255974561381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_7
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 385
+        width: 119
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f147a7c36405d20800000000000000
+      internalID: 3265186955410022169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_8
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 286
+        width: 322
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c752f03ca11f93130800000000000000
+      internalID: 3547131278774969724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_9
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 364
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673e186f17f09d690800000000000000
+      internalID: -7577007915932720266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_10
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 332
+        width: 119
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c824d69ccd930a480800000000000000
+      internalID: -8890042043994389876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_11
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 191
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccbfcec2e6997040800000000000000
+      internalID: 4645910391485873359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_12
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 191
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af6034dc4d4fa390800000000000000
+      internalID: -7804934636836982873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_13
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 191
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b502f09c42b00ee0800000000000000
+      internalID: -1296840650763663945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_14
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 127
+        width: 31
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8bf7319093a7900800000000000000
+      internalID: 682921004644677834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_15
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 127
+        width: 64
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e131d3c0eb1fad0800000000000000
+      internalID: -2670144144280445324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_16
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 127
+        width: 33
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e000afe68420d020800000000000000
+      internalID: 2364429966333968609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_17
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 127
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7e8b40ee5b1f130800000000000000
+      internalID: 3598857611131807681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_18
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 188
+        width: 66
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d104373eabcf3f0800000000000000
+      internalID: -865611542308053757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_19
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 197
+        width: 64
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a773c383162f53360800000000000000
+      internalID: 7148886482889750394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_20
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 191
+        width: 79
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d60d7dc00ab6f4f0800000000000000
+      internalID: -795243771574024496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_21
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 127
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfbe705e9055c3b0800000000000000
+      internalID: -5492895529622913095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9741516ed291670800000000000000
+      internalID: 8509883437112654320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 127
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1890dfb5f329bfd80800000000000000
+      internalID: -8215812294383433343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_24
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 37
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db05d8687e0dae80800000000000000
+      internalID: -8165854639035184175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_25
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 71
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3607a5f1cae897c0800000000000000
+      internalID: -4064240544930920902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_26
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 77
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ea8bb1291cc3570800000000000000
+      internalID: 8447839834314681904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_27
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 74
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cba73442f54b6b20800000000000000
+      internalID: 3128671272967842752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_28
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 78
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fe9b86d81a43aa0800000000000000
+      internalID: -6182138759753371900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_29
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c3adf605b08ead0800000000000000
+      internalID: -2672873938742526830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_30
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 37
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92824a90d33e0bfd0800000000000000
+      internalID: -2328111156056283095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_31
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 37
+        width: 14
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba16ded22f43ee780800000000000000
+      internalID: -8651919619374882389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_32
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 37
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8b960cc141a01d0800000000000000
+      internalID: -3383870056295712559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_33
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 37
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f84cf5f3ac88c00800000000000000
+      internalID: 903194098826252190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_34
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 37
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6261e030163bd2f0800000000000000
+      internalID: -947103853463903638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dungeon_tileset_Masked_35
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 37
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4d2c988f33549f0800000000000000
+      internalID: -484924242316307280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dungeon_tileset_Masked_0: -1171231497370044463
+      dungeon_tileset_Masked_1: 8534266128235670680
+      dungeon_tileset_Masked_10: -8890042043994389876
+      dungeon_tileset_Masked_11: 4645910391485873359
+      dungeon_tileset_Masked_12: -7804934636836982873
+      dungeon_tileset_Masked_13: -1296840650763663945
+      dungeon_tileset_Masked_14: 682921004644677834
+      dungeon_tileset_Masked_15: -2670144144280445324
+      dungeon_tileset_Masked_16: 2364429966333968609
+      dungeon_tileset_Masked_17: 3598857611131807681
+      dungeon_tileset_Masked_18: -865611542308053757
+      dungeon_tileset_Masked_19: 7148886482889750394
+      dungeon_tileset_Masked_2: 4052118653970030278
+      dungeon_tileset_Masked_20: -795243771574024496
+      dungeon_tileset_Masked_21: -5492895529622913095
+      dungeon_tileset_Masked_22: 8509883437112654320
+      dungeon_tileset_Masked_23: -8215812294383433343
+      dungeon_tileset_Masked_24: -8165854639035184175
+      dungeon_tileset_Masked_25: -4064240544930920902
+      dungeon_tileset_Masked_26: 8447839834314681904
+      dungeon_tileset_Masked_27: 3128671272967842752
+      dungeon_tileset_Masked_28: -6182138759753371900
+      dungeon_tileset_Masked_29: -2672873938742526830
+      dungeon_tileset_Masked_3: 4769024018142606674
+      dungeon_tileset_Masked_30: -2328111156056283095
+      dungeon_tileset_Masked_31: -8651919619374882389
+      dungeon_tileset_Masked_32: -3383870056295712559
+      dungeon_tileset_Masked_33: 903194098826252190
+      dungeon_tileset_Masked_34: -947103853463903638
+      dungeon_tileset_Masked_35: -484924242316307280
+      dungeon_tileset_Masked_4: 7206950334726851608
+      dungeon_tileset_Masked_5: -3385426507316315632
+      dungeon_tileset_Masked_6: -2489481255974561381
+      dungeon_tileset_Masked_7: 3265186955410022169
+      dungeon_tileset_Masked_8: 3547131278774969724
+      dungeon_tileset_Masked_9: -7577007915932720266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -27,8 +27,11 @@ namespace KinkedFury.EditorTools
         private const float Ppu = PlayerSpriteSheets.PixelsPerUnit;
 
         // Sorting: back panels, torches, then solid pieces, then the player (order 0) and whip (5).
+        private const int BackgroundOrder = -5;
+        private const int ShadeOrder = -4;
         private const int PanelOrder = -3;
         private const int TorchOrder = -2;
+        private const int VineOrder = -2;
         private const int SolidOrder = -1;
 
         private const float GroundTiles = 13f;          // slab tiles across the floor
@@ -44,6 +47,10 @@ namespace KinkedFury.EditorTools
         private static readonly float CeilingTopY = CeilingBottomY + 32f / Ppu;
 
         private static readonly Color Underground = new Color(10f / 255f, 2f / 255f, 13f / 255f); // the slab's own bottom colour
+        // The back wall uses the same brick as the end walls, darkened so the platforms and the player stand out.
+        private static readonly Color BackWall = new Color(0.6f, 0.6f, 0.7f);
+        private static readonly Color Shade = new Color(Underground.r, Underground.g, Underground.b, 0.85f);
+        private const float ShadeDepth = 3.5f; // how far the soft shadow reaches into the room
         private static readonly Color DummyColour = new Color(0.55f, 0.15f, 0.2f);
 
         [MenuItem("Kinked Fury/Create or Update Level 1")]
@@ -67,7 +74,9 @@ namespace KinkedFury.EditorTools
             RemoveTestRoom();
             var level = new GameObject("Level").transform;
             BuildGroundAndWalls(level);
+            BuildBackWall(level);
             BuildCeiling(level);
+            BuildCeilingVines(level);
             BuildPlatforms(level);
             BuildWhipChallenges(level);
             BuildScenery(level);
@@ -76,6 +85,8 @@ namespace KinkedFury.EditorTools
 
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene, ScenePath);
+            if (tilesetPixels != null) Object.DestroyImmediate(tilesetPixels);
+            tilesetPixels = null;
             Debug.Log("Level 1 saved to " + ScenePath);
         }
 
@@ -131,13 +142,97 @@ namespace KinkedFury.EditorTools
             collider.offset = offset;
         }
 
-        /// <summary>A floating ledge whose top surface is at topY. Only its top 12 px is solid.</summary>
+        private const int LedgeSolidRows = 12; // only the top 12 px of a ledge is solid; the dripping underside is decoration
+
+        private static Texture2D tilesetPixels; // the tileset's pixels, read straight from the PNG for shaping colliders
+
+        /// <summary>
+        /// A floating ledge whose top surface is at topY. Its collider follows the visible pixels of the top 12 px,
+        /// so cut-away corners and cleared areas of the art are not solid.
+        /// </summary>
         private static void Ledge(Transform parent, string sprite, float centreX, float topY)
         {
             GameObject ledge = Plain(parent, $"Ledge {sprite} ({centreX:0.#}, {topY:0.#})", sprite, new Vector2(centreX, topY), SolidOrder);
-            float width = ledge.GetComponent<SpriteRenderer>().sprite.rect.width / Ppu;
-            Box(ledge, new Vector2(width, Units(12f)), new Vector2(0f, -Units(6f)));
+            var collider = ledge.AddComponent<PolygonCollider2D>();
+            Vector2[][] paths = LedgePaths(ledge.GetComponent<SpriteRenderer>().sprite);
+            collider.pathCount = paths.Length;
+            for (int i = 0; i < paths.Length; i++) collider.SetPath(i, paths[i]);
         }
+
+        /// <summary>
+        /// Outline(s) of the opaque pixels in the sprite's top rows, in the sprite's local space (top-centre pivot):
+        /// along each column group, the first opaque pixel gives the top edge and the last opaque pixel within the
+        /// solid rows gives the bottom edge. Runs of columns with the same edges are merged into single segments.
+        /// </summary>
+        private static Vector2[][] LedgePaths(Sprite sprite)
+        {
+            if (tilesetPixels == null)
+            {
+                tilesetPixels = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+                tilesetPixels.LoadImage(File.ReadAllBytes(DungeonTileset.Path));
+            }
+
+            var rect = sprite.rect;
+            int width = (int)rect.width, height = (int)rect.height, left = (int)rect.x, top = (int)rect.yMax;
+            int rows = Mathf.Min(LedgeSolidRows, height);
+
+            // Per column: first and last opaque row (counted down from the sprite's top), or -1 when empty.
+            var first = new int[width];
+            var last = new int[width];
+            for (int x = 0; x < width; x++)
+            {
+                first[x] = last[x] = -1;
+                for (int row = 0; row < rows; row++)
+                {
+                    if (tilesetPixels.GetPixel(left + x, top - 1 - row).a < 0.5f) continue;
+                    if (first[x] < 0) first[x] = row;
+                    last[x] = row;
+                }
+            }
+
+            var paths = new System.Collections.Generic.List<Vector2[]>();
+            int start = 0;
+            while (start < width)
+            {
+                if (first[start] < 0) { start++; continue; }
+                int end = start;
+                while (end + 1 < width && first[end + 1] >= 0) end++;
+
+                // Left to right along the top edge, then right to left along the bottom edge, one step per column.
+                var outline = new System.Collections.Generic.List<Vector2>();
+                for (int x = start; x <= end; x++)
+                {
+                    outline.Add(LedgePoint(x, first[x], width));
+                    outline.Add(LedgePoint(x + 1, first[x], width));
+                }
+                for (int x = end; x >= start; x--)
+                {
+                    outline.Add(LedgePoint(x + 1, last[x] + 1, width));
+                    outline.Add(LedgePoint(x, last[x] + 1, width));
+                }
+                RemoveRedundantPoints(outline);
+                paths.Add(outline.ToArray());
+                start = end + 1;
+            }
+            return paths.ToArray();
+        }
+
+        /// <summary>Drops repeated points and points on a straight run, so a stepped edge keeps only its corners.</summary>
+        private static void RemoveRedundantPoints(System.Collections.Generic.List<Vector2> points)
+        {
+            for (int i = points.Count - 1; i >= 0; i--)
+            {
+                Vector2 previous = points[(i + points.Count - 1) % points.Count];
+                Vector2 next = points[(i + 1) % points.Count];
+                Vector2 point = points[i];
+                bool repeated = (point - previous).sqrMagnitude < 1e-10f;
+                bool straight = Mathf.Abs((point.x - previous.x) * (next.y - point.y) - (point.y - previous.y) * (next.x - point.x)) < 1e-8f;
+                if ((repeated || straight) && points.Count > 3) points.RemoveAt(i);
+            }
+        }
+
+        /// <summary>A corner at pixel column x (the left edge of that column) and pixel row y (the top edge of that row).</summary>
+        private static Vector2 LedgePoint(int x, int row, int width) => new Vector2((x - width * 0.5f) / Ppu, -row / Ppu);
 
         private static void Dummy(Transform parent, string name, Vector2 centre, Vector2 size)
         {
@@ -192,6 +287,40 @@ namespace KinkedFury.EditorTools
             Box(right, new Vector2(wallWidth, wallHeight), new Vector2(0f, wallHeight * 0.5f));
         }
 
+        /// <summary>The brick back wall filling the room between the floor and the ceiling, behind everything else.</summary>
+        private static void BuildBackWall(Transform level)
+        {
+            float width = Units(192f) * GroundTiles;
+            GameObject back = Tiled(level, "Back wall", "brick_tile", new Vector2(GroundCentreX, 0f), new Vector2(width, CeilingBottomY), BackgroundOrder);
+            back.GetComponent<SpriteRenderer>().color = BackWall;
+
+            // Soft shadows where the back wall meets the solid pieces, so the brightness steps down gradually
+            // instead of in one hard line. Drawn above the back wall and below the pillars and torches.
+            float half = width * 0.5f;
+            float roomHeight = CeilingBottomY;
+            Shadow(level, "Shade left", new Vector2(GroundCentreX - half + ShadeDepth * 0.5f, roomHeight * 0.5f), new Vector2(ShadeDepth, roomHeight), 0f);
+            Shadow(level, "Shade right", new Vector2(GroundCentreX + half - ShadeDepth * 0.5f, roomHeight * 0.5f), new Vector2(ShadeDepth, roomHeight), 180f);
+            Shadow(level, "Shade floor", new Vector2(GroundCentreX, ShadeDepth * 0.5f), new Vector2(ShadeDepth, width), 90f);
+            Shadow(level, "Shade ceiling", new Vector2(GroundCentreX, roomHeight - ShadeDepth * 0.5f), new Vector2(ShadeDepth, width), -90f);
+        }
+
+        /// <summary>
+        /// A black-to-clear strip: its solid side faces the edge it shades. The sprite is solid on its left, so
+        /// the rotation turns that side towards the edge; size is (depth across the fade, length along the edge).
+        /// </summary>
+        private static void Shadow(Transform parent, string name, Vector2 centre, Vector2 size, float rotation)
+        {
+            var go = new GameObject(name);
+            go.transform.SetParent(parent, false);
+            go.transform.position = centre;
+            go.transform.rotation = Quaternion.Euler(0f, 0f, rotation);
+            go.transform.localScale = new Vector3(size.x, size.y, 1f);
+            var renderer = go.AddComponent<SpriteRenderer>();
+            renderer.sprite = PlaceholderSprites.FadeRight;
+            renderer.color = Shade;
+            renderer.sortingOrder = ShadeOrder;
+        }
+
         /// <summary>
         /// A solid ceiling over the whole room, capping the end walls too: a left end piece, a middle that tiles
         /// across, and a right end piece. One collider covers the lot.
@@ -213,6 +342,33 @@ namespace KinkedFury.EditorTools
             Tiled(ceiling.transform, "Ceiling middle", "ceiling_mid", new Vector2(left + endWidth, CeilingBottomY),
                 new Vector2(right - left - 2f * endWidth, thickness), SolidOrder);
             Plain(ceiling.transform, "Ceiling right", "ceiling_R", new Vector2(right - endWidth, CeilingBottomY), SolidOrder);
+        }
+
+        /// <summary>
+        /// Set dressing: vine garlands hanging from the ceiling's underside along the whole room. Pieces, flips and
+        /// gaps are picked with a fixed seed, so the layout is the same every time the builder runs.
+        /// </summary>
+        private static void BuildCeilingVines(Transform level)
+        {
+            string[] pieces = { "vine_a", "vine_b", "vine_c" };
+            float roomLeft = GroundCentreX - Units(192f) * GroundTiles * 0.5f;
+            float roomRight = GroundCentreX + Units(192f) * GroundTiles * 0.5f;
+            var random = new System.Random(11);
+            var vines = new GameObject("Ceiling vines").transform;
+            vines.SetParent(level, false);
+
+            float x = roomLeft;
+            int index = 0;
+            while (true)
+            {
+                string name = pieces[random.Next(pieces.Length)];
+                float width = DungeonTileset.Get(name).rect.width / Ppu;
+                if (x + width > roomRight) break;
+
+                GameObject vine = Plain(vines, $"Vine {++index}", name, new Vector2(x + width * 0.5f, CeilingBottomY), VineOrder);
+                vine.GetComponent<SpriteRenderer>().flipX = random.Next(2) == 0;
+                x += width + (float)random.NextDouble() * 4f; // a gap of up to 4 units before the next garland
+            }
         }
 
         /// <summary>
@@ -239,14 +395,10 @@ namespace KinkedFury.EditorTools
             Dummy(level, "Enemy spot: melee (ground)", new Vector2(33f, 1.5f), new Vector2(1.5f, 3f));
             Dummy(level, "Enemy spot: flying (air)", new Vector2(47f, 5.5f), new Vector2(1.5f, 1.5f));
 
-            // A tall wall (3.6, taller than the 2.75 jump) with a target behind it. Ledges lead up onto its cap
-            // so it never blocks the way; the target behind it rewards a tall, arcing shape from the ground.
-            float wallWidth = Units(96f);
-            GameObject wall = Tiled(level, "Tall wall", "brick_tile", new Vector2(60f, 0f), new Vector2(wallWidth, 3.3f), SolidOrder);
-            Box(wall, new Vector2(wallWidth, 3.3f), new Vector2(0f, 1.65f));
-            Ledge(level, "ledge_plain_long", 60f, 3.6f);     // the wall's cap
-            Ledge(level, "ledge_plain_short", 53.5f, 1.8f);  // a step up to the cap
-            Dummy(level, "Target: behind the wall", new Vector2(65.5f, 1.5f), new Vector2(1.5f, 3f));
+            // A high ledge (3.6, taller than the 2.75 jump) reached by a step, with a target on the ground beyond it.
+            Ledge(level, "ledge_plain_long", 60f, 3.6f);
+            Ledge(level, "ledge_plain_short", 53.5f, 1.8f);  // a step up to the high ledge
+            Dummy(level, "Target: ground past the high ledge", new Vector2(65.5f, 1.5f), new Vector2(1.5f, 3f));
 
             // The ranged enemy's spot: a far ledge reached by a step, so it can be hit from a distance (long
             // shapes) or from close by after climbing.
@@ -264,7 +416,7 @@ namespace KinkedFury.EditorTools
             float[] panelX = { -5f, 30f, 58f, 84f };
             for (int i = 0; i < panelX.Length; i++)
             {
-                Plain(level, $"Pillars {i + 1}", "pillars_b", new Vector2(panelX[i], 0f), PanelOrder);
+                Plain(level, $"Pillars {i + 1}", "pillars_a", new Vector2(panelX[i], 0f), PanelOrder);
                 for (int side = -1; side <= 1; side += 2)
                 {
                     string label = side < 0 ? "L" : "R";

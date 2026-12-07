@@ -21,23 +21,28 @@ namespace KinkedFury.EditorTools
             _ = Square;
             _ = Triangle;
             _ = Circle;
+            _ = FadeRight;
         }
 
-        public static Sprite Square => LoadOrCreate("Square", (x, y) => true);
+        public static Sprite Square => LoadOrCreate("Square", (x, y) => 1f);
+
+        /// <summary>White that is solid along the left edge and fades to clear along the right: tint it black and
+        /// stretch or rotate it to make soft shadows along the edges of solid pieces.</summary>
+        public static Sprite FadeRight => LoadOrCreate("FadeRight", (x, y) => 1f - x);
 
         /// <summary>Isoceles triangle, apex at the top centre, base along the bottom edge.</summary>
         public static Sprite Triangle => LoadOrCreate("Triangle", (x, y) =>
         {
             // y is measured from the top: half-width grows linearly from 0 at the apex to 0.5 at the base.
             float halfWidth = y * 0.5f;
-            return Mathf.Abs(x - 0.5f) <= halfWidth;
+            return Mathf.Abs(x - 0.5f) <= halfWidth ? 1f : 0f;
         });
 
         public static Sprite Circle => LoadOrCreate("Circle", (x, y) =>
-            (x - 0.5f) * (x - 0.5f) + (y - 0.5f) * (y - 0.5f) <= 0.25f);
+            (x - 0.5f) * (x - 0.5f) + (y - 0.5f) * (y - 0.5f) <= 0.25f ? 1f : 0f);
 
-        // inside(x, y) takes coordinates normalised to 0..1 with y = 0 at the TOP of the image.
-        private static Sprite LoadOrCreate(string name, System.Func<float, float, bool> inside)
+        // alpha(x, y) takes coordinates normalised to 0..1 with y = 0 at the TOP of the image, and returns 0..1.
+        private static Sprite LoadOrCreate(string name, System.Func<float, float, float> alpha)
         {
             string path = $"{Folder}/{name}.png";
             Sprite existing = AssetDatabase.LoadAssetAtPath<Sprite>(path);
@@ -54,7 +59,7 @@ namespace KinkedFury.EditorTools
                     float yFromTop = (row + 0.5f) / Size;
                     // Texture rows run bottom-up, so flip.
                     pixels[(Size - 1 - row) * Size + col] =
-                        inside(x, yFromTop) ? new Color32(255, 255, 255, 255) : new Color32(0, 0, 0, 0);
+                        new Color32(255, 255, 255, (byte)Mathf.RoundToInt(255f * Mathf.Clamp01(alpha(x, yFromTop))));
                 }
             }
             texture.SetPixels32(pixels);
