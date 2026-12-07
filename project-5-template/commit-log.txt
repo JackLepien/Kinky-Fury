@@ -1,14 +1,43 @@
+commit dfca18b60b4ffe74143db1a1baafdb5b3f2a823f
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:35:55 2026 -0600
+
+    Add Level 1 ceiling and walls session transcript; sync generated solution file
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit 0973ed95d063d2f88a426cab7e57190047028cab
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:35:03 2026 -0600
+
+    Level 1: add ceiling, seamless brick walls extended past the camera, underground fill fix
+    
+    Slice the ceiling into left, middle and right pieces, replace brick_block
+    with a seamless brick_tile, widen the end walls to six tiles and extend them
+    into the underground, and start the underground fill at the floor surface so
+    no holes show through the slab.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit 1b35bd7b7b6ed56474ab4ffbec11ca5df1f0c232
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:08:06 2026 -0600
+
+    Update commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
 commit 5246d928df539eff0d8c6583123b1534a3dd0eb9
-Author: Jack Lepien
-Date:   2026-12-06 21:08:06 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:08:06 2026 -0600
 
     Add transcript for whip animation and Level 1 session
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 148501bd9b3c8efeb4c982bc91c2b87e29c9edf2
-Author: Jack Lepien
-Date:   2026-12-06 21:07:41 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:07:41 2026 -0600
 
     Add Level 1: one long room built from the dungeon tileset
     
@@ -22,22 +51,22 @@ Date:   2026-12-06 21:07:41 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit b6f6a14ce3d82c678eb1ddcb51ab5553df565001
-Author: Jack Lepien
-Date:   2026-12-06 21:00:35 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 21:00:35 2026 -0600
 
     Added New Art Assets
 
 commit 7ae3e9a28bd88f617e72132406e8f7d01d0ac4da
-Author: Jack Lepien
-Date:   2026-12-06 20:36:36 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 20:36:36 2026 -0600
 
     Update commit log
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 5bfcc122a40ed967dc32cc5befcd5383bf1f5f3e
-Author: Jack Lepien
-Date:   2026-12-06 20:36:30 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 20:36:30 2026 -0600
 
     Play the whip throw animation during whip swings
     
@@ -54,8 +83,8 @@ Date:   2026-12-06 20:36:30 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 3311309302e7b9281437c2bd980833cc499dc61e
-Author: Jack Lepien
-Date:   2026-12-06 20:36:30 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 20:36:30 2026 -0600
 
     Add whip throw sprite sheet and fix player sprite scale
     
@@ -71,32 +100,32 @@ Date:   2026-12-06 20:36:30 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit a233c43e0a3dbfb9c732ad1aa3ddded13c28db17
-Author: Jack Lepien
-Date:   2026-12-06 19:35:55 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 19:35:55 2026 -0600
 
     Add transcript for project audit and Spearwoman sprites session
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 02bfe63739ad89974162e6c7835340b54ff947f5
-Author: Jack Lepien
-Date:   2026-12-06 19:07:31 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 19:07:31 2026 -0600
 
     Update commit log
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 243c996e99c4d68c9f4e7035d826d9b653c9ae81
-Author: Jack Lepien
-Date:   2026-12-06 19:07:24 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 19:07:24 2026 -0600
 
     Add whip sound effects and credits file
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 328726b488ca5ef10feaf5cc969200583f31f957
-Author: Jack Lepien
-Date:   2026-12-06 19:07:24 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 19:07:24 2026 -0600
 
     Replace hunter art with Spearwoman player sprites
     
@@ -111,24 +140,24 @@ Date:   2026-12-06 19:07:24 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit efbcb3a2d6375323764d95a306ed7a393b8c3978
-Author: JackLepien
-Date:   2026-11-30 17:44:03 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 17:44:03 2026 -0600
 
     Added Transcripts, Updated GitLog
     
     Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 commit a5e6de94f728f5ff20f636a0f99a848257ec1f58
-Author: JackLepien
-Date:   2026-11-30 17:11:14 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 17:11:14 2026 -0600
 
     Add Unity AI Assistant custom instructions file
     
     Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 commit 1814eba84a0db73ffdf1e55ce6b914f8cdc694db
-Author: JackLepien
-Date:   2026-11-30 17:11:13 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 17:11:13 2026 -0600
 
     Fix order-dependent WhipFacingTests failure in full PlayMode runs
     
@@ -141,8 +170,8 @@ Date:   2026-11-30 17:11:13 -0600
     Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 commit 9e3c398304ad1a4075d26d9d6ec32ab1678cbe21
-Author: JackLepien
-Date:   2026-11-30 16:38:22 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 16:38:22 2026 -0600
 
     Stop rise and fall animations flickering between mismatched poses
     
@@ -154,16 +183,16 @@ Date:   2026-11-30 16:38:22 -0600
     Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 commit 178435d4a3b7a2b2cbdffb72d8f3f10cab5bcdab
-Author: JackLepien
-Date:   2026-11-30 16:27:59 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 16:27:59 2026 -0600
 
     Add Unity AI Assistant package
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit bc81d18d23ab7ec0a7ab0026ca67c6b5ae9d81d6
-Author: JackLepien
-Date:   2026-11-30 16:27:59 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 16:27:59 2026 -0600
 
     Use standalone idle spritesheet for the player idle animation
     
@@ -175,68 +204,68 @@ Date:   2026-11-30 16:27:59 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit d7ab68600ab85c7484d48315d7d98b6aa50b8c2b
-Author: Jack Lepien
-Date:   2026-11-30 06:13:43 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 06:13:43 2026 -0600
 
     Added Transcripts, Updated GitLog
 
 commit f8f4c22fff4bddb4977b8f8f35368be86cd4dabf
-Author: Jack Lepien
-Date:   2026-11-30 06:09:49 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 06:09:49 2026 -0600
 
     Added Character Art, Camera Follow
 
 commit 5cb4e4bd6cd694f6333ce3e3284c232e0e78ff1e
-Author: Jack Lepien
-Date:   2026-11-30 05:00:19 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 05:00:19 2026 -0600
 
     Added New Damage System
 
 commit d16919082ca0a40cbd78a7f758eb2a6edf64a7a7
-Author: Jack Lepien
-Date:   2026-11-30 03:53:08 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 03:53:08 2026 -0600
 
     Updated gitlog, transcripts
 
 commit 199bd44dd68990b71450938f832367a878110290
-Author: Jack Lepien
-Date:   2026-11-30 03:47:52 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 03:47:52 2026 -0600
 
     Added Character Controller, Whip Drawing Menu, Whip Loadout System
 
 commit f01bcee44f2061aa0036bf3e0f58af733b8730e8
-Author: Jack Lepien
-Date:   2026-11-30 02:24:36 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 02:24:36 2026 -0600
 
     Added Character Controller
 
 commit b8dc5ab0525e704cc6be5b729633d2e85a2e6a06
-Author: Jack Lepien
-Date:   2026-11-30 01:55:09 -0600
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Nov 30 01:55:09 2026 -0600
 
     Regenerate commit log
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit bf9293bbc7f9b4467617bd4c975611a89be2002c
-Author: JackLepien
-Date:   2026-11-09 17:39:52 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 9 17:39:52 2026 -0600
 
     Update commit log
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 31f89a607b80ab623c9d9e96117cc293d1fa81b1
-Author: JackLepien
-Date:   2026-11-09 17:32:49 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 9 17:32:49 2026 -0600
 
     Add transcript for whip feel and preset cleanup session
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 8436362881e769567c8a5987fa8a16e7d8b542ee
-Author: JackLepien
-Date:   2026-11-09 17:19:17 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Nov 9 17:19:17 2026 -0600
 
     Add whip sweep/retract easing and remove stroke presets
     
@@ -250,8 +279,8 @@ Date:   2026-11-09 17:19:17 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit b4dd4d1b90fbb8a47244a3169343eb0b113fac51
-Author: JackLepien
-Date:   2026-11-08 16:08:46 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Sun Nov 8 16:08:46 2026 -0600
 
     Add swappable stroke pipeline, whip playback, and test setup
     
@@ -269,22 +298,21 @@ Date:   2026-11-08 16:08:46 -0600
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit e9f3af5947b214fa06617eea9d7b51df3be4302b
-Author: JackLepien
-Date:   2026-11-08 15:35:14 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Sun Nov 8 15:35:14 2026 -0600
 
     Updated .gitignore
 
 commit f9c1bdf00ee2251cc2315d0d3ed056dadb952cb1
-Author: JackLepien
-Date:   2026-11-01 23:57:48 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Sun Nov 1 23:57:48 2026 -0600
 
     Init Commit with Completed Pitch
     
     Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 commit 1cc198f321a2f34f2bcdc2034261fc51fa4afa98
-Author: JackLepien
-Date:   2026-11-01 22:40:26 -0600
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Sun Nov 1 22:40:26 2026 -0600
 
     Initial commit
-
