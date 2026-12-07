@@ -56,6 +56,9 @@ When the Developer directs the Agent to save a transcript, save the entire text 
 
 - The whip pipeline is: raw mouse stroke -> ordered list of swappable stroke processors (resample, Ramer-Douglas-Peucker simplify, Catmull-Rom smooth) -> processed points -> stat derivation -> whip playback and collider. Processors and stat derivation are plain C# with no scene dependencies so they can be unit tested. Decision: the Developer chose the "Simplify > Spline" chain after comparing alternatives by feel, and the other presets were removed. `WhipDrawingTester` builds that chain from two Inspector values (simplify tolerance, spline samples per segment); the other processors stay as tested building blocks (Resample is also used for the hit circles). Whip playback (`WhipAttack`) is tuned in the Inspector: sweep speed, hold time, extend/retract easing curves, retract time.
 - Hard cap on whip length; loadout of 2-3 saved shapes.
+- Damage is by zone along the whip (root half, middle base, tip double and only when fully out), not by overall length; defense is computed from height but unused. See `spec.md` and `research.md` for the decisions.
+- The player and enemies share conventions: rules that need no scene are plain C# with EditMode tests (`JumpLogic`, `PlayerAnimationLogic`, `SpriteClipTimeline`), behaviours are thin MonoBehaviours, animations are sprite arrays (enemies use `SpriteClipSet` assets and `SpriteClipPlayer`), and enemies avoid the player and each other with `Physics2D.IgnoreCollision` rather than physics layers.
+- Level 1, the slicing of sprite sheets and the enemy prefabs are produced by editor menu items under **Kinked Fury**; change the tools, not the generated scene. Remaining work is in `handoff.md`.
 
 ## Agent authority and boundaries
 
