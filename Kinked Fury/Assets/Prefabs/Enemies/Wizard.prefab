@@ -11,6 +11,9 @@ GameObject:
   - component: {fileID: 3475133249639421643}
   - component: {fileID: 7578105295218384065}
   - component: {fileID: 7970969361132003120}
+  - component: {fileID: 2050815082010327157}
+  - component: {fileID: 4896871724597605470}
+  - component: {fileID: 3757928061324935112}
   m_Layer: 0
   m_Name: Wizard
   m_TagString: Untagged
@@ -106,3 +109,86 @@ MonoBehaviour:
   m_EditorClassIdentifier: KinkedFury.Runtime::KinkedFury.Animation.SpriteClipPlayer
   clips: {fileID: 11400000, guid: bcc55f86256dee644a980edb5d75498d, type: 2}
   startClip: idle
+--- !u!61 &2050815082010327157
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7145023491703774221}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.075, y: 1.15}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.332}
+    oldSize: {x: 6.25, y: 6.25}
+    newSize: {x: 6.25, y: 6.25}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.15, y: 2.3}
+  m_EdgeRadius: 0
+--- !u!114 &4896871724597605470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7145023491703774221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc28969817d4e634bb22b5ea7ee56bd8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: KinkedFury.Runtime::KinkedFury.Enemies.EnemyHealth
+  maxHealth: 50
+  hurtClip: hurt
+  deathClip: death
+  corpseSeconds: 1.5
+  fallOnDeath: 0
+  deathGravityScale: 1
+  deathColliderSize: {x: 1.4, y: 0.3}
+  deathColliderOffset: {x: 0, y: -0.9}
+--- !u!114 &3757928061324935112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7145023491703774221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9de6343b4850dc7469c5386198fce3f7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: KinkedFury.Runtime::KinkedFury.Enemies.StationaryWizard
+  projectilePrefab: {fileID: 3850396531545718912, guid: 208b9645bdbedcf47a6e49e759127685, type: 3}
+  attackRange: 12
+  attackInterval: 1.5
+  releaseFrame: 4
+  muzzleOffset: {x: 1.65, y: 1.4}

@@ -10,7 +10,8 @@ namespace KinkedFury.EditorTools
     /// Imports the enemy sprite sheets (slime, flying eye, dark wizard) and sets up their animations.
     /// For each enemy it (1) cuts every sheet into equal frames with Point filtering and no compression,
     /// (2) writes a SpriteClipSet asset listing its animations, and (3) creates a visual-only prefab that plays
-    /// the first one; for the slime and eye it then adds movement (see EnemyMovementSetup). Safe to re-run: slicing and clip sets are rebuilt, but an existing prefab is left alone so
+    /// the first one. The setup tools then add combat and, for the slime and eye, patrol movement.
+    /// Safe to re-run: slicing and clip sets are rebuilt, but the visual prefab is only created if missing so
     /// anything added to it later (colliders, behaviour) is not lost.
     ///
     /// Every sheet is a single row of equally sized frames, so the frame count is the sheet width divided by the
@@ -82,10 +83,8 @@ namespace KinkedFury.EditorTools
                 Pivot = new Vector2(0.5f, 0.332f), StartClip = "idle",
                 Clips = new[]
                 {
-                    C("idle", "Idle.png", 8f, true), C("run", "Run.png", 10f, true),
-                    C("attack1", "Attack1.png", 12f, false), C("attack2", "Attack2.png", 12f, false),
+                    C("idle", "Idle.png", 8f, true), C("attack1", "Attack1.png", 12f, false),
                     C("hurt", "Take hit.png", 10f, false), C("death", "Death.png", 8f, false),
-                    C("jump", "Jump.png", 6f, true), C("fall", "Fall.png", 6f, true),
                 },
             },
         };
@@ -113,6 +112,7 @@ namespace KinkedFury.EditorTools
 
             // The slime and eye prefabs are finished here too: a body, a collider and the patrol behaviour.
             EnemyMovementSetup.SetUp();
+            WizardSetup.SetUp();
         }
 
         private static string SpriteName(Enemy enemy, ClipInfo clip, int index) => $"{enemy.Name}_{clip.Name}_{index}";

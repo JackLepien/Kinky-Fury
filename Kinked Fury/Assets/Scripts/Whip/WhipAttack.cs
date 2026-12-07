@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using KinkedFury.Controller;
+using KinkedFury.Enemies;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
@@ -25,6 +26,14 @@ namespace KinkedFury.Whip
         [Tooltip("The whip's first point is anchored here.")]
         [SerializeField] private Transform hand;
         [SerializeField] private LayerMask targetLayers = ~0;
+
+        [Header("Audio")]
+        [SerializeField] private AudioSource swingAudio;
+        [SerializeField] private AudioClip rootHitClip;
+        [SerializeField] private AudioClip tipHitClip;
+        [SerializeField] private AudioClip reflectClip;
+        [FormerlySerializedAs("missClip")]
+        [SerializeField] private AudioClip standardClip;
 
         [Header("Feel")]
         [Tooltip("How fast the tip travels while extending, in world units per second.")]
@@ -59,7 +68,10 @@ namespace KinkedFury.Whip
 
         // Highest damage each target has taken this swing, so a higher-zone contact only adds the difference.
         private readonly Dictionary<IDamageable, float> damageDealt = new Dictionary<IDamageable, float>();
-        private readonly Dictionary<IDamageable, float> bestThisFrame = new Dictionary<IDamageable, float>();
+        private readonly Dictionary<IDamageable, (float Damage, AudioClip Clip)> bestThisFrame =
+            new Dictionary<IDamageable, (float Damage, AudioClip Clip)>();
+        private static readonly float[] StandardPitches = { 0.85f, 1f, 1.15f };
+        private readonly AudioSource[] standardVoices = new AudioSource[StandardPitches.Length];
         private readonly Collider2D[] overlapBuffer = new Collider2D[16];
         private List<Vector2> worldCenters = new List<Vector2>();
         private WhipShape shape;
@@ -72,6 +84,7 @@ namespace KinkedFury.Whip
         private PlayerMover mover;    // optional; supplies facing when present
         private PlayerController controller; // optional; supplies facing when present
         private bool swinging;
+        private bool reflectedProjectile;
         private float elapsed;
         private float sweepTime;
         private int facing = 1;       // live facing, 1 = right, -1 = left
@@ -174,7 +187,35 @@ namespace KinkedFury.Whip
             elapsed = 0f;
             sweepTime = Mathf.Max(shape.Stats.Length / Mathf.Max(sweepSpeed, 0.01f), minSweepTime);
             damageDealt.Clear();
+            reflectedProjectile = false;
             swinging = true;
+        }
+
+        private void PlaySwingSound(AudioClip clip)
+        {
+            if (swingAudio == null || !swingAudio.isActiveAndEnabled || clip == null) return;
+            if (clip != standardClip)
+            {
+                swingAudio.PlayOneShot(clip);
+                return;
+            }
+
+            // Give each pitch its own voice so overlapping sounds keep their original pitch.
+            int index = Random.Range(0, StandardPitches.Length);
+            AudioSource voice = standardVoices[index];
+            if (voice == null)
+            {
+                voice = gameObject.AddComponent<AudioSource>();
+                voice.playOnAwake = false;
+                voice.pitch = StandardPitches[index];
+                standardVoices[index] = voice;
+            }
+
+            voice.outputAudioMixerGroup = swingAudio.outputAudioMixerGroup;
+            voice.spatialBlend = swingAudio.spatialBlend;
+            voice.volume = swingAudio.volume;
+            voice.mute = swingAudio.mute;
+            voice.PlayOneShot(clip);
         }
 
         private void AdvanceSwing(float deltaTime)
@@ -183,6 +224,7 @@ namespace KinkedFury.Whip
             float retract = Mathf.Max(retractTime, 0f);
             if (elapsed >= sweepTime + holdTime + retract)
             {
+                if (damageDealt.Count == 0 && !reflectedProjectile) PlaySwingSound(standardClip);
                 EndSwing();
                 return;
             }
@@ -241,27 +283,42 @@ namespace KinkedFury.Whip
                 worldCenters[c] = center;
 
                 // The tip deals no damage while the whip is still extending; it starts hitting once fully out.
-                if (extending && zones.IsTip(distances[c], totalLength)) continue;
+                float distance = distances[c];
+                bool isTip = zones.IsTip(distance, totalLength);
+                if (extending && isTip) continue;
 
-                float damage = zones.DamageAt(distances[c], totalLength);
+                bool isRoot = zones.IsRoot(distance, totalLength);
+                bool usesTip = isTip && (!isRoot || zones.TipMultiplier >= zones.RootMultiplier);
+                bool usesRoot = isRoot && !usesTip;
+                AudioClip hitClip = usesTip ? tipHitClip : usesRoot ? rootHitClip : standardClip;
+                float damage = zones.DamageAt(distance, totalLength);
                 int count = Physics2D.OverlapCircle(center, radius, filter, overlapBuffer);
                 for (int i = 0; i < count; i++)
                 {
-                    IDamageable target = overlapBuffer[i].GetComponentInParent<IDamageable>();
+                    Collider2D overlap = overlapBuffer[i];
+                    if (usesRoot && overlap.TryGetComponent(out WizardProjectile bolt) && bolt.TryReflect(zones.BaseDamage))
+                    {
+                        reflectedProjectile = true;
+                        PlaySwingSound(reflectClip);
+                    }
+
+                    IDamageable target = overlap.GetComponentInParent<IDamageable>();
                     if (target == null) continue;
                     // A target touching several zones takes the highest damage.
-                    if (!bestThisFrame.TryGetValue(target, out float best) || damage > best) bestThisFrame[target] = damage;
+                    if (!bestThisFrame.TryGetValue(target, out var best) || damage > best.Damage)
+                        bestThisFrame[target] = (damage, hitClip);
                 }
             }
 
             // Hit on first contact; if a higher zone reaches the same target later in the swing, add only the
             // difference, so the total for one swing equals the highest damage it touched.
-            foreach (KeyValuePair<IDamageable, float> contact in bestThisFrame)
+            foreach (var contact in bestThisFrame)
             {
                 damageDealt.TryGetValue(contact.Key, out float already);
-                if (contact.Value <= already) continue;
-                damageDealt[contact.Key] = contact.Value;
-                contact.Key.TakeHit(contact.Value - already);
+                var (damage, clip) = contact.Value;
+                if (damage <= already || !contact.Key.TakeHit(damage - already)) continue;
+                damageDealt[contact.Key] = damage;
+                PlaySwingSound(clip);
             }
         }
 

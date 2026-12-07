@@ -45,6 +45,7 @@ namespace KinkedFury.EditorTools
             EnsureWhip();
             EnsurePixelPerfectCamera();
             EnsureCameraFollow();
+            GameplayAudioSetup.EnsureAudio();
 
             Directory.CreateDirectory(Path.GetDirectoryName(ScenePath));
             EditorSceneManager.SaveScene(scene, ScenePath);

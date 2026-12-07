@@ -24,6 +24,7 @@ namespace KinkedFury.Animation
         public event Action<string> Finished;
 
         public string CurrentClip => current == null ? null : current.name;
+        public int CurrentFrameIndex { get; private set; }
         public bool IsFinished { get; private set; }
 
         private SpriteRenderer Renderer
@@ -55,6 +56,7 @@ namespace KinkedFury.Animation
 
             current = clip;
             elapsed = 0f;
+            CurrentFrameIndex = 0;
             IsFinished = false;
             if (clip.FrameCount > 0) Renderer.sprite = clip.frames[0];
             return true;
@@ -72,8 +74,8 @@ namespace KinkedFury.Animation
             if (current == null || IsFinished) return;
 
             elapsed += Time.deltaTime;
-            int index = SpriteClipTimeline.FrameIndex(elapsed, current.FrameCount, current.framesPerSecond, current.loop, out bool done);
-            if (current.FrameCount > 0) Renderer.sprite = current.frames[index];
+            CurrentFrameIndex = SpriteClipTimeline.FrameIndex(elapsed, current.FrameCount, current.framesPerSecond, current.loop, out bool done);
+            if (current.FrameCount > 0) Renderer.sprite = current.frames[CurrentFrameIndex];
             if (!done) return;
 
             IsFinished = true;

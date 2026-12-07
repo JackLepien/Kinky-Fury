@@ -1,6 +1,7 @@
 using System.IO;
 using KinkedFury.Cameras;
 using KinkedFury.Controller;
+using KinkedFury.Enemies;
 using KinkedFury.Level;
 using KinkedFury.Whip;
 using UnityEditor;
@@ -11,8 +12,8 @@ using UnityEngine.SceneManagement;
 namespace KinkedFury.EditorTools
 {
     /// <summary>
-    /// Builds Assets/Scenes/Level1.unity: one long room of platforms, whip-shape targets, three enemy spots
-    /// (TestDummy placeholders) and an exit door. The scene starts as a copy of ControllerTest, so the player,
+    /// Builds Assets/Scenes/Level1.unity: one long room of platforms, enemies and an exit door.
+    /// The scene starts as a copy of ControllerTest, so the player,
     /// whip, drawing menu, pixel-perfect camera and camera follow arrive already wired; the test room's floor,
     /// walls, blocks and dummy are removed and replaced. Safe to re-run: it deletes and rebuilds the "Level"
     /// object, and leaves the player's Inspector tweaks alone. Run it from Kinked Fury > Create or Update Level 1.
@@ -24,7 +25,9 @@ namespace KinkedFury.EditorTools
     {
         private const string SourceScene = "Assets/Scenes/ControllerTest.unity";
         private const string ScenePath = "Assets/Scenes/Level1.unity";
+        private const string EnemyPrefabFolder = "Assets/Prefabs/Enemies";
         private const float Ppu = PlayerSpriteSheets.PixelsPerUnit;
+        private static readonly Vector2 WizardLedgePosition = new Vector2(77f, 3.6f);
 
         // Sorting: back panels, torches, then solid pieces, then the player (order 0) and whip (5).
         private const int BackgroundOrder = -5;
@@ -51,14 +54,14 @@ namespace KinkedFury.EditorTools
         private static readonly Color BackWall = new Color(0.6f, 0.6f, 0.7f);
         private static readonly Color Shade = new Color(Underground.r, Underground.g, Underground.b, 0.85f);
         private const float ShadeDepth = 3.5f; // how far the soft shadow reaches into the room
-        private static readonly Color DummyColour = new Color(0.55f, 0.15f, 0.2f);
 
         [MenuItem("Kinked Fury/Create or Update Level 1")]
         public static void CreateOrUpdate()
         {
             if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
 
-            if (!File.Exists(ScenePath))
+            bool copiedTestScene = !File.Exists(ScenePath);
+            if (copiedTestScene)
             {
                 if (!AssetDatabase.CopyAsset(SourceScene, ScenePath))
                 {
@@ -71,7 +74,7 @@ namespace KinkedFury.EditorTools
             PlaceholderSprites.EnsureAll();
             DungeonTileset.Slice(); // always re-apply the import settings so the sprites match this code
 
-            RemoveTestRoom();
+            RemoveTestRoom(copiedTestScene);
             ControllerTestSceneMenu.EnsurePlayerVisual(); // this scene's player gets the newest animation frames and health
             var level = new GameObject("Level").transform;
             BuildGroundAndWalls(level);
@@ -83,6 +86,7 @@ namespace KinkedFury.EditorTools
             BuildScenery(level);
             BuildExit(level);
             PlacePlayerAndCamera();
+            GameplayAudioSetup.EnsureAudio();
 
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene, ScenePath);
@@ -93,7 +97,7 @@ namespace KinkedFury.EditorTools
 
         // ---------- clearing ----------
 
-        private static void RemoveTestRoom()
+        private static void RemoveTestRoom(bool copiedTestScene)
         {
             GameObject old = GameObject.Find("Level");
             if (old != null) Object.DestroyImmediate(old);
@@ -101,7 +105,8 @@ namespace KinkedFury.EditorTools
             foreach (GameObject root in SceneManager.GetActiveScene().GetRootGameObjects())
             {
                 bool testPiece = root.name == "Floor" || root.name == "Wall Left" || root.name == "Wall Right"
-                                 || root.name.StartsWith("Obstacle ") || root.GetComponent<TestDummy>() != null;
+                                 || root.name.StartsWith("Obstacle ") || root.GetComponent<TestDummy>() != null
+                                 || (copiedTestScene && root.GetComponent<EnemyPatrol>() != null);
                 if (testPiece) Object.DestroyImmediate(root);
             }
         }
@@ -234,19 +239,6 @@ namespace KinkedFury.EditorTools
 
         /// <summary>A corner at pixel column x (the left edge of that column) and pixel row y (the top edge of that row).</summary>
         private static Vector2 LedgePoint(int x, int row, int width) => new Vector2((x - width * 0.5f) / Ppu, -row / Ppu);
-
-        private static void Dummy(Transform parent, string name, Vector2 centre, Vector2 size)
-        {
-            var dummy = new GameObject(name);
-            dummy.transform.SetParent(parent, false);
-            dummy.transform.position = centre;
-            dummy.transform.localScale = new Vector3(size.x, size.y, 1f);
-            var renderer = dummy.AddComponent<SpriteRenderer>();
-            renderer.sprite = PlaceholderSprites.Square;
-            renderer.color = DummyColour;
-            dummy.AddComponent<BoxCollider2D>();
-            dummy.AddComponent<TestDummy>();
-        }
 
         // ---------- sections ----------
 
@@ -387,25 +379,41 @@ namespace KinkedFury.EditorTools
 
         /// <summary>
         /// Section 3: where different shapes pay off. The three enemy spots follow the pitch (a melee enemy on
-        /// the ground, a flying one in the air, a ranged one on a far ledge); the other target is guarded by
-        /// terrain. All are TestDummies until the real enemies exist.
+        /// the ground, a flying one in the air and a ranged one on a far ledge).
         /// </summary>
         private static void BuildWhipChallenges(Transform level)
         {
-            // Enemy spots.
-            Dummy(level, "Enemy spot: melee (ground)", new Vector2(33f, 1.5f), new Vector2(1.5f, 3f));
-            Dummy(level, "Enemy spot: flying (air)", new Vector2(47f, 5.5f), new Vector2(1.5f, 1.5f));
-
-            // A high ledge (3.6, taller than the 2.75 jump) reached by a step, with a target on the ground beyond it.
+            // A high ledge (3.6, taller than the 2.75 jump) reached by a step, with a slime beyond it.
             Ledge(level, "ledge_plain_long", 60f, 3.6f);
             Ledge(level, "ledge_plain_short", 53.5f, 1.8f);  // a step up to the high ledge
-            Dummy(level, "Target: ground past the high ledge", new Vector2(65.5f, 1.5f), new Vector2(1.5f, 3f));
 
             // The ranged enemy's spot: a far ledge reached by a step, so it can be hit from a distance (long
             // shapes) or from close by after climbing.
             Ledge(level, "ledge_plain_short", 70.5f, 1.8f);
-            Ledge(level, "ledge_plain_long", 77f, 3.6f);
-            Dummy(level, "Enemy spot: ranged (far ledge)", new Vector2(77f, 5.1f), new Vector2(1.5f, 3f));
+            Ledge(level, "ledge_plain_long", WizardLedgePosition.x, WizardLedgePosition.y);
+            PlacePatrollingEnemies(level);
+            PlaceEnemy(level, "Wizard", WizardLedgePosition);
+        }
+
+        internal static void PlacePatrollingEnemies(Transform level)
+        {
+            PlaceEnemy(level, "Slime", new Vector2(33f, 0.02f));
+            PlaceEnemy(level, "Eye", new Vector2(47f, 5.5f));
+            PlaceEnemy(level, "Slime", new Vector2(65.5f, 0.02f));
+        }
+
+        private static void PlaceEnemy(Transform level, string prefabName, Vector2 position)
+        {
+            string path = $"{EnemyPrefabFolder}/{prefabName}.prefab";
+            GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+            if (prefab == null)
+            {
+                Debug.LogError($"{path} is missing. Run Kinked Fury > Set Up Enemy Sprites.");
+                return;
+            }
+
+            var enemy = (GameObject)PrefabUtility.InstantiatePrefab(prefab, level);
+            enemy.transform.localPosition = position;
         }
 
         /// <summary>Back-wall pillar panels with torches. They have no collider and sit behind everything.</summary>

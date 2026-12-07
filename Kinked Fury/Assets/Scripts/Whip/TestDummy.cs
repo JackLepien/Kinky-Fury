@@ -25,13 +25,14 @@ namespace KinkedFury.Whip
             if (spriteRenderer != null) baseColor = spriteRenderer.color;
         }
 
-        public void TakeHit(float damage)
+        public bool TakeHit(float damage)
         {
-            if (health <= 0f) return;
+            if (health <= 0f || damage <= 0f) return false;
             health = Mathf.Max(health - damage, 0f);
             lastDamage = damage;
             flashTimer = 0.1f;
             if (health <= 0f) respawnTimer = respawnDelay;
+            return true;
         }
 
         private void Update()

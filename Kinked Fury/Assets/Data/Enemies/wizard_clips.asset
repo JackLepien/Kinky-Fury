@@ -25,18 +25,6 @@ MonoBehaviour:
     - {fileID: 8945784589755402466, guid: a622903d935a29349878ec2ef615414e, type: 3}
     framesPerSecond: 8
     loop: 1
-  - name: run
-    frames:
-    - {fileID: 4636812968322433633, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: -1615157382521447484, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: 3411440715009347604, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: -8725087179505099808, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: -8317242149909026555, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: -5107455654152569195, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: -6768496780676117429, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    - {fileID: 8571007461744662385, guid: 00e7e777a2274da4b92836bfb14c983a, type: 3}
-    framesPerSecond: 10
-    loop: 1
   - name: attack1
     frames:
     - {fileID: -3973963740551744878, guid: d28c93361bb2edc40af38021bc7db98e, type: 3}
@@ -47,18 +35,6 @@ MonoBehaviour:
     - {fileID: 1278693968556997231, guid: d28c93361bb2edc40af38021bc7db98e, type: 3}
     - {fileID: 2150677653133200636, guid: d28c93361bb2edc40af38021bc7db98e, type: 3}
     - {fileID: 8573094145804489734, guid: d28c93361bb2edc40af38021bc7db98e, type: 3}
-    framesPerSecond: 12
-    loop: 0
-  - name: attack2
-    frames:
-    - {fileID: 4499705284745769995, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: -610898043338288424, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: -2728815222036126225, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: 3789020826277420874, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: 2170931951423880885, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: -2834258489165407478, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: 2694420560401631493, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
-    - {fileID: -1717592127096015979, guid: 164a8eaa8acc57d47b0a2aff844f1e89, type: 3}
     framesPerSecond: 12
     loop: 0
   - name: hurt
@@ -79,16 +55,4 @@ MonoBehaviour:
     - {fileID: 7975463263883471541, guid: dc68304c905e42847a858668d82054e3, type: 3}
     framesPerSecond: 8
     loop: 0
-  - name: jump
-    frames:
-    - {fileID: 1802637851792250857, guid: 98d67261a4b45e14a9abf80a0f48a208, type: 3}
-    - {fileID: -7450177262559718976, guid: 98d67261a4b45e14a9abf80a0f48a208, type: 3}
-    framesPerSecond: 6
-    loop: 1
-  - name: fall
-    frames:
-    - {fileID: -77563001220198179, guid: 3d17da85178fabb4781073a89337eff9, type: 3}
-    - {fileID: -1269686801356413542, guid: 3d17da85178fabb4781073a89337eff9, type: 3}
-    framesPerSecond: 6
-    loop: 1
   artFacesRight: 1

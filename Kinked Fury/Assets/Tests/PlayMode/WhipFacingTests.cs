@@ -16,7 +16,7 @@ namespace KinkedFury.Tests
         private class Target : MonoBehaviour, IDamageable
         {
             public float Total;
-            public void TakeHit(float damage) { Total += damage; }
+            public bool TakeHit(float damage) { Total += damage; return true; }
         }
 
         private Keyboard keyboard;

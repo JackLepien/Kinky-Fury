@@ -61,13 +61,14 @@ namespace KinkedFury.Enemies
             if (clips != null) clips.Finished -= OnClipFinished;
         }
 
-        public void TakeHit(float damage)
+        public bool TakeHit(float damage)
         {
-            if (IsDead || damage <= 0f) return;
+            if (IsDead || damage <= 0f) return false;
 
             Health = Mathf.Max(Health - damage, 0f);
             if (IsDead) Die();
             else Hurt();
+            return true;
         }
 
         private void Hurt()

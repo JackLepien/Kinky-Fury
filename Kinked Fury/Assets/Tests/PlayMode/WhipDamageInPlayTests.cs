@@ -21,7 +21,7 @@ namespace KinkedFury.Tests
             public readonly List<float> Hits = new List<float>();
             public readonly List<float> Times = new List<float>();
             public float Total { get { float t = 0f; foreach (float h in Hits) t += h; return t; } }
-            public void TakeHit(float damage) { Hits.Add(damage); Times.Add(Time.time); }
+            public bool TakeHit(float damage) { Hits.Add(damage); Times.Add(Time.time); return true; }
         }
 
         private Keyboard keyboard;
