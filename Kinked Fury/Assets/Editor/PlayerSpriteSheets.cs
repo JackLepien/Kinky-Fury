@@ -1,0 +1,124 @@
+using UnityEditor;
+using UnityEngine;
+
+namespace KinkedFury.EditorTools
+{
+    /// <summary>
+    /// The player's sprite sheets and which frames each animation state plays.
+    ///
+    /// The sheets are cut from rows of Assets/Art/Spearwoman-Sheet_NOSPEAR.psd (a 128x115 grid) into 64x64 cells
+    /// with the feet 3 px above the cell bottom and the body centred, so one shared pivot at the feet keeps the
+    /// character from jittering between frames:
+    ///   spearwoman_idle_64px  PSD row 1 (8 frames)
+    ///   spearwoman_run_64px   PSD row 3 (8 frames)
+    ///   spearwoman_air_64px   PSD rows 7, 8 and 9 (3 frames each, 9 in total)
+    /// The air sheet's frames are shared out between jump, rise, fall and landing by <see cref="States"/>.
+    /// The PSD has no dedicated landing row, so landing is a single frame.
+    /// </summary>
+    public static class PlayerSpriteSheets
+    {
+        public const int CellSize = 64;
+        private const float FeetFromCellBottom = 3f;
+
+        /// <summary>
+        /// About 46 px tall, so 23 pixels per unit makes the character about 2 world units tall, matching the
+        /// player's 2-unit collider.
+        /// </summary>
+        public const float PixelsPerUnit = 23f;
+
+        private struct Sheet
+        {
+            public string Name;
+            public int Frames;
+        }
+
+        private static readonly Sheet[] Sheets =
+        {
+            new Sheet { Name = "spearwoman_idle_64px", Frames = 8 },
+            new Sheet { Name = "spearwoman_run_64px", Frames = 8 },
+            new Sheet { Name = "spearwoman_air_64px", Frames = 9 },
+        };
+
+        /// <summary>Animation state, the sheet it plays from, and the frames used (indices into that sheet).</summary>
+        private static readonly (string state, string sheet, int[] frames)[] States =
+        {
+            ("idle", "spearwoman_idle_64px", new[] { 0, 1, 2, 3, 4, 5, 6, 7 }),
+            ("run", "spearwoman_run_64px", new[] { 0, 1, 2, 3, 4, 5, 6, 7 }),
+            ("jump", "spearwoman_air_64px", new[] { 0, 1, 2 }),     // PSD row 7: launching, leaning forward
+            ("rise", "spearwoman_air_64px", new[] { 3, 4 }),        // PSD row 8, frames 1-2: the same lean, rising
+            ("fall", "spearwoman_air_64px", new[] { 6, 7, 8 }),     // PSD row 9: upright, hair streaming up
+            ("landing", "spearwoman_air_64px", new[] { 5 }),        // PSD row 8, frame 3: upright, feet planting
+        };
+
+        private static string PathOf(string sheet) => $"Assets/Art/{sheet}.png";
+
+        /// <summary>
+        /// Frames of one animation state in order, or an empty array if its sheet is missing or not sliced.
+        /// </summary>
+        public static Sprite[] Load(string state)
+        {
+            foreach (var entry in States)
+            {
+                if (entry.state != state) continue;
+
+                var byName = new System.Collections.Generic.Dictionary<string, Sprite>();
+                foreach (Object asset in AssetDatabase.LoadAllAssetsAtPath(PathOf(entry.sheet)))
+                {
+                    if (asset is Sprite sprite) byName[sprite.name] = sprite;
+                }
+
+                var frames = new Sprite[entry.frames.Length];
+                for (int i = 0; i < frames.Length; i++)
+                {
+                    if (!byName.TryGetValue($"{entry.sheet}_{entry.frames[i]}", out frames[i])) return new Sprite[0];
+                }
+                return frames;
+            }
+            return new Sprite[0];
+        }
+
+        /// <summary>
+        /// Slices every player sheet on the 64x64 grid with Point filtering (crisp pixels, no blur), no
+        /// compression and no mipmaps. Keeps sprite names, so scene references survive. Safe to re-run.
+        /// </summary>
+        [MenuItem("Kinked Fury/Slice Player Sprite Sheets")]
+        public static void SliceAll()
+        {
+            foreach (Sheet sheet in Sheets)
+            {
+                var importer = AssetImporter.GetAtPath(PathOf(sheet.Name)) as TextureImporter;
+                if (importer == null)
+                {
+                    Debug.LogError("Player sheet not found at " + PathOf(sheet.Name));
+                    continue;
+                }
+
+                importer.textureType = TextureImporterType.Sprite;
+                importer.spriteImportMode = SpriteImportMode.Multiple;
+                importer.spritePixelsPerUnit = PixelsPerUnit;
+                importer.filterMode = FilterMode.Point;
+                importer.textureCompression = TextureImporterCompression.Uncompressed;
+                importer.mipmapEnabled = false;
+                importer.alphaIsTransparency = true;
+
+                var pivot = new Vector2(0.5f, FeetFromCellBottom / CellSize);
+                var slices = new SpriteMetaData[sheet.Frames];
+                for (int i = 0; i < slices.Length; i++)
+                {
+                    slices[i] = new SpriteMetaData
+                    {
+                        name = $"{sheet.Name}_{i}",
+                        rect = new Rect(i * CellSize, 0, CellSize, CellSize),
+                        alignment = (int)SpriteAlignment.Custom,
+                        pivot = pivot,
+                    };
+                }
+#pragma warning disable CS0618 // simplest route; the data provider API is the non-obsolete one
+                importer.spritesheet = slices;
+#pragma warning restore CS0618
+                importer.SaveAndReimport();
+            }
+            Debug.Log("Sliced the player sprite sheets.");
+        }
+    }
+}

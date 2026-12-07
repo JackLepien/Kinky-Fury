@@ -304,39 +304,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: KinkedFury.Runtime::KinkedFury.Controller.PlayerAnimator
   spriteRenderer: {fileID: 0}
   idle:
-  - {fileID: -6806596880545662756, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: 8475100609589321924, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: 3540414991196242884, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: 7166536549671441458, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: -919158785672817546, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: -7992029011063690317, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: -5528261632852158129, guid: 3b17d636468776f418a8986f71df487f, type: 3}
-  - {fileID: 1356201412817139860, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  - {fileID: 7110125581702044508, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 2295868843324911573, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 1576982977964760767, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 9127861321405448, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 8295849187674885960, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 9215093207336507266, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 6017695956663536812, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
+  - {fileID: 7354844241135472980, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
   run:
-  - {fileID: -7740355319602620887, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 4715227228547554067, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -4840100487766487884, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 1012202779881596875, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 3685657759218970995, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -3814204817630950271, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 1482636862105443905, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -836270923875276738, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  - {fileID: 8377607467401426076, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 2682276257898957880, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 6554999705547563058, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 2188631465617119314, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 4585536885169365585, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 5794757226805987907, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 5080235213683819050, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
+  - {fileID: 1782406824489051720, guid: 1afa0b95241ac72912f26ab2442160aa, type: 3}
   jump:
-  - {fileID: 298781291047677249, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -6170515400868731536, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 7997407961037514958, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 3337895501142917844, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  - {fileID: 1582626347372922640, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
+  - {fileID: 6690383184802208685, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
+  - {fileID: 6568033885783627194, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
   rise:
-  - {fileID: 6247333722377115613, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: -2096156012531626102, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  - {fileID: 5094522189063545739, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
+  - {fileID: 3061377780136427442, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
   fall:
-  - {fileID: -8644003299393397325, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 1627040305928612799, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  - {fileID: 7260380441895106580, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
+  - {fileID: 3475776646532493441, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
+  - {fileID: 3692803154130099706, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
   landing:
-  - {fileID: -3537914756217879452, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 5861086934334913540, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 4251675964769662354, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
-  - {fileID: 6210269513161803489, guid: d3d115f02e9fac24c9b1b88ac83b1ce9, type: 3}
+  - {fileID: 5907707612092206390, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
   idleFps: 8
   runFps: 12
   jumpFps: 16
@@ -394,7 +391,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -6806596880545662756, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  m_Sprite: {fileID: 7110125581702044508, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -694,9 +691,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 30
-  m_RefResolutionX: 960
-  m_RefResolutionY: 540
+  m_AssetsPPU: 23
+  m_RefResolutionX: 640
+  m_RefResolutionY: 360
   m_CropFrame: 0
   m_GridSnapping: 0
   m_FilterMode: 0
@@ -794,7 +791,7 @@ Transform:
   m_GameObject: {fileID: 479332266}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.47, y: 0.03, z: 0}
+  m_LocalPosition: {x: 0.43, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1315,7 +1312,7 @@ MonoBehaviour:
   loadoutHolder: {fileID: 394093669}
   playerVisual: {fileID: 194569344}
   playerRoot: {fileID: 576207238}
-  portrait: {fileID: -6806596880545662756, guid: 3b17d636468776f418a8986f71df487f, type: 3}
+  portrait: {fileID: 7110125581702044508, guid: 13796a44d8c6afed25737b63a7f8088e, type: 3}
   hand: {fileID: 479332267}
   disableWhileOpen:
   - {fileID: 576207234}

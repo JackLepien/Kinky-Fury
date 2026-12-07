@@ -22,10 +22,10 @@ namespace KinkedFury.EditorTools
         private const string ScenePath = "Assets/Scenes/ControllerTest.unity";
         private const float FloorTopY = 0f;
 
-        // Where the hunter's hand is, relative to the centre of the 2-unit collider. Measured from the first idle
-        // frame: the fist is 14 px right of the pivot and 31 px above the feet; at 30 pixels per unit that is
-        // (0.47, 1.03) from the feet, and the collider centre is 1 unit above the feet.
-        private static readonly Vector3 HandLocalPosition = new Vector3(0.47f, 0.03f, 0f);
+        // Where the character's hand is, relative to the centre of the 2-unit collider. Measured from the first
+        // idle frame: the fist is 10 px right of the pivot and 23 px above the feet; at 23 pixels per unit that is
+        // (0.43, 1.0) from the feet, and the collider centre is 1 unit above the feet.
+        private static readonly Vector3 HandLocalPosition = new Vector3(0.43f, 0f, 0f);
 
         [MenuItem("Kinked Fury/Create or Update Controller Test Scene")]
         public static void CreateOrUpdate()
@@ -107,8 +107,7 @@ namespace KinkedFury.EditorTools
                 converted = true;
             }
 
-            if (HunterAtlasImporter.LoadRow("run").Length == 0) HunterAtlasImporter.Slice();
-            if (HunterAtlasImporter.LoadIdle().Length == 0) HunterAtlasImporter.SliceIdle();
+            if (PlayerSpriteSheets.Load("idle").Length == 0) PlayerSpriteSheets.SliceAll();
 
             Transform visual = root.transform.Find("Visual");
             bool created = visual == null;
@@ -127,9 +126,7 @@ namespace KinkedFury.EditorTools
             var serialized = new SerializedObject(animator);
             foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing" })
             {
-                // Idle comes from the standalone idle sheet; every other state still comes from the atlas.
-                Sprite[] frames = row == "idle" ? HunterAtlasImporter.LoadIdle() : HunterAtlasImporter.LoadAnimation(row);
-                SetSprites(serialized.FindProperty(row), frames);
+                SetSprites(serialized.FindProperty(row), PlayerSpriteSheets.Load(row));
             }
             serialized.ApplyModifiedPropertiesWithoutUndo();
             if (spriteRenderer.sprite == null) spriteRenderer.sprite = animator.IdleSprite;
@@ -145,10 +142,11 @@ namespace KinkedFury.EditorTools
         }
 
         /// <summary>
-        /// Pixel-perfect camera: 960x540 reference at 30 pixels per unit. It only allows whole-number zooms, so at
-        /// 1080p each art pixel is exactly 2 screen pixels and the view is 18 units tall and 32 wide (a 4K screen
-        /// gets 4 screen pixels per art pixel, the same view). Larger reference sizes show more of the level but
-        /// make the hunter smaller: 1920x1080 would show 36 units tall. Added once; later tweaks are kept.
+        /// Pixel-perfect camera: 640x360 reference at 23 pixels per unit (the player sheets' scale; it must match
+        /// the sprites). It only allows whole-number zooms, so at 1080p each art pixel is exactly 3 screen pixels
+        /// and the view is about 15.7 units tall and 27.8 wide (a 4K screen gets 6 screen pixels per art pixel,
+        /// the same view). Larger reference sizes show more of the level but make the player smaller: 960x540
+        /// would show about 23.5 units tall. Added once; later tweaks are kept.
         /// The camera is moved left so the player's start is in view; the camera does not follow the player.
         /// </summary>
         private static void EnsurePixelPerfectCamera()
@@ -157,9 +155,9 @@ namespace KinkedFury.EditorTools
             if (camera == null || camera.GetComponent<PixelPerfectCamera>() != null) return;
 
             var pixelPerfect = camera.gameObject.AddComponent<PixelPerfectCamera>();
-            pixelPerfect.assetsPPU = (int)HunterAtlasImporter.PixelsPerUnit;
-            pixelPerfect.refResolutionX = 960;
-            pixelPerfect.refResolutionY = 540;
+            pixelPerfect.assetsPPU = (int)PlayerSpriteSheets.PixelsPerUnit;
+            pixelPerfect.refResolutionX = 640;
+            pixelPerfect.refResolutionY = 360;
             camera.transform.position = new Vector3(-4f, 4f, -10f); // view spans x -20..12 and y -5..13
         }
 

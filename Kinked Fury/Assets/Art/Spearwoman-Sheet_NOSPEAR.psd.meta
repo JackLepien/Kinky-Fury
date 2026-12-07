@@ -1,0 +1,6357 @@
+fileFormatVersion: 2
+guid: 5dee524cd901fed4e968991f600a720b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -390328028262965702
+    second: Spearwoman-Sheet_NOSPEAR_0
+  - first:
+      213: 3581255610344726646
+    second: Spearwoman-Sheet_NOSPEAR_1
+  - first:
+      213: 7074987174799359338
+    second: Spearwoman-Sheet_NOSPEAR_2
+  - first:
+      213: -5378561756851132002
+    second: Spearwoman-Sheet_NOSPEAR_3
+  - first:
+      213: 8331014482201682613
+    second: Spearwoman-Sheet_NOSPEAR_4
+  - first:
+      213: 6945873156298814703
+    second: Spearwoman-Sheet_NOSPEAR_5
+  - first:
+      213: 6697133144432804637
+    second: Spearwoman-Sheet_NOSPEAR_6
+  - first:
+      213: -3905091643771251589
+    second: Spearwoman-Sheet_NOSPEAR_7
+  - first:
+      213: 2316386763648012201
+    second: Spearwoman-Sheet_NOSPEAR_8
+  - first:
+      213: 2545459887705304601
+    second: Spearwoman-Sheet_NOSPEAR_9
+  - first:
+      213: -7226992364478815149
+    second: Spearwoman-Sheet_NOSPEAR_10
+  - first:
+      213: -1566165143862361154
+    second: Spearwoman-Sheet_NOSPEAR_11
+  - first:
+      213: 7561915311794019371
+    second: Spearwoman-Sheet_NOSPEAR_12
+  - first:
+      213: 8775963251418676290
+    second: Spearwoman-Sheet_NOSPEAR_13
+  - first:
+      213: -1286424698491162554
+    second: Spearwoman-Sheet_NOSPEAR_14
+  - first:
+      213: 3275840182497505147
+    second: Spearwoman-Sheet_NOSPEAR_15
+  - first:
+      213: -4275556851298449051
+    second: Spearwoman-Sheet_NOSPEAR_16
+  - first:
+      213: -1281306296841495090
+    second: Spearwoman-Sheet_NOSPEAR_17
+  - first:
+      213: 1393880019518585991
+    second: Spearwoman-Sheet_NOSPEAR_18
+  - first:
+      213: 4147726816762632336
+    second: Spearwoman-Sheet_NOSPEAR_19
+  - first:
+      213: -1742929613336178966
+    second: Spearwoman-Sheet_NOSPEAR_20
+  - first:
+      213: -8811558682332864965
+    second: Spearwoman-Sheet_NOSPEAR_21
+  - first:
+      213: -3894366481510154632
+    second: Spearwoman-Sheet_NOSPEAR_22
+  - first:
+      213: -8235637198421764902
+    second: Spearwoman-Sheet_NOSPEAR_23
+  - first:
+      213: -6040358089518030830
+    second: Spearwoman-Sheet_NOSPEAR_24
+  - first:
+      213: 6491332090899997920
+    second: Spearwoman-Sheet_NOSPEAR_25
+  - first:
+      213: -7978223147861683710
+    second: Spearwoman-Sheet_NOSPEAR_26
+  - first:
+      213: -4694000038676610020
+    second: Spearwoman-Sheet_NOSPEAR_27
+  - first:
+      213: -1534068388949684589
+    second: Spearwoman-Sheet_NOSPEAR_28
+  - first:
+      213: -4685404758876919508
+    second: Spearwoman-Sheet_NOSPEAR_29
+  - first:
+      213: 816526326625596540
+    second: Spearwoman-Sheet_NOSPEAR_30
+  - first:
+      213: -2313067053738822164
+    second: Spearwoman-Sheet_NOSPEAR_31
+  - first:
+      213: 7248035899577331812
+    second: Spearwoman-Sheet_NOSPEAR_32
+  - first:
+      213: 5748331394842289231
+    second: Spearwoman-Sheet_NOSPEAR_33
+  - first:
+      213: 3740176499142086926
+    second: Spearwoman-Sheet_NOSPEAR_34
+  - first:
+      213: 6562000016729020421
+    second: Spearwoman-Sheet_NOSPEAR_35
+  - first:
+      213: -8486770571886526278
+    second: Spearwoman-Sheet_NOSPEAR_36
+  - first:
+      213: -3805318783552411667
+    second: Spearwoman-Sheet_NOSPEAR_37
+  - first:
+      213: -7825582534952870919
+    second: Spearwoman-Sheet_NOSPEAR_38
+  - first:
+      213: -4294663301105737537
+    second: Spearwoman-Sheet_NOSPEAR_39
+  - first:
+      213: 261566572427395515
+    second: Spearwoman-Sheet_NOSPEAR_40
+  - first:
+      213: 1181484050543340183
+    second: Spearwoman-Sheet_NOSPEAR_41
+  - first:
+      213: -2086163705070444593
+    second: Spearwoman-Sheet_NOSPEAR_42
+  - first:
+      213: 7771892894461314180
+    second: Spearwoman-Sheet_NOSPEAR_43
+  - first:
+      213: 241916595602418039
+    second: Spearwoman-Sheet_NOSPEAR_44
+  - first:
+      213: 6819344916215643995
+    second: Spearwoman-Sheet_NOSPEAR_45
+  - first:
+      213: -2009213833578914524
+    second: Spearwoman-Sheet_NOSPEAR_46
+  - first:
+      213: -4697223517348514424
+    second: Spearwoman-Sheet_NOSPEAR_47
+  - first:
+      213: -4071676448165535752
+    second: Spearwoman-Sheet_NOSPEAR_48
+  - first:
+      213: -4615939155190955981
+    second: Spearwoman-Sheet_NOSPEAR_49
+  - first:
+      213: 1592499659965584231
+    second: Spearwoman-Sheet_NOSPEAR_50
+  - first:
+      213: 4443118576893534105
+    second: Spearwoman-Sheet_NOSPEAR_51
+  - first:
+      213: 2122614517757980506
+    second: Spearwoman-Sheet_NOSPEAR_52
+  - first:
+      213: -793467638934399911
+    second: Spearwoman-Sheet_NOSPEAR_53
+  - first:
+      213: 3717104705373858595
+    second: Spearwoman-Sheet_NOSPEAR_54
+  - first:
+      213: 2659315952414522125
+    second: Spearwoman-Sheet_NOSPEAR_55
+  - first:
+      213: -2850924446089915551
+    second: Spearwoman-Sheet_NOSPEAR_56
+  - first:
+      213: -7721997239609627081
+    second: Spearwoman-Sheet_NOSPEAR_57
+  - first:
+      213: 33213703617663035
+    second: Spearwoman-Sheet_NOSPEAR_58
+  - first:
+      213: -5320949965204895451
+    second: Spearwoman-Sheet_NOSPEAR_59
+  - first:
+      213: 7052868838399892148
+    second: Spearwoman-Sheet_NOSPEAR_60
+  - first:
+      213: -1886864814842741172
+    second: Spearwoman-Sheet_NOSPEAR_61
+  - first:
+      213: 482273359689654961
+    second: Spearwoman-Sheet_NOSPEAR_62
+  - first:
+      213: 4003960760177785756
+    second: Spearwoman-Sheet_NOSPEAR_63
+  - first:
+      213: 3823769684971046656
+    second: Spearwoman-Sheet_NOSPEAR_64
+  - first:
+      213: 5102618767847044859
+    second: Spearwoman-Sheet_NOSPEAR_65
+  - first:
+      213: -7475039723735070361
+    second: Spearwoman-Sheet_NOSPEAR_66
+  - first:
+      213: -1946044232525222568
+    second: Spearwoman-Sheet_NOSPEAR_67
+  - first:
+      213: -8841531702971669310
+    second: Spearwoman-Sheet_NOSPEAR_68
+  - first:
+      213: 1242576003684406872
+    second: Spearwoman-Sheet_NOSPEAR_69
+  - first:
+      213: -4717335474198925907
+    second: Spearwoman-Sheet_NOSPEAR_70
+  - first:
+      213: -8636279595702852440
+    second: Spearwoman-Sheet_NOSPEAR_71
+  - first:
+      213: -3285982344370244203
+    second: Spearwoman-Sheet_NOSPEAR_72
+  - first:
+      213: -2045616909447057312
+    second: Spearwoman-Sheet_NOSPEAR_73
+  - first:
+      213: -983085736364829623
+    second: Spearwoman-Sheet_NOSPEAR_74
+  - first:
+      213: 5659557401730608600
+    second: Spearwoman-Sheet_NOSPEAR_75
+  - first:
+      213: -7399792576146252113
+    second: Spearwoman-Sheet_NOSPEAR_76
+  - first:
+      213: 5602149534906926561
+    second: Spearwoman-Sheet_NOSPEAR_77
+  - first:
+      213: -8869726550970495881
+    second: Spearwoman-Sheet_NOSPEAR_78
+  - first:
+      213: 6714450526424476534
+    second: Spearwoman-Sheet_NOSPEAR_79
+  - first:
+      213: -5347498981674495764
+    second: Spearwoman-Sheet_NOSPEAR_80
+  - first:
+      213: 8297587025068034624
+    second: Spearwoman-Sheet_NOSPEAR_81
+  - first:
+      213: -5969299896088115323
+    second: Spearwoman-Sheet_NOSPEAR_82
+  - first:
+      213: -7926317007319003859
+    second: Spearwoman-Sheet_NOSPEAR_83
+  - first:
+      213: 8836559708983988941
+    second: Spearwoman-Sheet_NOSPEAR_84
+  - first:
+      213: -24766606647002890
+    second: Spearwoman-Sheet_NOSPEAR_85
+  - first:
+      213: -6002101585690723584
+    second: Spearwoman-Sheet_NOSPEAR_86
+  - first:
+      213: 3824824411572063288
+    second: Spearwoman-Sheet_NOSPEAR_87
+  - first:
+      213: -5925372079718160373
+    second: Spearwoman-Sheet_NOSPEAR_88
+  - first:
+      213: -1913989123448295616
+    second: Spearwoman-Sheet_NOSPEAR_89
+  - first:
+      213: 5118256254024239971
+    second: Spearwoman-Sheet_NOSPEAR_90
+  - first:
+      213: 213571799532314548
+    second: Spearwoman-Sheet_NOSPEAR_91
+  - first:
+      213: 2436472702722464221
+    second: Spearwoman-Sheet_NOSPEAR_92
+  - first:
+      213: -458068379809611917
+    second: Spearwoman-Sheet_NOSPEAR_93
+  - first:
+      213: 8223770769971446502
+    second: Spearwoman-Sheet_NOSPEAR_94
+  - first:
+      213: -8933109201170268284
+    second: Spearwoman-Sheet_NOSPEAR_95
+  - first:
+      213: 9215390769764933822
+    second: Spearwoman-Sheet_NOSPEAR_96
+  - first:
+      213: -7681240178674055951
+    second: Spearwoman-Sheet_NOSPEAR_97
+  - first:
+      213: 1876886682198657295
+    second: Spearwoman-Sheet_NOSPEAR_98
+  - first:
+      213: 3080122449046065891
+    second: Spearwoman-Sheet_NOSPEAR_99
+  - first:
+      213: 802672445473874857
+    second: Spearwoman-Sheet_NOSPEAR_100
+  - first:
+      213: 1689458845761601657
+    second: Spearwoman-Sheet_NOSPEAR_101
+  - first:
+      213: -34551983933046358
+    second: Spearwoman-Sheet_NOSPEAR_102
+  - first:
+      213: -4771046327803073076
+    second: Spearwoman-Sheet_NOSPEAR_103
+  - first:
+      213: -5080550884135322985
+    second: Spearwoman-Sheet_NOSPEAR_104
+  - first:
+      213: -2548398641953919108
+    second: Spearwoman-Sheet_NOSPEAR_105
+  - first:
+      213: -4393618525126001162
+    second: Spearwoman-Sheet_NOSPEAR_106
+  - first:
+      213: -8109017882637917702
+    second: Spearwoman-Sheet_NOSPEAR_107
+  - first:
+      213: 5514343201602475018
+    second: Spearwoman-Sheet_NOSPEAR_108
+  - first:
+      213: -2986574427994620582
+    second: Spearwoman-Sheet_NOSPEAR_109
+  - first:
+      213: 1733602433297668664
+    second: Spearwoman-Sheet_NOSPEAR_110
+  - first:
+      213: 559547757845681777
+    second: Spearwoman-Sheet_NOSPEAR_111
+  - first:
+      213: -7352041457142188785
+    second: Spearwoman-Sheet_NOSPEAR_112
+  - first:
+      213: -6591778434903553851
+    second: Spearwoman-Sheet_NOSPEAR_113
+  - first:
+      213: -8267068414311105744
+    second: Spearwoman-Sheet_NOSPEAR_114
+  - first:
+      213: 303450690039212457
+    second: Spearwoman-Sheet_NOSPEAR_115
+  - first:
+      213: 8586245070554669977
+    second: Spearwoman-Sheet_NOSPEAR_116
+  - first:
+      213: 3471235560028355224
+    second: Spearwoman-Sheet_NOSPEAR_117
+  - first:
+      213: -1664691857871202163
+    second: Spearwoman-Sheet_NOSPEAR_118
+  - first:
+      213: 1928445978242589826
+    second: Spearwoman-Sheet_NOSPEAR_119
+  - first:
+      213: -8473209810737737558
+    second: Spearwoman-Sheet_NOSPEAR_120
+  - first:
+      213: 2824529553898633640
+    second: Spearwoman-Sheet_NOSPEAR_121
+  - first:
+      213: -3278333231783521209
+    second: Spearwoman-Sheet_NOSPEAR_122
+  - first:
+      213: 4772206810177203609
+    second: Spearwoman-Sheet_NOSPEAR_123
+  - first:
+      213: 7505489624721539147
+    second: Spearwoman-Sheet_NOSPEAR_124
+  - first:
+      213: 5108029056297992681
+    second: Spearwoman-Sheet_NOSPEAR_125
+  - first:
+      213: -5327552813914942015
+    second: Spearwoman-Sheet_NOSPEAR_126
+  - first:
+      213: -2694837219423878919
+    second: Spearwoman-Sheet_NOSPEAR_127
+  - first:
+      213: -3414644924160234604
+    second: Spearwoman-Sheet_NOSPEAR_128
+  - first:
+      213: -1292016230416821175
+    second: Spearwoman-Sheet_NOSPEAR_129
+  - first:
+      213: 2391029623776527031
+    second: Spearwoman-Sheet_NOSPEAR_130
+  - first:
+      213: -559892323933825157
+    second: Spearwoman-Sheet_NOSPEAR_131
+  - first:
+      213: 990430850373849372
+    second: Spearwoman-Sheet_NOSPEAR_132
+  - first:
+      213: 3496542192441403160
+    second: Spearwoman-Sheet_NOSPEAR_133
+  - first:
+      213: 3885132466865690324
+    second: Spearwoman-Sheet_NOSPEAR_134
+  - first:
+      213: -2056416625004330991
+    second: Spearwoman-Sheet_NOSPEAR_135
+  - first:
+      213: -4538400626251653561
+    second: Spearwoman-Sheet_NOSPEAR_136
+  - first:
+      213: 340302554275366099
+    second: Spearwoman-Sheet_NOSPEAR_137
+  - first:
+      213: 3533265235242388628
+    second: Spearwoman-Sheet_NOSPEAR_138
+  - first:
+      213: 2352900382200216046
+    second: Spearwoman-Sheet_NOSPEAR_139
+  - first:
+      213: 8269451388113448229
+    second: Spearwoman-Sheet_NOSPEAR_140
+  - first:
+      213: -1026748493130993088
+    second: Spearwoman-Sheet_NOSPEAR_141
+  - first:
+      213: 8091030389891643192
+    second: Spearwoman-Sheet_NOSPEAR_142
+  - first:
+      213: 3563417736060187311
+    second: Spearwoman-Sheet_NOSPEAR_143
+  - first:
+      213: -4152672426505420336
+    second: Spearwoman-Sheet_NOSPEAR_144
+  - first:
+      213: 4979217455832778500
+    second: Spearwoman-Sheet_NOSPEAR_145
+  - first:
+      213: 5445518895604352611
+    second: Spearwoman-Sheet_NOSPEAR_146
+  - first:
+      213: 6123099027868333785
+    second: Spearwoman-Sheet_NOSPEAR_147
+  - first:
+      213: -8714599209970025583
+    second: Spearwoman-Sheet_NOSPEAR_148
+  - first:
+      213: -9076728864994111629
+    second: Spearwoman-Sheet_NOSPEAR_149
+  - first:
+      213: -2103420229142164856
+    second: Spearwoman-Sheet_NOSPEAR_150
+  - first:
+      213: -3153944501311300111
+    second: Spearwoman-Sheet_NOSPEAR_151
+  - first:
+      213: 1190930373340046186
+    second: Spearwoman-Sheet_NOSPEAR_152
+  - first:
+      213: -8773969311815795899
+    second: Spearwoman-Sheet_NOSPEAR_153
+  - first:
+      213: -8193139552215989887
+    second: Spearwoman-Sheet_NOSPEAR_154
+  - first:
+      213: -1206899435230189664
+    second: Spearwoman-Sheet_NOSPEAR_155
+  - first:
+      213: -6118544914059478515
+    second: Spearwoman-Sheet_NOSPEAR_156
+  - first:
+      213: -5024889767952526424
+    second: Spearwoman-Sheet_NOSPEAR_157
+  - first:
+      213: -447740201710529383
+    second: Spearwoman-Sheet_NOSPEAR_158
+  - first:
+      213: -7820947881245990484
+    second: Spearwoman-Sheet_NOSPEAR_159
+  - first:
+      213: 147550738732082671
+    second: Spearwoman-Sheet_NOSPEAR_160
+  - first:
+      213: -4916668679559266625
+    second: Spearwoman-Sheet_NOSPEAR_161
+  - first:
+      213: -4244328897496973155
+    second: Spearwoman-Sheet_NOSPEAR_162
+  - first:
+      213: 6754591818145369281
+    second: Spearwoman-Sheet_NOSPEAR_163
+  - first:
+      213: -6405626603804787058
+    second: Spearwoman-Sheet_NOSPEAR_164
+  - first:
+      213: 4088840277088828867
+    second: Spearwoman-Sheet_NOSPEAR_165
+  - first:
+      213: -1492084460893495935
+    second: Spearwoman-Sheet_NOSPEAR_166
+  - first:
+      213: -5654041467827321337
+    second: Spearwoman-Sheet_NOSPEAR_167
+  - first:
+      213: -6549434696844006117
+    second: Spearwoman-Sheet_NOSPEAR_168
+  - first:
+      213: -1441859040890492015
+    second: Spearwoman-Sheet_NOSPEAR_169
+  - first:
+      213: 3252068952890561491
+    second: Spearwoman-Sheet_NOSPEAR_170
+  - first:
+      213: -6414783075871302807
+    second: Spearwoman-Sheet_NOSPEAR_171
+  - first:
+      213: 943665966610522856
+    second: Spearwoman-Sheet_NOSPEAR_172
+  - first:
+      213: -3254084980785870541
+    second: Spearwoman-Sheet_NOSPEAR_173
+  - first:
+      213: -1953841819126943848
+    second: Spearwoman-Sheet_NOSPEAR_174
+  - first:
+      213: -3475465284010226958
+    second: Spearwoman-Sheet_NOSPEAR_175
+  - first:
+      213: -2676203448962480237
+    second: Spearwoman-Sheet_NOSPEAR_176
+  - first:
+      213: 1434050280314512731
+    second: Spearwoman-Sheet_NOSPEAR_177
+  - first:
+      213: -8152946917315905477
+    second: Spearwoman-Sheet_NOSPEAR_178
+  - first:
+      213: 5484179521026011317
+    second: Spearwoman-Sheet_NOSPEAR_179
+  - first:
+      213: 4114343111762051847
+    second: Spearwoman-Sheet_NOSPEAR_180
+  - first:
+      213: -6515623185626761667
+    second: Spearwoman-Sheet_NOSPEAR_181
+  - first:
+      213: -3105993464443429233
+    second: Spearwoman-Sheet_NOSPEAR_182
+  - first:
+      213: -5880877507429656008
+    second: Spearwoman-Sheet_NOSPEAR_183
+  - first:
+      213: -4398751246649080818
+    second: Spearwoman-Sheet_NOSPEAR_184
+  - first:
+      213: 5258280368131300341
+    second: Spearwoman-Sheet_NOSPEAR_185
+  - first:
+      213: -5306135950283678415
+    second: Spearwoman-Sheet_NOSPEAR_186
+  - first:
+      213: 1268696725373447876
+    second: Spearwoman-Sheet_NOSPEAR_187
+  - first:
+      213: -5477345602743937447
+    second: Spearwoman-Sheet_NOSPEAR_188
+  - first:
+      213: -4368637608148332281
+    second: Spearwoman-Sheet_NOSPEAR_189
+  - first:
+      213: 3200607643125564406
+    second: Spearwoman-Sheet_NOSPEAR_190
+  - first:
+      213: -621410439890324814
+    second: Spearwoman-Sheet_NOSPEAR_191
+  - first:
+      213: 6568847360766232540
+    second: Spearwoman-Sheet_NOSPEAR_192
+  - first:
+      213: -7618938585514001080
+    second: Spearwoman-Sheet_NOSPEAR_193
+  - first:
+      213: 8594695102799634917
+    second: Spearwoman-Sheet_NOSPEAR_194
+  - first:
+      213: -4308369969380569871
+    second: Spearwoman-Sheet_NOSPEAR_195
+  - first:
+      213: 3594581804582793282
+    second: Spearwoman-Sheet_NOSPEAR_196
+  - first:
+      213: 8500922238673288808
+    second: Spearwoman-Sheet_NOSPEAR_197
+  - first:
+      213: 1474061824257131223
+    second: Spearwoman-Sheet_NOSPEAR_198
+  - first:
+      213: -726035525360671546
+    second: Spearwoman-Sheet_NOSPEAR_199
+  - first:
+      213: -5359481707904698959
+    second: Spearwoman-Sheet_NOSPEAR_200
+  - first:
+      213: -554147703977547429
+    second: Spearwoman-Sheet_NOSPEAR_201
+  - first:
+      213: 2845495434417603386
+    second: Spearwoman-Sheet_NOSPEAR_202
+  - first:
+      213: 990950442687865523
+    second: Spearwoman-Sheet_NOSPEAR_203
+  - first:
+      213: 4084282321054804591
+    second: Spearwoman-Sheet_NOSPEAR_204
+  - first:
+      213: -8018643914320023000
+    second: Spearwoman-Sheet_NOSPEAR_205
+  - first:
+      213: -6684799680161911536
+    second: Spearwoman-Sheet_NOSPEAR_206
+  - first:
+      213: 6406022744456463518
+    second: Spearwoman-Sheet_NOSPEAR_207
+  - first:
+      213: 8455433263452965477
+    second: Spearwoman-Sheet_NOSPEAR_208
+  - first:
+      213: 4514419975671276968
+    second: Spearwoman-Sheet_NOSPEAR_209
+  - first:
+      213: -1268579105872199957
+    second: Spearwoman-Sheet_NOSPEAR_210
+  - first:
+      213: 1224486415520995077
+    second: Spearwoman-Sheet_NOSPEAR_211
+  - first:
+      213: 2266211254395184332
+    second: Spearwoman-Sheet_NOSPEAR_212
+  - first:
+      213: -8858437530209227746
+    second: Spearwoman-Sheet_NOSPEAR_213
+  - first:
+      213: -1821085635138713162
+    second: Spearwoman-Sheet_NOSPEAR_214
+  - first:
+      213: 7322548170197559446
+    second: Spearwoman-Sheet_NOSPEAR_215
+  - first:
+      213: 5009127712367813667
+    second: Spearwoman-Sheet_NOSPEAR_216
+  - first:
+      213: -5610341531696467500
+    second: Spearwoman-Sheet_NOSPEAR_217
+  - first:
+      213: -8595255380975105561
+    second: Spearwoman-Sheet_NOSPEAR_218
+  - first:
+      213: 8329069250778140009
+    second: Spearwoman-Sheet_NOSPEAR_219
+  - first:
+      213: -1583200616049241365
+    second: Spearwoman-Sheet_NOSPEAR_220
+  - first:
+      213: 418018824169461189
+    second: Spearwoman-Sheet_NOSPEAR_221
+  - first:
+      213: -7255347232997126877
+    second: Spearwoman-Sheet_NOSPEAR_222
+  - first:
+      213: -380777706190190375
+    second: Spearwoman-Sheet_NOSPEAR_223
+  - first:
+      213: 7132306127346020152
+    second: Spearwoman-Sheet_NOSPEAR_224
+  - first:
+      213: -3280155028802473528
+    second: Spearwoman-Sheet_NOSPEAR_225
+  - first:
+      213: 532417751043020351
+    second: Spearwoman-Sheet_NOSPEAR_226
+  - first:
+      213: -7648201407648418460
+    second: Spearwoman-Sheet_NOSPEAR_227
+  - first:
+      213: -6832936443379409027
+    second: Spearwoman-Sheet_NOSPEAR_228
+  - first:
+      213: 3067699168277236954
+    second: Spearwoman-Sheet_NOSPEAR_229
+  - first:
+      213: 7862428587240833262
+    second: Spearwoman-Sheet_NOSPEAR_230
+  - first:
+      213: -8427714081443353833
+    second: Spearwoman-Sheet_NOSPEAR_231
+  - first:
+      213: -1145697589049428452
+    second: Spearwoman-Sheet_NOSPEAR_232
+  - first:
+      213: -661177961520873010
+    second: Spearwoman-Sheet_NOSPEAR_233
+  - first:
+      213: -5024700801796104503
+    second: Spearwoman-Sheet_NOSPEAR_234
+  - first:
+      213: 4434060759502614099
+    second: Spearwoman-Sheet_NOSPEAR_235
+  - first:
+      213: -5661453542742656982
+    second: Spearwoman-Sheet_NOSPEAR_236
+  - first:
+      213: 4274762786410347616
+    second: Spearwoman-Sheet_NOSPEAR_237
+  - first:
+      213: 6270088128766128872
+    second: Spearwoman-Sheet_NOSPEAR_238
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 2775
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ed181f9b6459af0800000000000000
+      internalID: -390328028262965702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 2775
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670e878d00d23b130800000000000000
+      internalID: 3581255610344726646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_2
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2775
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d3c50c9576f2260800000000000000
+      internalID: 7074987174799359338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_3
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 2775
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99236834928b55b0800000000000000
+      internalID: -5378561756851132002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_4
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 2775
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2244e2885bd9370800000000000000
+      internalID: 8331014482201682613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_5
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 2775
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4bc18b5d2b46060800000000000000
+      internalID: 6945873156298814703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_6
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 2775
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d138967ac1ff0fc50800000000000000
+      internalID: 6697133144432804637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_7
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 2775
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b741bad07d35ec9c0800000000000000
+      internalID: -3905091643771251589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_8
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 2786
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af08a12d75752020800000000000000
+      internalID: 2316386763648012201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_9
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2660
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e2eac084a435320800000000000000
+      internalID: 2545459887705304601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_10
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 2660
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354a7c81cb094bb90800000000000000
+      internalID: -7226992364478815149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 2660
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb34c7c791dd34ae0800000000000000
+      internalID: -1566165143862361154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_12
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 2660
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cd11d49e151f860800000000000000
+      internalID: 7561915311794019371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_13
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 2660
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c31b2841c7ac970800000000000000
+      internalID: 8775963251418676290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_14
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 2660
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64035207d83b52ee0800000000000000
+      internalID: -1286424698491162554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_15
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 2660
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fe6b23a4f167d20800000000000000
+      internalID: 3275840182497505147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_16
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 2660
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5694e5552bb2aa4c0800000000000000
+      internalID: -4275556851298449051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_17
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 2548
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd9a4036b2e73ee0800000000000000
+      internalID: -1281306296841495090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_18
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2545
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c7bee1e7e085310800000000000000
+      internalID: 1393880019518585991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_19
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2545
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0989f72709faf8930800000000000000
+      internalID: 4147726816762632336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_20
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 2545
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee869840cedfc7e0800000000000000
+      internalID: -1742929613336178966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_21
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2548
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e5a06601e07b580800000000000000
+      internalID: -8811558682332864965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_22
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 2545
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e366c715e64f9c0800000000000000
+      internalID: -3894366481510154632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_23
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 2545
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4d3113a9325bd80800000000000000
+      internalID: -8235637198421764902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_24
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 2545
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ee1e12565c2ca0800000000000000
+      internalID: -6040358089518030830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_25
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2430
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e42035e428d51a50800000000000000
+      internalID: 6491332090899997920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_26
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2430
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202d7e44158a74190800000000000000
+      internalID: -7978223147861683710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_27
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 2430
+        width: 63
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14c20fa5df8bdeb0800000000000000
+      internalID: -4694000038676610020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 2430
+        width: 64
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e8f779de4e5bae0800000000000000
+      internalID: -1534068388949684589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_29
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 2430
+        width: 64
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29673632391afeb0800000000000000
+      internalID: -4685404758876919508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_30
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 2430
+        width: 64
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74f5403e52e45b00800000000000000
+      internalID: 816526326625596540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_31
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 2430
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5fc3015c556efd0800000000000000
+      internalID: -2313067053738822164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_32
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 2430
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460f599bf32369460800000000000000
+      internalID: 7248035899577331812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_33
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2315
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44ecc892fc26cf40800000000000000
+      internalID: 5748331394842289231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_34
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2315
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01d0aca5b6c7e330800000000000000
+      internalID: 3740176499142086926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_35
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2315
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5089d3d8f38e01b50800000000000000
+      internalID: 6562000016729020421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_36
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 2315
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab00774312fe83a80800000000000000
+      internalID: -8486770571886526278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_37
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 2315
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7ac315abac03bc0800000000000000
+      internalID: -3805318783552411667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_38
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 2315
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb12ab6522f56390800000000000000
+      internalID: -7825582534952870919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_39
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2200
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0afa35b7a4664c0800000000000000
+      internalID: -4294663301105737537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_40
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 2200
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1c6aa696541a300800000000000000
+      internalID: 261566572427395515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_41
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 2200
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aec64fb79756010800000000000000
+      internalID: 1181484050543340183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_42
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 2200
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf96f7c9257c03e0800000000000000
+      internalID: -2086163705070444593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_43
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 2200
+        width: 58
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484cfb6096f4bdb60800000000000000
+      internalID: 7771892894461314180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_44
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 2088
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779672aacd57b5300800000000000000
+      internalID: 241916595602418039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_45
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 2088
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f36e3221e23ae50800000000000000
+      internalID: 6819344916215643995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_46
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 2088
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d5ab3e9a6dd14e0800000000000000
+      internalID: -2009213833578914524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_47
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1974
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885b4d1191c10deb0800000000000000
+      internalID: -4697223517348514424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_48
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1974
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffd4c2d7df7e77c0800000000000000
+      internalID: -4071676448165535752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_49
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1972
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330c60e6bc3e0ffb0800000000000000
+      internalID: -4615939155190955981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_50
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1855
+        width: 28
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763dd29d002b91610800000000000000
+      internalID: 1592499659965584231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_51
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1855
+        width: 28
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f9da61ec029ad30800000000000000
+      internalID: 4443118576893534105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_52
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1855
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f2d0668aa057d10800000000000000
+      internalID: 2122614517757980506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_53
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1743
+        width: 56
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9541c88e2690df4f0800000000000000
+      internalID: -793467638934399911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_54
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1743
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bedb4190fc59330800000000000000
+      internalID: 3717104705373858595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_55
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1743
+        width: 79
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b7231e4c9c7e420800000000000000
+      internalID: 2659315952414522125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_56
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1743
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1635555325b7f68d0800000000000000
+      internalID: -2850924446089915551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_57
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1742
+        width: 59
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e65886c64f5d490800000000000000
+      internalID: -7721997239609627081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_58
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1625
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b305ecdffaff57000800000000000000
+      internalID: 33213703617663035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_59
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1625
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529c550c2303826b0800000000000000
+      internalID: -5320949965204895451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_60
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1625
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba5f3047d2d0e160800000000000000
+      internalID: 7052868838399892148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_61
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1625
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e7d1ca27280d5e0800000000000000
+      internalID: -1886864814842741172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_62
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1625
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2afe0c01161b600800000000000000
+      internalID: 482273359689654961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_63
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1510
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bfff4f81de09730800000000000000
+      internalID: 4003960760177785756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_64
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1510
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0074b9fe442c01530800000000000000
+      internalID: 3823769684971046656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_65
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1510
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6b3c90cb420d640800000000000000
+      internalID: 5102618767847044859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_66
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1510
+        width: 52
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76946d8c9f2534890800000000000000
+      internalID: -7475039723735070361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_67
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1510
+        width: 52
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85de223c4134ef4e0800000000000000
+      internalID: -1946044232525222568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_68
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1395
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4e406b2c19c4580800000000000000
+      internalID: -8841531702971669310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_69
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1395
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856980aba448e3110800000000000000
+      internalID: 1242576003684406872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_70
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1395
+        width: 79
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad26063168a88eb0800000000000000
+      internalID: -4717335474198925907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_71
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1395
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a46d25f675c52880800000000000000
+      internalID: -8636279595702852440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_72
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1395
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5953b99b778d562d0800000000000000
+      internalID: -3285982344370244203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_73
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1395
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06030ed42428c93e0800000000000000
+      internalID: -2045616909447057312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_74
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1280
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944983c3bb06b52f0800000000000000
+      internalID: -983085736364829623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_75
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1280
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dde514a879ca8e40800000000000000
+      internalID: 5659557401730608600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_76
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1280
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faeda379bd7ae4990800000000000000
+      internalID: -7399792576146252113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_77
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1280
+        width: 64
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e54fbe0255debd40800000000000000
+      internalID: 5602149534906926561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_78
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1280
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c8d8a12b668e480800000000000000
+      internalID: -8869726550970495881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_79
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1308
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b2779dd258e2d50800000000000000
+      internalID: 6714450526424476534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_80
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1280
+        width: 67
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce05788220ed9c5b0800000000000000
+      internalID: -5347498981674495764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_81
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1280
+        width: 66
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a0212df63f62370800000000000000
+      internalID: 8297587025068034624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_82
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1280
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58744e70f59c82da0800000000000000
+      internalID: -5969299896088115323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_83
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1280
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d0d916da0100290800000000000000
+      internalID: -7926317007319003859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_84
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1308
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2158abc34c1aa70800000000000000
+      internalID: 8836559708983988941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_85
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1280
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8738807e208aff0800000000000000
+      internalID: -24766606647002890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_86
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1280
+        width: 64
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b7817886044bca0800000000000000
+      internalID: -6002101585690723584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_87
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1280
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ccefb9981841530800000000000000
+      internalID: 3824824411572063288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_88
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1308
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08a16acc79d4cda0800000000000000
+      internalID: -5925372079718160373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_89
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 1280
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f27e078052075e0800000000000000
+      internalID: -1913989123448295616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_90
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1280
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b498202f2b70740800000000000000
+      internalID: 5118256254024239971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_91
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1165
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf1a2d8b62c6f200800000000000000
+      internalID: 213571799532314548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_92
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1214
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd955be930710d120800000000000000
+      internalID: 2436472702722464221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_93
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1217
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ffb9a4c3d94a9f0800000000000000
+      internalID: -458068379809611917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_94
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1165
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e28362a1f3b02270800000000000000
+      internalID: 8223770769971446502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_95
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1215
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ff87cd288370480800000000000000
+      internalID: -8933109201170268284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_96
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1165
+        width: 34
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0a0427415a3ef70800000000000000
+      internalID: 9215390769764933822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_97
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1165
+        width: 33
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4cca321c0c66590800000000000000
+      internalID: -7681240178674055951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_98
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1165
+        width: 33
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09cc184e7a0c0a10800000000000000
+      internalID: 1876886682198657295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_99
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1165
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2d8185c0bceba20800000000000000
+      internalID: 3080122449046065891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_100
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1165
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3e67f165aa32b00800000000000000
+      internalID: 802672445473874857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_101
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1165
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970034c7ed9227710800000000000000
+      internalID: 1689458845761601657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_102
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1198
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1c267572f358ff0800000000000000
+      internalID: -34551983933046358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_103
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1165
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdad5894a6d9cdb0800000000000000
+      internalID: -4771046327803073076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_104
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1165
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a31d783e14e79b0800000000000000
+      internalID: -5080550884135322985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_105
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1165
+        width: 67
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7faf38efe442acd0800000000000000
+      internalID: -2548398641953919108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_106
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdf943da3bb603c0800000000000000
+      internalID: -4393618525126001162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_107
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1050
+        width: 38
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1a31cf23bf67f80800000000000000
+      internalID: -8109017882637917702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_108
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1050
+        width: 37
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a041b15fce1e68c40800000000000000
+      internalID: 5514343201602475018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_109
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1050
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d7d1c916e8d86d0800000000000000
+      internalID: -2986574427994620582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_110
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1092
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ad5726a3efe0810800000000000000
+      internalID: 1733602433297668664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_111
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1093
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176124d98b9e3c700800000000000000
+      internalID: 559547757845681777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_112
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1095
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05381d5f3d48f990800000000000000
+      internalID: -7352041457142188785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_113
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1095
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c84e7d207c4584a0800000000000000
+      internalID: -6591778434903553851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_114
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 1091
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b7227f319754d80800000000000000
+      internalID: -8267068414311105744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_115
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1088
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a962aa7bc2163400800000000000000
+      internalID: 303450690039212457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_116
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1050
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9932cd85668782770800000000000000
+      internalID: 8586245070554669977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_117
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1050
+        width: 102
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ab137b95e4c2030800000000000000
+      internalID: 3471235560028355224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_118
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1098
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d881a1f3393d5e8e0800000000000000
+      internalID: -1664691857871202163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_119
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1106
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2842ead566733ca10800000000000000
+      internalID: 1928445978242589826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_120
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 1107
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa05f93f19c196a80800000000000000
+      internalID: -8473209810737737558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_121
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1112
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a978bd0aaeb23720800000000000000
+      internalID: 2824529553898633640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_122
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1050
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7445f288b450182d0800000000000000
+      internalID: -3278333231783521209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_123
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 1098
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99def434fc84a3240800000000000000
+      internalID: 4772206810177203609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_124
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 1050
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4048e24c0bd82860800000000000000
+      internalID: 7505489624721539147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_125
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 1050
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1040bfc5d53e640800000000000000
+      internalID: 5108029056297992681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_126
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1050
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5977c31fab016b0800000000000000
+      internalID: -5327552813914942015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_127
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1050
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f00db8a3d30a9ad0800000000000000
+      internalID: -2694837219423878919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_128
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1067
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ba655788ebc90d0800000000000000
+      internalID: -3414644924160234604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_129
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1050
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94457f57516d11ee0800000000000000
+      internalID: -1292016230416821175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_130
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1074
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2c2ac46c4ae2120800000000000000
+      internalID: 2391029623776527031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_131
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 1072
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77d477d5ecda38f0800000000000000
+      internalID: -559892323933825157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_132
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 1087
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c111f136c97bebd00800000000000000
+      internalID: 990430850373849372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_133
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 1050
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817a2aa3996368030800000000000000
+      internalID: 3496542192441403160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_134
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 1050
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6ddd0f463cae530800000000000000
+      internalID: 3885132466865690324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_135
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 1050
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110c86499f32673e0800000000000000
+      internalID: -2056416625004330991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_136
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1070
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e1cd70dac5401c0800000000000000
+      internalID: -4538400626251653561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_137
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 1070
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4cdbfbe5ff8b400800000000000000
+      internalID: 340302554275366099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_138
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1073
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c0cdbe20ea80130800000000000000
+      internalID: 3533265235242388628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_139
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 1072
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9bce07e6e27a020800000000000000
+      internalID: 2352900382200216046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_140
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1050
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52decdb593ef2c270800000000000000
+      internalID: 8269451388113448229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_141
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1061
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04272497fa140c1f0800000000000000
+      internalID: -1026748493130993088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_142
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 1061
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837b160854d194070800000000000000
+      internalID: 8091030389891643192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_143
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1065
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2b1381d8dc37130800000000000000
+      internalID: 3563417736060187311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_144
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 1050
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1c59d0e6ebe56c0800000000000000
+      internalID: -4152672426505420336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_145
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 1058
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407465225ebb91540800000000000000
+      internalID: 4979217455832778500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_146
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 1065
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366cc2e759e529b40800000000000000
+      internalID: 5445518895604352611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_147
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 1066
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6b1a0df1e99f450800000000000000
+      internalID: 6123099027868333785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_148
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 1056
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b36d1c0368f0780800000000000000
+      internalID: -8714599209970025583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_149
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1056
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fcd77103bf80280800000000000000
+      internalID: -9076728864994111629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_150
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 1051
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a4c9c22762fc2e0800000000000000
+      internalID: -2103420229142164856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_151
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1051
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd1b06bf20fa34d0800000000000000
+      internalID: -3153944501311300111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_152
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1058
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63282f5dd8078010800000000000000
+      internalID: 1190930373340046186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_153
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 1052
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b7a0bb5699c3680800000000000000
+      internalID: -8773969311815795899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_154
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 1050
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18186f28cfe1c4e80800000000000000
+      internalID: -8193139552215989887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_155
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 935
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a72c7bab5b304fe0800000000000000
+      internalID: -1206899435230189664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_156
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 935
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a363f61df861ba0800000000000000
+      internalID: -6118544914059478515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_157
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 935
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3d1b90161044ab0800000000000000
+      internalID: -5024889767952526424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_158
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 935
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994d165a8ae49c9f0800000000000000
+      internalID: -447740201710529383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_159
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 935
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca12d73d659667390800000000000000
+      internalID: -7820947881245990484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_160
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 935
+        width: 25
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5e8787d943c0200800000000000000
+      internalID: 147550738732082671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_161
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 935
+        width: 25
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeb494b2eb74cbb0800000000000000
+      internalID: -4916668679559266625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_162
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 935
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9084caea5d1915c0800000000000000
+      internalID: -4244328897496973155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_163
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 935
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc8053a8712dbd50800000000000000
+      internalID: 6754591818145369281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_164
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 935
+        width: 25
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e7c64da84aa17a0800000000000000
+      internalID: -6405626603804787058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_165
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 935
+        width: 26
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd7033819a7eb830800000000000000
+      internalID: 4088840277088828867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_166
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 935
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d1095961d0b4be0800000000000000
+      internalID: -1492084460893495935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_167
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 935
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70603dccd3fc881b0800000000000000
+      internalID: -5654041467827321337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_168
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 935
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1daef6f7dbbb15a0800000000000000
+      internalID: -6549434696844006117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_169
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 935
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b698377dc7dfbe0800000000000000
+      internalID: -1441859040890492015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_170
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 935
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d35e128b7ba12d20800000000000000
+      internalID: 3252068952890561491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_171
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 820
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bd08b87cc1af6a0800000000000000
+      internalID: -6414783075871302807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_172
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 820
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e222766233981d00800000000000000
+      internalID: 943665966610522856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_173
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 820
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339035b63fa27d2d0800000000000000
+      internalID: -3254084980785870541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_174
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 820
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fa2a7a73f82e4e0800000000000000
+      internalID: -1953841819126943848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_175
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 707
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa4e5decbaa4cfc0800000000000000
+      internalID: -3475465284010226958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_176
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 708
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3978aed64273cdad0800000000000000
+      internalID: -2676203448962480237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_177
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 709
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55223cc125c6e310800000000000000
+      internalID: 1434050280314512731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_178
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 709
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38f4c099f9eade80800000000000000
+      internalID: -8152946917315905477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_179
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 707
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b03a3bc738bb1c40800000000000000
+      internalID: 5484179521026011317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_180
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 708
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70307ace245191930800000000000000
+      internalID: 4114343111762051847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_181
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 709
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36fa62eb3bd395a0800000000000000
+      internalID: -6515623185626761667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_182
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 709
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e1a2d766b45e4d0800000000000000
+      internalID: -3105993464443429233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_183
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 591
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a1212b01de26ea0800000000000000
+      internalID: -5880877507429656008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_184
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 591
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04cc28fb0f74f2c0800000000000000
+      internalID: -4398751246649080818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_185
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 591
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb50ef922a29f840800000000000000
+      internalID: 5258280368131300341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_186
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 591
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d59616771dc56b0800000000000000
+      internalID: -5306135950283678415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_187
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 591
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cee59b23f05b9110800000000000000
+      internalID: 1268696725373447876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_188
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 591
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956566cc13f8cf3b0800000000000000
+      internalID: -5477345602743937447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_189
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 591
+        width: 24
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70118edcd3b7f53c0800000000000000
+      internalID: -4368637608148332281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_190
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 591
+        width: 23
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f346e1a1b7da6c20800000000000000
+      internalID: 3200607643125564406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_191
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 481
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b23e9e4f7e4067f0800000000000000
+      internalID: -621410439890324814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_192
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 481
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7cb321fdb392b50800000000000000
+      internalID: 6568847360766232540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_193
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 481
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dbbec29b7144690800000000000000
+      internalID: -7618938585514001080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_194
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 475
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1692bc8ad764770800000000000000
+      internalID: 8594695102799634917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_195
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 475
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc4c1ee6589534c0800000000000000
+      internalID: -4308369969380569871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_196
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 363
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2407d3a3b1582e130800000000000000
+      internalID: 3594581804582793282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_197
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 363
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ef65b7cb759f570800000000000000
+      internalID: 8500922238673288808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_198
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 363
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d28fc35b6be47410800000000000000
+      internalID: 1474061824257131223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_199
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 363
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c42090598a9ce5f0800000000000000
+      internalID: -726035525360671546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_200
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 363
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5f22c48cb4f95b0800000000000000
+      internalID: -5359481707904698959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_201
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 364
+        width: 52
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59e15769954f48f0800000000000000
+      internalID: -554147703977547429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_202
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 337
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a330572850b3d7720800000000000000
+      internalID: 2845495434417603386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_203
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 319
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b22d666d2090cd00800000000000000
+      internalID: 990950442687865523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_204
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 324
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a21eca1294ea830800000000000000
+      internalID: 4084282321054804591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_205
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 313
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8227b9238dd08b090800000000000000
+      internalID: -8018643914320023000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_206
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 245
+        width: 38
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ded45cb12da33a0800000000000000
+      internalID: -6684799680161911536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_207
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 313
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94866adeb3c6e850800000000000000
+      internalID: 6406022744456463518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_208
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 245
+        width: 23
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ac22a11cbb75570800000000000000
+      internalID: 8455433263452965477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_209
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 312
+        width: 33
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a560d8ac0176ae30800000000000000
+      internalID: 4514419975671276968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_210
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 245
+        width: 23
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee3101460a156ee0800000000000000
+      internalID: -1268579105872199957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_211
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 245
+        width: 26
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5079b6548ef3ef010800000000000000
+      internalID: 1224486415520995077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_212
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 245
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4a7340123337f10800000000000000
+      internalID: 2266211254395184332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_213
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 245
+        width: 25
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce3e21002801580800000000000000
+      internalID: -8858437530209227746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_214
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 245
+        width: 23
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b98dfb63443ab6e0800000000000000
+      internalID: -1821085635138713162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_215
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 245
+        width: 26
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698ef47a3caee9560800000000000000
+      internalID: 7322548170197559446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_216
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 245
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324af3a6d1ff38540800000000000000
+      internalID: 5009127712367813667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_217
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 293
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d17c9e0a101422b0800000000000000
+      internalID: -5610341531696467500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_218
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 295
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9c63745c487b880800000000000000
+      internalID: -8595255380975105561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_219
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 292
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d8242ba5cc69370800000000000000
+      internalID: 8329069250778140009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_220
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 245
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be294388d67570ae0800000000000000
+      internalID: -1583200616049241365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_221
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 245
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c51c04e7e91dc500800000000000000
+      internalID: 418018824169461189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_222
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 245
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dc71fc124df4b90800000000000000
+      internalID: -7255347232997126877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_223
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 245
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8452491b437baf0800000000000000
+      internalID: -380777706190190375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_224
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 245
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f2dcd52aa0bf260800000000000000
+      internalID: 7132306127346020152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_225
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 245
+        width: 55
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1740c516c8a72d0800000000000000
+      internalID: -3280155028802473528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_226
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 130
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36180baf17836700800000000000000
+      internalID: 532417751043020351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_227
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 130
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465397677512cd590800000000000000
+      internalID: -7648201407648418460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_228
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 130
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f9c87d1888c21a0800000000000000
+      internalID: -6832936443379409027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_229
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 130
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc0de2e328a29a20800000000000000
+      internalID: 3067699168277236954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_230
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 15
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0cd56a425fc1d60800000000000000
+      internalID: 7862428587240833262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_231
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 15
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71be203e1beba0b80800000000000000
+      internalID: -8427714081443353833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_232
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 15
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16ffa8ec1aa910f0800000000000000
+      internalID: -1145697589049428452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_233
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 15
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec14b36a52603d6f0800000000000000
+      internalID: -661177961520873010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_234
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 16
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce92562e3da44ab0800000000000000
+      internalID: -5024700801796104503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_235
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 15
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ee6a2a4c2f88d30800000000000000
+      internalID: 4434060759502614099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_236
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 15
+        width: 46
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a287270aff97e61b0800000000000000
+      internalID: -5661453542742656982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_237
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 15
+        width: 50
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c3c070b12035b30800000000000000
+      internalID: 4274762786410347616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearwoman-Sheet_NOSPEAR_238
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 15
+        width: 51
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2bf79cee3d30750800000000000000
+      internalID: 6270088128766128872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spearwoman-Sheet_NOSPEAR_0: -390328028262965702
+      Spearwoman-Sheet_NOSPEAR_1: 3581255610344726646
+      Spearwoman-Sheet_NOSPEAR_10: -7226992364478815149
+      Spearwoman-Sheet_NOSPEAR_100: 802672445473874857
+      Spearwoman-Sheet_NOSPEAR_101: 1689458845761601657
+      Spearwoman-Sheet_NOSPEAR_102: -34551983933046358
+      Spearwoman-Sheet_NOSPEAR_103: -4771046327803073076
+      Spearwoman-Sheet_NOSPEAR_104: -5080550884135322985
+      Spearwoman-Sheet_NOSPEAR_105: -2548398641953919108
+      Spearwoman-Sheet_NOSPEAR_106: -4393618525126001162
+      Spearwoman-Sheet_NOSPEAR_107: -8109017882637917702
+      Spearwoman-Sheet_NOSPEAR_108: 5514343201602475018
+      Spearwoman-Sheet_NOSPEAR_109: -2986574427994620582
+      Spearwoman-Sheet_NOSPEAR_11: -1566165143862361154
+      Spearwoman-Sheet_NOSPEAR_110: 1733602433297668664
+      Spearwoman-Sheet_NOSPEAR_111: 559547757845681777
+      Spearwoman-Sheet_NOSPEAR_112: -7352041457142188785
+      Spearwoman-Sheet_NOSPEAR_113: -6591778434903553851
+      Spearwoman-Sheet_NOSPEAR_114: -8267068414311105744
+      Spearwoman-Sheet_NOSPEAR_115: 303450690039212457
+      Spearwoman-Sheet_NOSPEAR_116: 8586245070554669977
+      Spearwoman-Sheet_NOSPEAR_117: 3471235560028355224
+      Spearwoman-Sheet_NOSPEAR_118: -1664691857871202163
+      Spearwoman-Sheet_NOSPEAR_119: 1928445978242589826
+      Spearwoman-Sheet_NOSPEAR_12: 7561915311794019371
+      Spearwoman-Sheet_NOSPEAR_120: -8473209810737737558
+      Spearwoman-Sheet_NOSPEAR_121: 2824529553898633640
+      Spearwoman-Sheet_NOSPEAR_122: -3278333231783521209
+      Spearwoman-Sheet_NOSPEAR_123: 4772206810177203609
+      Spearwoman-Sheet_NOSPEAR_124: 7505489624721539147
+      Spearwoman-Sheet_NOSPEAR_125: 5108029056297992681
+      Spearwoman-Sheet_NOSPEAR_126: -5327552813914942015
+      Spearwoman-Sheet_NOSPEAR_127: -2694837219423878919
+      Spearwoman-Sheet_NOSPEAR_128: -3414644924160234604
+      Spearwoman-Sheet_NOSPEAR_129: -1292016230416821175
+      Spearwoman-Sheet_NOSPEAR_13: 8775963251418676290
+      Spearwoman-Sheet_NOSPEAR_130: 2391029623776527031
+      Spearwoman-Sheet_NOSPEAR_131: -559892323933825157
+      Spearwoman-Sheet_NOSPEAR_132: 990430850373849372
+      Spearwoman-Sheet_NOSPEAR_133: 3496542192441403160
+      Spearwoman-Sheet_NOSPEAR_134: 3885132466865690324
+      Spearwoman-Sheet_NOSPEAR_135: -2056416625004330991
+      Spearwoman-Sheet_NOSPEAR_136: -4538400626251653561
+      Spearwoman-Sheet_NOSPEAR_137: 340302554275366099
+      Spearwoman-Sheet_NOSPEAR_138: 3533265235242388628
+      Spearwoman-Sheet_NOSPEAR_139: 2352900382200216046
+      Spearwoman-Sheet_NOSPEAR_14: -1286424698491162554
+      Spearwoman-Sheet_NOSPEAR_140: 8269451388113448229
+      Spearwoman-Sheet_NOSPEAR_141: -1026748493130993088
+      Spearwoman-Sheet_NOSPEAR_142: 8091030389891643192
+      Spearwoman-Sheet_NOSPEAR_143: 3563417736060187311
+      Spearwoman-Sheet_NOSPEAR_144: -4152672426505420336
+      Spearwoman-Sheet_NOSPEAR_145: 4979217455832778500
+      Spearwoman-Sheet_NOSPEAR_146: 5445518895604352611
+      Spearwoman-Sheet_NOSPEAR_147: 6123099027868333785
+      Spearwoman-Sheet_NOSPEAR_148: -8714599209970025583
+      Spearwoman-Sheet_NOSPEAR_149: -9076728864994111629
+      Spearwoman-Sheet_NOSPEAR_15: 3275840182497505147
+      Spearwoman-Sheet_NOSPEAR_150: -2103420229142164856
+      Spearwoman-Sheet_NOSPEAR_151: -3153944501311300111
+      Spearwoman-Sheet_NOSPEAR_152: 1190930373340046186
+      Spearwoman-Sheet_NOSPEAR_153: -8773969311815795899
+      Spearwoman-Sheet_NOSPEAR_154: -8193139552215989887
+      Spearwoman-Sheet_NOSPEAR_155: -1206899435230189664
+      Spearwoman-Sheet_NOSPEAR_156: -6118544914059478515
+      Spearwoman-Sheet_NOSPEAR_157: -5024889767952526424
+      Spearwoman-Sheet_NOSPEAR_158: -447740201710529383
+      Spearwoman-Sheet_NOSPEAR_159: -7820947881245990484
+      Spearwoman-Sheet_NOSPEAR_16: -4275556851298449051
+      Spearwoman-Sheet_NOSPEAR_160: 147550738732082671
+      Spearwoman-Sheet_NOSPEAR_161: -4916668679559266625
+      Spearwoman-Sheet_NOSPEAR_162: -4244328897496973155
+      Spearwoman-Sheet_NOSPEAR_163: 6754591818145369281
+      Spearwoman-Sheet_NOSPEAR_164: -6405626603804787058
+      Spearwoman-Sheet_NOSPEAR_165: 4088840277088828867
+      Spearwoman-Sheet_NOSPEAR_166: -1492084460893495935
+      Spearwoman-Sheet_NOSPEAR_167: -5654041467827321337
+      Spearwoman-Sheet_NOSPEAR_168: -6549434696844006117
+      Spearwoman-Sheet_NOSPEAR_169: -1441859040890492015
+      Spearwoman-Sheet_NOSPEAR_17: -1281306296841495090
+      Spearwoman-Sheet_NOSPEAR_170: 3252068952890561491
+      Spearwoman-Sheet_NOSPEAR_171: -6414783075871302807
+      Spearwoman-Sheet_NOSPEAR_172: 943665966610522856
+      Spearwoman-Sheet_NOSPEAR_173: -3254084980785870541
+      Spearwoman-Sheet_NOSPEAR_174: -1953841819126943848
+      Spearwoman-Sheet_NOSPEAR_175: -3475465284010226958
+      Spearwoman-Sheet_NOSPEAR_176: -2676203448962480237
+      Spearwoman-Sheet_NOSPEAR_177: 1434050280314512731
+      Spearwoman-Sheet_NOSPEAR_178: -8152946917315905477
+      Spearwoman-Sheet_NOSPEAR_179: 5484179521026011317
+      Spearwoman-Sheet_NOSPEAR_18: 1393880019518585991
+      Spearwoman-Sheet_NOSPEAR_180: 4114343111762051847
+      Spearwoman-Sheet_NOSPEAR_181: -6515623185626761667
+      Spearwoman-Sheet_NOSPEAR_182: -3105993464443429233
+      Spearwoman-Sheet_NOSPEAR_183: -5880877507429656008
+      Spearwoman-Sheet_NOSPEAR_184: -4398751246649080818
+      Spearwoman-Sheet_NOSPEAR_185: 5258280368131300341
+      Spearwoman-Sheet_NOSPEAR_186: -5306135950283678415
+      Spearwoman-Sheet_NOSPEAR_187: 1268696725373447876
+      Spearwoman-Sheet_NOSPEAR_188: -5477345602743937447
+      Spearwoman-Sheet_NOSPEAR_189: -4368637608148332281
+      Spearwoman-Sheet_NOSPEAR_19: 4147726816762632336
+      Spearwoman-Sheet_NOSPEAR_190: 3200607643125564406
+      Spearwoman-Sheet_NOSPEAR_191: -621410439890324814
+      Spearwoman-Sheet_NOSPEAR_192: 6568847360766232540
+      Spearwoman-Sheet_NOSPEAR_193: -7618938585514001080
+      Spearwoman-Sheet_NOSPEAR_194: 8594695102799634917
+      Spearwoman-Sheet_NOSPEAR_195: -4308369969380569871
+      Spearwoman-Sheet_NOSPEAR_196: 3594581804582793282
+      Spearwoman-Sheet_NOSPEAR_197: 8500922238673288808
+      Spearwoman-Sheet_NOSPEAR_198: 1474061824257131223
+      Spearwoman-Sheet_NOSPEAR_199: -726035525360671546
+      Spearwoman-Sheet_NOSPEAR_2: 7074987174799359338
+      Spearwoman-Sheet_NOSPEAR_20: -1742929613336178966
+      Spearwoman-Sheet_NOSPEAR_200: -5359481707904698959
+      Spearwoman-Sheet_NOSPEAR_201: -554147703977547429
+      Spearwoman-Sheet_NOSPEAR_202: 2845495434417603386
+      Spearwoman-Sheet_NOSPEAR_203: 990950442687865523
+      Spearwoman-Sheet_NOSPEAR_204: 4084282321054804591
+      Spearwoman-Sheet_NOSPEAR_205: -8018643914320023000
+      Spearwoman-Sheet_NOSPEAR_206: -6684799680161911536
+      Spearwoman-Sheet_NOSPEAR_207: 6406022744456463518
+      Spearwoman-Sheet_NOSPEAR_208: 8455433263452965477
+      Spearwoman-Sheet_NOSPEAR_209: 4514419975671276968
+      Spearwoman-Sheet_NOSPEAR_21: -8811558682332864965
+      Spearwoman-Sheet_NOSPEAR_210: -1268579105872199957
+      Spearwoman-Sheet_NOSPEAR_211: 1224486415520995077
+      Spearwoman-Sheet_NOSPEAR_212: 2266211254395184332
+      Spearwoman-Sheet_NOSPEAR_213: -8858437530209227746
+      Spearwoman-Sheet_NOSPEAR_214: -1821085635138713162
+      Spearwoman-Sheet_NOSPEAR_215: 7322548170197559446
+      Spearwoman-Sheet_NOSPEAR_216: 5009127712367813667
+      Spearwoman-Sheet_NOSPEAR_217: -5610341531696467500
+      Spearwoman-Sheet_NOSPEAR_218: -8595255380975105561
+      Spearwoman-Sheet_NOSPEAR_219: 8329069250778140009
+      Spearwoman-Sheet_NOSPEAR_22: -3894366481510154632
+      Spearwoman-Sheet_NOSPEAR_220: -1583200616049241365
+      Spearwoman-Sheet_NOSPEAR_221: 418018824169461189
+      Spearwoman-Sheet_NOSPEAR_222: -7255347232997126877
+      Spearwoman-Sheet_NOSPEAR_223: -380777706190190375
+      Spearwoman-Sheet_NOSPEAR_224: 7132306127346020152
+      Spearwoman-Sheet_NOSPEAR_225: -3280155028802473528
+      Spearwoman-Sheet_NOSPEAR_226: 532417751043020351
+      Spearwoman-Sheet_NOSPEAR_227: -7648201407648418460
+      Spearwoman-Sheet_NOSPEAR_228: -6832936443379409027
+      Spearwoman-Sheet_NOSPEAR_229: 3067699168277236954
+      Spearwoman-Sheet_NOSPEAR_23: -8235637198421764902
+      Spearwoman-Sheet_NOSPEAR_230: 7862428587240833262
+      Spearwoman-Sheet_NOSPEAR_231: -8427714081443353833
+      Spearwoman-Sheet_NOSPEAR_232: -1145697589049428452
+      Spearwoman-Sheet_NOSPEAR_233: -661177961520873010
+      Spearwoman-Sheet_NOSPEAR_234: -5024700801796104503
+      Spearwoman-Sheet_NOSPEAR_235: 4434060759502614099
+      Spearwoman-Sheet_NOSPEAR_236: -5661453542742656982
+      Spearwoman-Sheet_NOSPEAR_237: 4274762786410347616
+      Spearwoman-Sheet_NOSPEAR_238: 6270088128766128872
+      Spearwoman-Sheet_NOSPEAR_24: -6040358089518030830
+      Spearwoman-Sheet_NOSPEAR_25: 6491332090899997920
+      Spearwoman-Sheet_NOSPEAR_26: -7978223147861683710
+      Spearwoman-Sheet_NOSPEAR_27: -4694000038676610020
+      Spearwoman-Sheet_NOSPEAR_28: -1534068388949684589
+      Spearwoman-Sheet_NOSPEAR_29: -4685404758876919508
+      Spearwoman-Sheet_NOSPEAR_3: -5378561756851132002
+      Spearwoman-Sheet_NOSPEAR_30: 816526326625596540
+      Spearwoman-Sheet_NOSPEAR_31: -2313067053738822164
+      Spearwoman-Sheet_NOSPEAR_32: 7248035899577331812
+      Spearwoman-Sheet_NOSPEAR_33: 5748331394842289231
+      Spearwoman-Sheet_NOSPEAR_34: 3740176499142086926
+      Spearwoman-Sheet_NOSPEAR_35: 6562000016729020421
+      Spearwoman-Sheet_NOSPEAR_36: -8486770571886526278
+      Spearwoman-Sheet_NOSPEAR_37: -3805318783552411667
+      Spearwoman-Sheet_NOSPEAR_38: -7825582534952870919
+      Spearwoman-Sheet_NOSPEAR_39: -4294663301105737537
+      Spearwoman-Sheet_NOSPEAR_4: 8331014482201682613
+      Spearwoman-Sheet_NOSPEAR_40: 261566572427395515
+      Spearwoman-Sheet_NOSPEAR_41: 1181484050543340183
+      Spearwoman-Sheet_NOSPEAR_42: -2086163705070444593
+      Spearwoman-Sheet_NOSPEAR_43: 7771892894461314180
+      Spearwoman-Sheet_NOSPEAR_44: 241916595602418039
+      Spearwoman-Sheet_NOSPEAR_45: 6819344916215643995
+      Spearwoman-Sheet_NOSPEAR_46: -2009213833578914524
+      Spearwoman-Sheet_NOSPEAR_47: -4697223517348514424
+      Spearwoman-Sheet_NOSPEAR_48: -4071676448165535752
+      Spearwoman-Sheet_NOSPEAR_49: -4615939155190955981
+      Spearwoman-Sheet_NOSPEAR_5: 6945873156298814703
+      Spearwoman-Sheet_NOSPEAR_50: 1592499659965584231
+      Spearwoman-Sheet_NOSPEAR_51: 4443118576893534105
+      Spearwoman-Sheet_NOSPEAR_52: 2122614517757980506
+      Spearwoman-Sheet_NOSPEAR_53: -793467638934399911
+      Spearwoman-Sheet_NOSPEAR_54: 3717104705373858595
+      Spearwoman-Sheet_NOSPEAR_55: 2659315952414522125
+      Spearwoman-Sheet_NOSPEAR_56: -2850924446089915551
+      Spearwoman-Sheet_NOSPEAR_57: -7721997239609627081
+      Spearwoman-Sheet_NOSPEAR_58: 33213703617663035
+      Spearwoman-Sheet_NOSPEAR_59: -5320949965204895451
+      Spearwoman-Sheet_NOSPEAR_6: 6697133144432804637
+      Spearwoman-Sheet_NOSPEAR_60: 7052868838399892148
+      Spearwoman-Sheet_NOSPEAR_61: -1886864814842741172
+      Spearwoman-Sheet_NOSPEAR_62: 482273359689654961
+      Spearwoman-Sheet_NOSPEAR_63: 4003960760177785756
+      Spearwoman-Sheet_NOSPEAR_64: 3823769684971046656
+      Spearwoman-Sheet_NOSPEAR_65: 5102618767847044859
+      Spearwoman-Sheet_NOSPEAR_66: -7475039723735070361
+      Spearwoman-Sheet_NOSPEAR_67: -1946044232525222568
+      Spearwoman-Sheet_NOSPEAR_68: -8841531702971669310
+      Spearwoman-Sheet_NOSPEAR_69: 1242576003684406872
+      Spearwoman-Sheet_NOSPEAR_7: -3905091643771251589
+      Spearwoman-Sheet_NOSPEAR_70: -4717335474198925907
+      Spearwoman-Sheet_NOSPEAR_71: -8636279595702852440
+      Spearwoman-Sheet_NOSPEAR_72: -3285982344370244203
+      Spearwoman-Sheet_NOSPEAR_73: -2045616909447057312
+      Spearwoman-Sheet_NOSPEAR_74: -983085736364829623
+      Spearwoman-Sheet_NOSPEAR_75: 5659557401730608600
+      Spearwoman-Sheet_NOSPEAR_76: -7399792576146252113
+      Spearwoman-Sheet_NOSPEAR_77: 5602149534906926561
+      Spearwoman-Sheet_NOSPEAR_78: -8869726550970495881
+      Spearwoman-Sheet_NOSPEAR_79: 6714450526424476534
+      Spearwoman-Sheet_NOSPEAR_8: 2316386763648012201
+      Spearwoman-Sheet_NOSPEAR_80: -5347498981674495764
+      Spearwoman-Sheet_NOSPEAR_81: 8297587025068034624
+      Spearwoman-Sheet_NOSPEAR_82: -5969299896088115323
+      Spearwoman-Sheet_NOSPEAR_83: -7926317007319003859
+      Spearwoman-Sheet_NOSPEAR_84: 8836559708983988941
+      Spearwoman-Sheet_NOSPEAR_85: -24766606647002890
+      Spearwoman-Sheet_NOSPEAR_86: -6002101585690723584
+      Spearwoman-Sheet_NOSPEAR_87: 3824824411572063288
+      Spearwoman-Sheet_NOSPEAR_88: -5925372079718160373
+      Spearwoman-Sheet_NOSPEAR_89: -1913989123448295616
+      Spearwoman-Sheet_NOSPEAR_9: 2545459887705304601
+      Spearwoman-Sheet_NOSPEAR_90: 5118256254024239971
+      Spearwoman-Sheet_NOSPEAR_91: 213571799532314548
+      Spearwoman-Sheet_NOSPEAR_92: 2436472702722464221
+      Spearwoman-Sheet_NOSPEAR_93: -458068379809611917
+      Spearwoman-Sheet_NOSPEAR_94: 8223770769971446502
+      Spearwoman-Sheet_NOSPEAR_95: -8933109201170268284
+      Spearwoman-Sheet_NOSPEAR_96: 9215390769764933822
+      Spearwoman-Sheet_NOSPEAR_97: -7681240178674055951
+      Spearwoman-Sheet_NOSPEAR_98: 1876886682198657295
+      Spearwoman-Sheet_NOSPEAR_99: 3080122449046065891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

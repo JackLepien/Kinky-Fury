@@ -1,31 +1,31 @@
 fileFormatVersion: 2
-guid: 3b17d636468776f418a8986f71df487f
+guid: 13796a44d8c6afed25737b63a7f8088e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6806596880545662756
-    second: hunter_idle_64px_0
+      213: 7110125581702044508
+    second: spearwoman_idle_64px_0
   - first:
-      213: 8475100609589321924
-    second: hunter_idle_64px_1
+      213: 2295868843324911573
+    second: spearwoman_idle_64px_1
   - first:
-      213: 3540414991196242884
-    second: hunter_idle_64px_2
+      213: 1576982977964760767
+    second: spearwoman_idle_64px_2
   - first:
-      213: 7166536549671441458
-    second: hunter_idle_64px_3
+      213: 9127861321405448
+    second: spearwoman_idle_64px_3
   - first:
-      213: -919158785672817546
-    second: hunter_idle_64px_4
+      213: 8295849187674885960
+    second: spearwoman_idle_64px_4
   - first:
-      213: -7992029011063690317
-    second: hunter_idle_64px_5
+      213: 9215093207336507266
+    second: spearwoman_idle_64px_5
   - first:
-      213: -5528261632852158129
-    second: hunter_idle_64px_6
+      213: 6017695956663536812
+    second: spearwoman_idle_64px_6
   - first:
-      213: 1356201412817139860
-    second: hunter_idle_64px_7
+      213: 7354844241135472980
+    second: spearwoman_idle_64px_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -147,7 +147,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: hunter_idle_64px_0
+      name: spearwoman_idle_64px_0
       rect:
         serializedVersion: 2
         x: 0
@@ -162,14 +162,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cd83bc5333c1a81a0800000000000000
-      internalID: -6806596880545662756
+      spriteID: 5c9bc4a58b3dac620800000000000000
+      internalID: 7110125581702044508
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_1
+      name: spearwoman_idle_64px_1
       rect:
         serializedVersion: 2
         x: 64
@@ -184,14 +184,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4c0a446f91b9d9570800000000000000
-      internalID: 8475100609589321924
+      spriteID: d5af44898c90dc1f0800000000000000
+      internalID: 2295868843324911573
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_2
+      name: spearwoman_idle_64px_2
       rect:
         serializedVersion: 2
         x: 128
@@ -206,14 +206,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4c348b33da4122130800000000000000
-      internalID: 3540414991196242884
+      spriteID: bf5e6dcaa991e2150800000000000000
+      internalID: 1576982977964760767
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_3
+      name: spearwoman_idle_64px_3
       rect:
         serializedVersion: 2
         x: 192
@@ -228,14 +228,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2341501a507a47360800000000000000
-      internalID: 7166536549671441458
+      spriteID: 08149fd3bd6d20000800000000000000
+      internalID: 9127861321405448
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_4
+      name: spearwoman_idle_64px_4
       rect:
         serializedVersion: 2
         x: 256
@@ -250,14 +250,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 674dacf44fd7e33f0800000000000000
-      internalID: -919158785672817546
+      spriteID: 480f9305e2c620730800000000000000
+      internalID: 8295849187674885960
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_5
+      name: spearwoman_idle_64px_5
       rect:
         serializedVersion: 2
         x: 320
@@ -272,14 +272,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3bbaee045fb961190800000000000000
-      internalID: -7992029011063690317
+      spriteID: 825768cb7296e27f0800000000000000
+      internalID: 9215093207336507266
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_6
+      name: spearwoman_idle_64px_6
       rect:
         serializedVersion: 2
         x: 384
@@ -294,14 +294,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f491d6cb55ba743b0800000000000000
-      internalID: -5528261632852158129
+      spriteID: ac0c3ce7962683530800000000000000
+      internalID: 6017695956663536812
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: hunter_idle_64px_7
+      name: spearwoman_idle_64px_7
       rect:
         serializedVersion: 2
         x: 448
@@ -316,8 +316,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 49839dedff132d210800000000000000
-      internalID: 1356201412817139860
+      spriteID: 541135a3dea711660800000000000000
+      internalID: 7354844241135472980
       vertices: []
       indices: 
       edges: []
@@ -336,14 +336,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      hunter_idle_64px_0: -6806596880545662756
-      hunter_idle_64px_1: 8475100609589321924
-      hunter_idle_64px_2: 3540414991196242884
-      hunter_idle_64px_3: 7166536549671441458
-      hunter_idle_64px_4: -919158785672817546
-      hunter_idle_64px_5: -7992029011063690317
-      hunter_idle_64px_6: -5528261632852158129
-      hunter_idle_64px_7: 1356201412817139860
+      spearwoman_idle_64px_0: 7110125581702044508
+      spearwoman_idle_64px_1: 2295868843324911573
+      spearwoman_idle_64px_2: 1576982977964760767
+      spearwoman_idle_64px_3: 9127861321405448
+      spearwoman_idle_64px_4: 8295849187674885960
+      spearwoman_idle_64px_5: 9215093207336507266
+      spearwoman_idle_64px_6: 6017695956663536812
+      spearwoman_idle_64px_7: 7354844241135472980
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
