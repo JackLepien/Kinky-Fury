@@ -131,6 +131,15 @@ TextureImporter:
   - first:
       213: -8049743237176467672
     second: torch_6
+  - first:
+      213: 2663872799219793044
+    second: ceiling
+  - first:
+      213: -2098065494553488975
+    second: ceiling_mid
+  - first:
+      213: -2868127248395244104
+    second: brick_tile
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -362,13 +371,79 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: brick_block
+      name: ceiling_L
       rect:
         serializedVersion: 2
-        x: 832
-        y: 128
-        width: 96
-        height: 128
+        x: 32
+        y: 640
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe08ae2e6f397180800000000000000
+      internalID: -9117186228173140234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ceiling_mid
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 192
+        height: 32
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b192a97c8c22e2e0800000000000000
+      internalID: -2098065494553488975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ceiling_R
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c3254723af7f420800000000000000
+      internalID: 2663872799219793044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brick_tile
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 205
+        width: 64
+        height: 32
       alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -377,8 +452,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 300a7cb8c01c075f0800000000000000
-      internalID: -760896077396729853
+      spriteID: 8bd68cca67d5238d0800000000000000
+      internalID: -2868127248395244104
       vertices: []
       indices: 
       edges: []
@@ -629,7 +704,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7cfa1daed5e44b34bbd5ac5fb8af2332
     internalID: 0
     vertices: []
     indices: 
@@ -639,10 +714,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      Ceiling_Mid: -809478588
       brick_block: -760896077396729853
+      brick_tile: -2868127248395244104
+      ceiling_L: -9117186228173140234
+      ceiling_R: 2663872799219793044
+      ceiling_mid: -2098065494553488975
       door_gold: -5689565049556497037
       door_plain: -2728429532634028400
-      dungeon_tileset_0: -9117186228173140234
       dungeon_tileset_1: 1798264276563977947
       dungeon_tileset_10: -4624158696240785241
       dungeon_tileset_11: 770893320109145457

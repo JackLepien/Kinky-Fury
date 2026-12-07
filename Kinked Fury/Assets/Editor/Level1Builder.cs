@@ -34,6 +34,14 @@ namespace KinkedFury.EditorTools
         private const float GroundTiles = 13f;          // slab tiles across the floor
         private const float GroundCentreX = 42f;
         private const float PlayerStartX = -8f;
+        private const float UndergroundHeight = 12f;
+        private static readonly float WallWidth = Units(64f * 6f); // six brick tiles, about 16.7 units
+
+        // The ceiling's underside is 11.5 above the floor. The highest the player's head can get is about 10.2
+        // (standing on the 5.4 ledge, jumping 2.75, and 2 tall), so there is always headroom, and the top edge of
+        // the screen shows the ceiling when the player stands on the floor. The beam is 32 px thick.
+        private const float CeilingBottomY = 11.5f;
+        private static readonly float CeilingTopY = CeilingBottomY + 32f / Ppu;
 
         private static readonly Color Underground = new Color(10f / 255f, 2f / 255f, 13f / 255f); // the slab's own bottom colour
         private static readonly Color DummyColour = new Color(0.55f, 0.15f, 0.2f);
@@ -59,6 +67,7 @@ namespace KinkedFury.EditorTools
             RemoveTestRoom();
             var level = new GameObject("Level").transform;
             BuildGroundAndWalls(level);
+            BuildCeiling(level);
             BuildPlatforms(level);
             BuildWhipChallenges(level);
             BuildScenery(level);
@@ -156,25 +165,54 @@ namespace KinkedFury.EditorTools
             GameObject ground = Tiled(level, "Ground", "slab", new Vector2(GroundCentreX, 0f), new Vector2(width, slabHeight), SolidOrder);
             Box(ground, new Vector2(width, depth), new Vector2(0f, -depth * 0.5f));
 
-            // Everything below the slab is the slab's own near-black, so the floor fades into the dark.
+            // Everything below the floor is the slab's own near-black, so the floor fades into the dark.
+            // The block sits behind the slab and starts at the slab's top surface (y = 0), so it also fills the
+            // transparent gaps in the slab's cobbled underside instead of letting the background show through.
+            const float fillHeight = UndergroundHeight;
             var fill = new GameObject("Underground");
             fill.transform.SetParent(level, false);
-            fill.transform.position = new Vector2(GroundCentreX, -slabHeight - 6f);
-            fill.transform.localScale = new Vector3(width + 8f, 12f, 1f);
+            fill.transform.position = new Vector2(GroundCentreX, -fillHeight * 0.5f);
+            fill.transform.localScale = new Vector3(width + 8f, fillHeight, 1f);
             var fillRenderer = fill.AddComponent<SpriteRenderer>();
             fillRenderer.sprite = PlaceholderSprites.Square;
             fillRenderer.color = Underground;
             fillRenderer.sortingOrder = SolidOrder - 1;
 
-            // End walls, tall enough that the camera never sees past them.
-            float wallWidth = Units(96f);
-            float wallHeight = 16f;
+            // End walls, up to the ceiling's top.
+            // The walls are far wider than the camera can see past the room's edge (half a view is about 14
+            // units), and reach down into the underground, so no edge or gap is ever on screen.
+            float wallWidth = WallWidth;
+            float wallBottom = -UndergroundHeight;
+            float wallHeight = CeilingTopY - wallBottom;
             float leftEdge = GroundCentreX - width * 0.5f;
             float rightEdge = GroundCentreX + width * 0.5f;
-            GameObject left = Tiled(level, "Wall Left", "brick_block", new Vector2(leftEdge - wallWidth * 0.5f, 0f), new Vector2(wallWidth, wallHeight), SolidOrder);
+            GameObject left = Tiled(level, "Wall Left", "brick_tile", new Vector2(leftEdge - wallWidth * 0.5f, wallBottom), new Vector2(wallWidth, wallHeight), SolidOrder);
             Box(left, new Vector2(wallWidth, wallHeight), new Vector2(0f, wallHeight * 0.5f));
-            GameObject right = Tiled(level, "Wall Right", "brick_block", new Vector2(rightEdge + wallWidth * 0.5f, 0f), new Vector2(wallWidth, wallHeight), SolidOrder);
+            GameObject right = Tiled(level, "Wall Right", "brick_tile", new Vector2(rightEdge + wallWidth * 0.5f, wallBottom), new Vector2(wallWidth, wallHeight), SolidOrder);
             Box(right, new Vector2(wallWidth, wallHeight), new Vector2(0f, wallHeight * 0.5f));
+        }
+
+        /// <summary>
+        /// A solid ceiling over the whole room, capping the end walls too: a left end piece, a middle that tiles
+        /// across, and a right end piece. One collider covers the lot.
+        /// </summary>
+        private static void BuildCeiling(Transform level)
+        {
+            float floorWidth = Units(192f) * GroundTiles;
+            float wallWidth = WallWidth;
+            float endWidth = Units(32f);
+            float thickness = Units(32f);
+            float left = GroundCentreX - floorWidth * 0.5f - wallWidth;   // outer edge of the left wall
+            float right = GroundCentreX + floorWidth * 0.5f + wallWidth;  // outer edge of the right wall
+
+            var ceiling = new GameObject("Ceiling");
+            ceiling.transform.SetParent(level, false);
+            Box(ceiling, new Vector2(right - left, thickness), new Vector2((left + right) * 0.5f, CeilingBottomY + thickness * 0.5f));
+
+            Plain(ceiling.transform, "Ceiling left", "ceiling_L", new Vector2(left, CeilingBottomY), SolidOrder);
+            Tiled(ceiling.transform, "Ceiling middle", "ceiling_mid", new Vector2(left + endWidth, CeilingBottomY),
+                new Vector2(right - left - 2f * endWidth, thickness), SolidOrder);
+            Plain(ceiling.transform, "Ceiling right", "ceiling_R", new Vector2(right - endWidth, CeilingBottomY), SolidOrder);
         }
 
         /// <summary>
@@ -204,7 +242,7 @@ namespace KinkedFury.EditorTools
             // A tall wall (3.6, taller than the 2.75 jump) with a target behind it. Ledges lead up onto its cap
             // so it never blocks the way; the target behind it rewards a tall, arcing shape from the ground.
             float wallWidth = Units(96f);
-            GameObject wall = Tiled(level, "Tall wall", "brick_block", new Vector2(60f, 0f), new Vector2(wallWidth, 3.3f), SolidOrder);
+            GameObject wall = Tiled(level, "Tall wall", "brick_tile", new Vector2(60f, 0f), new Vector2(wallWidth, 3.3f), SolidOrder);
             Box(wall, new Vector2(wallWidth, 3.3f), new Vector2(0f, 1.65f));
             Ledge(level, "ledge_plain_long", 60f, 3.6f);     // the wall's cap
             Ledge(level, "ledge_plain_short", 53.5f, 1.8f);  // a step up to the cap
@@ -268,7 +306,7 @@ namespace KinkedFury.EditorTools
             float width = Units(192f) * GroundTiles;
             var serialized = new SerializedObject(follow);
             serialized.FindProperty("boundsMin").vector2Value = new Vector2(GroundCentreX - width * 0.5f, -3.5f);
-            serialized.FindProperty("boundsMax").vector2Value = new Vector2(GroundCentreX + width * 0.5f, 16f);
+            serialized.FindProperty("boundsMax").vector2Value = new Vector2(GroundCentreX + width * 0.5f, CeilingTopY);
             serialized.ApplyModifiedPropertiesWithoutUndo();
         }
     }

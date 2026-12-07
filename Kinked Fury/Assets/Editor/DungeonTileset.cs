@@ -18,6 +18,7 @@ namespace KinkedFury.EditorTools
 
         private static readonly Vector2 TopCentre = new Vector2(0.5f, 1f);
         private static readonly Vector2 BottomCentre = new Vector2(0.5f, 0f);
+        private static readonly Vector2 BottomLeft = new Vector2(0f, 0f);
 
         private struct Piece
         {
@@ -44,8 +45,14 @@ namespace KinkedFury.EditorTools
                 P("ledge_moss_long", 416, 288, 118, 32, TopCentre),
                 P("ledge_plain_short", 416, 320, 54, 32, TopCentre),
                 P("ledge_plain_long", 416, 352, 118, 32, TopCentre),
-                // Plain dark brick wall.
-                P("brick_block", 832, 448, 96, 128, BottomCentre),
+                // Ceiling beam, cut into a left end, a right end and a middle that tiles sideways (dark above,
+                // cobbled underside). Pivots are the bottom left so each can be placed by its left edge.
+                P("ceiling_L", 32, 32, 32, 32, BottomLeft),
+                P("ceiling_mid", 64, 32, 192, 32, BottomLeft),
+                P("ceiling_R", 256, 32, 32, 32, BottomLeft),
+                // Seamless brick wall tile: the clean interior of the brick block (its outer rows and columns are a
+                // darker frame that showed as seams). Repeats in both directions; bottom centre pivot.
+                P("brick_tile", 848, 467, 64, 32, BottomCentre),
                 // Doorways (the first has a gold edge).
                 P("door_gold", 64, 416, 64, 96, BottomCentre),
                 P("door_plain", 160, 416, 64, 96, BottomCentre),
