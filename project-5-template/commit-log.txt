@@ -1,3 +1,54 @@
+commit 5bfcc122a40ed967dc32cc5befcd5383bf1f5f3e
+Author: Jack Lepien
+Date:   2026-12-06 20:36:30 -0600
+
+    Play the whip throw animation during whip swings
+    
+    WhipAttack reports its swing phase through a new ISwingPose interface and
+    PlayerAnimator plays the throw frames in step with it: four frames while the
+    whip extends (the last held while it stays out), two while it retracts. The
+    Hand follows the fist in each frame so the whip starts from it. The throw
+    shows while idle or running; jump, rise and fall frames still play in the air.
+    
+    Add EditMode tests for the frame choice and PlayMode tests for the ground,
+    running, hand and air cases. This completes the player animations: idle, run,
+    jump, rise, fall, landing and whip throw.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit 3311309302e7b9281437c2bd980833cc499dc61e
+Author: Jack Lepien
+Date:   2026-12-06 20:36:30 -0600
+
+    Add whip throw sprite sheet and fix player sprite scale
+    
+    Add the 6-frame whip throw sheet. The AI-generated strip (kept in ArtSource/)
+    is downscaled and edited by Tools/build_whip_throw_sheet.py: a clearer
+    wind-up frame, hips that follow the lean, and trailing hair.
+    
+    Fix the player sheets' import scale: their .meta files still said 30 pixels
+    per unit, not the 23 the pixel-perfect camera and the 2-unit collider expect,
+    so pixels would have scaled unevenly. All four sheets are now 23, Point
+    filtered.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit a233c43e0a3dbfb9c732ad1aa3ddded13c28db17
+Author: Jack Lepien
+Date:   2026-12-06 19:35:55 -0600
+
+    Add transcript for project audit and Spearwoman sprites session
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit 02bfe63739ad89974162e6c7835340b54ff947f5
+Author: Jack Lepien
+Date:   2026-12-06 19:07:31 -0600
+
+    Update commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
 commit 243c996e99c4d68c9f4e7035d826d9b653c9ae81
 Author: Jack Lepien
 Date:   2026-12-06 19:07:24 -0600
