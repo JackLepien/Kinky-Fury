@@ -1,3 +1,40 @@
+commit 5246d928df539eff0d8c6583123b1534a3dd0eb9
+Author: Jack Lepien
+Date:   2026-12-06 21:08:06 -0600
+
+    Add transcript for whip animation and Level 1 session
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit 148501bd9b3c8efeb4c982bc91c2b87e29c9edf2
+Author: Jack Lepien
+Date:   2026-12-06 21:07:41 -0600
+
+    Add Level 1: one long room built from the dungeon tileset
+    
+    Kinked Fury > Create or Update Level 1 copies ControllerTest into Level1 and
+    builds the room: a cobbled floor, a staircase of ledges, a tall wall with a
+    target behind it, three TestDummy enemy spots (melee, flying, ranged), torch
+    and pillar scenery, and an exit door that shows LEVEL COMPLETE. The tileset is
+    sliced into named pieces with Point filtering at 23 pixels per unit. Also point
+    the player sheet scripts at Assets/Art/Player, and credit the level art.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit b6f6a14ce3d82c678eb1ddcb51ab5553df565001
+Author: Jack Lepien
+Date:   2026-12-06 21:00:35 -0600
+
+    Added New Art Assets
+
+commit 7ae3e9a28bd88f617e72132406e8f7d01d0ac4da
+Author: Jack Lepien
+Date:   2026-12-06 20:36:36 -0600
+
+    Update commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
 commit 5bfcc122a40ed967dc32cc5befcd5383bf1f5f3e
 Author: Jack Lepien
 Date:   2026-12-06 20:36:30 -0600
