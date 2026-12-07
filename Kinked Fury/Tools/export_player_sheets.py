@@ -1,4 +1,4 @@
-"""Re-cuts the player sprite sheets from Assets/Art/Spearwoman-Sheet_NOSPEAR.psd.
+"""Re-cuts the player sprite sheets from Assets/Art/Player/Spearwoman-Sheet_NOSPEAR.psd.
 
 Run after editing the PSD:  python Tools/export_player_sheets.py   (from the 'Kinked Fury' folder)
 Needs:  pip install pillow numpy psd-tools
@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image
 from psd_tools import PSDImage
 
-PSD = 'Assets/Art/Spearwoman-Sheet_NOSPEAR.psd'
+PSD = 'Assets/Art/Player/Spearwoman-Sheet_NOSPEAR.psd'
 CELL_W, CELL_H = 128, 115
 OUT = 64
 FEET_Y, BODY_X = 99, 55
@@ -40,5 +40,5 @@ for name, cells in SHEETS.items():
         if xs.min() < left or xs.max() >= left + OUT or ys.min() < top or ys.max() >= top + OUT:
             raise SystemExit(f'{name} frame {i} (PSD row {row + 1}, column {col + 1}) does not fit the 64x64 cell')
         sheet.paste(cell.crop((left, top, left + OUT, top + OUT)), (i * OUT, 0))
-    sheet.save(f'Assets/Art/spearwoman_{name}_64px.png')
+    sheet.save(f'Assets/Art/Player/spearwoman_{name}_64px.png')
     print('wrote', name, len(cells), 'frames')

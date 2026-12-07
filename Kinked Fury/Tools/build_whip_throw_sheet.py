@@ -1,4 +1,4 @@
-"""Builds Assets/Art/spearwoman_whip_64px.png from the AI-generated 8x strip in ArtSource/.
+"""Builds Assets/Art/Player/spearwoman_whip_64px.png from the AI-generated 8x strip in ArtSource/.
 
 Run from the 'Kinked Fury' folder:  python Tools/build_whip_throw_sheet.py   (needs pillow, numpy)
 
@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image
 
 SRC = 'ArtSource/spearwoman_whip_throw_8x_transparent.png'
-DST = 'Assets/Art/spearwoman_whip_64px.png'
+DST = 'Assets/Art/Player/spearwoman_whip_64px.png'
 CELL = 64
 COLOURS = {  # letter -> colour, all taken from the player sheets' palette
     'A': '4e7ac7', 'F': 'eec39a', 'G': 'd4ad89', 'H': 'b8997b', 'J': '79553d',

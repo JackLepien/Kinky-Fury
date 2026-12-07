@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: a35cd6fca9dc22e4e81a74b6839657cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2107024036005923480
+    second: Dark Gothic Pixel-Art Asset Sheet_0
+  - first:
+      213: -533295550977126406
+    second: Dark Gothic Pixel-Art Asset Sheet_1
+  - first:
+      213: 2208236600487335000
+    second: Dark Gothic Pixel-Art Asset Sheet_2
+  - first:
+      213: 8644499158871336677
+    second: Dark Gothic Pixel-Art Asset Sheet_3
+  - first:
+      213: 5974014160078527723
+    second: Dark Gothic Pixel-Art Asset Sheet_4
+  - first:
+      213: 4459803106935587186
+    second: Dark Gothic Pixel-Art Asset Sheet_5
+  - first:
+      213: -3813488693870368616
+    second: Dark Gothic Pixel-Art Asset Sheet_6
+  - first:
+      213: 3750080277859803531
+    second: Dark Gothic Pixel-Art Asset Sheet_7
+  - first:
+      213: 1394573871748423672
+    second: Dark Gothic Pixel-Art Asset Sheet_8
+  - first:
+      213: -7276201841919847530
+    second: Dark Gothic Pixel-Art Asset Sheet_9
+  - first:
+      213: 8859915845163763238
+    second: Dark Gothic Pixel-Art Asset Sheet_10
+  - first:
+      213: -4719027255958198032
+    second: Dark Gothic Pixel-Art Asset Sheet_11
+  - first:
+      213: 4818652621810603173
+    second: Dark Gothic Pixel-Art Asset Sheet_12
+  - first:
+      213: -9002206943395846633
+    second: Dark Gothic Pixel-Art Asset Sheet_13
+  - first:
+      213: 8522650936750533775
+    second: Dark Gothic Pixel-Art Asset Sheet_14
+  - first:
+      213: 5493771627178893614
+    second: Dark Gothic Pixel-Art Asset Sheet_15
+  - first:
+      213: 3220991100903539753
+    second: Dark Gothic Pixel-Art Asset Sheet_16
+  - first:
+      213: -5927609661648544349
+    second: Dark Gothic Pixel-Art Asset Sheet_17
+  - first:
+      213: 6744389364732941403
+    second: Dark Gothic Pixel-Art Asset Sheet_18
+  - first:
+      213: -3879156638289968827
+    second: Dark Gothic Pixel-Art Asset Sheet_19
+  - first:
+      213: 5087061124806344868
+    second: Dark Gothic Pixel-Art Asset Sheet_20
+  - first:
+      213: -1777250040354287886
+    second: Dark Gothic Pixel-Art Asset Sheet_21
+  - first:
+      213: 7546868223146734388
+    second: Dark Gothic Pixel-Art Asset Sheet_22
+  - first:
+      213: -4059587248360041998
+    second: Dark Gothic Pixel-Art Asset Sheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 802
+        width: 145
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86538a08dc852c2e0800000000000000
+      internalID: -2107024036005923480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 815
+        width: 99
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff46bb958a5998f0800000000000000
+      internalID: -533295550977126406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 809
+        width: 160
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85450180d7b35ae10800000000000000
+      internalID: 2208236600487335000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 813
+        width: 161
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e660b93f2e67f770800000000000000
+      internalID: 8644499158871336677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 829
+        width: 122
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec52a61a36f7e250800000000000000
+      internalID: 5974014160078527723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 816
+        width: 146
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2714415fb4764ed30800000000000000
+      internalID: 4459803106935587186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 814
+        width: 179
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89863e6dc34c31bc0800000000000000
+      internalID: -3813488693870368616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 812
+        width: 123
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b812809d426fa0430800000000000000
+      internalID: 3750080277859803531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 813
+        width: 111
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff1b9e2c858a5310800000000000000
+      internalID: 1394573871748423672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 813
+        width: 199
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693135ac9fcb50b90800000000000000
+      internalID: -7276201841919847530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 815
+        width: 76
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62647d2f48eb4fa70800000000000000
+      internalID: 8859915845163763238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 811
+        width: 161
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8a93396b5a28eb0800000000000000
+      internalID: -4719027255958198032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 767
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4960b770b4fd240800000000000000
+      internalID: 4818652621810603173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 785
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716e5501b7cb11380800000000000000
+      internalID: -9002206943395846633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 701
+        width: 126
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c6aad3fd9864670800000000000000
+      internalID: 8522650936750533775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 698
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e212e1b003ccd3c40800000000000000
+      internalID: 5493771627178893614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 699
+        width: 99
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924cc0a375243bc20800000000000000
+      internalID: 3220991100903539753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 694
+        width: 249
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3add3462b66ecbda0800000000000000
+      internalID: -5927609661648544349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 685
+        width: 115
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5454d7d462e89d50800000000000000
+      internalID: 6744389364732941403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 708
+        width: 424
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541c0a217977a2ac0800000000000000
+      internalID: -3879156638289968827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 702
+        width: 85
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a008cef32fd89640800000000000000
+      internalID: 5087061124806344868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1521
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe42ab2180f557e0800000000000000
+      internalID: -1777250040354287886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 698
+        width: 181
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4333857f9acdbb860800000000000000
+      internalID: 7546868223146734388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Gothic Pixel-Art Asset Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 17
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f15bcef7e279a7c0800000000000000
+      internalID: -4059587248360041998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dark Gothic Pixel-Art Asset Sheet_0: -2107024036005923480
+      Dark Gothic Pixel-Art Asset Sheet_1: -533295550977126406
+      Dark Gothic Pixel-Art Asset Sheet_10: 8859915845163763238
+      Dark Gothic Pixel-Art Asset Sheet_11: -4719027255958198032
+      Dark Gothic Pixel-Art Asset Sheet_12: 4818652621810603173
+      Dark Gothic Pixel-Art Asset Sheet_13: -9002206943395846633
+      Dark Gothic Pixel-Art Asset Sheet_14: 8522650936750533775
+      Dark Gothic Pixel-Art Asset Sheet_15: 5493771627178893614
+      Dark Gothic Pixel-Art Asset Sheet_16: 3220991100903539753
+      Dark Gothic Pixel-Art Asset Sheet_17: -5927609661648544349
+      Dark Gothic Pixel-Art Asset Sheet_18: 6744389364732941403
+      Dark Gothic Pixel-Art Asset Sheet_19: -3879156638289968827
+      Dark Gothic Pixel-Art Asset Sheet_2: 2208236600487335000
+      Dark Gothic Pixel-Art Asset Sheet_20: 5087061124806344868
+      Dark Gothic Pixel-Art Asset Sheet_21: -1777250040354287886
+      Dark Gothic Pixel-Art Asset Sheet_22: 7546868223146734388
+      Dark Gothic Pixel-Art Asset Sheet_23: -4059587248360041998
+      Dark Gothic Pixel-Art Asset Sheet_3: 8644499158871336677
+      Dark Gothic Pixel-Art Asset Sheet_4: 5974014160078527723
+      Dark Gothic Pixel-Art Asset Sheet_5: 4459803106935587186
+      Dark Gothic Pixel-Art Asset Sheet_6: -3813488693870368616
+      Dark Gothic Pixel-Art Asset Sheet_7: 3750080277859803531
+      Dark Gothic Pixel-Art Asset Sheet_8: 1394573871748423672
+      Dark Gothic Pixel-Art Asset Sheet_9: -7276201841919847530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

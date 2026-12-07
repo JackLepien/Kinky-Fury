@@ -6,7 +6,7 @@ namespace KinkedFury.EditorTools
     /// <summary>
     /// The player's sprite sheets and which frames each animation state plays.
     ///
-    /// The sheets are cut from rows of Assets/Art/Spearwoman-Sheet_NOSPEAR.psd (a 128x115 grid) into 64x64 cells
+    /// The sheets are cut from rows of Assets/Art/Player/Spearwoman-Sheet_NOSPEAR.psd (a 128x115 grid) into 64x64 cells
     /// with the feet 3 px above the cell bottom and the body centred, so one shared pivot at the feet keeps the
     /// character from jittering between frames:
     ///   spearwoman_idle_64px  PSD row 1 (8 frames)
@@ -81,7 +81,7 @@ namespace KinkedFury.EditorTools
             return offsets;
         }
 
-        private static string PathOf(string sheet) => $"Assets/Art/{sheet}.png";
+        private static string PathOf(string sheet) => $"Assets/Art/Player/{sheet}.png";
 
         /// <summary>
         /// Frames of one animation state in order, or an empty array if its sheet is missing or not sliced.
