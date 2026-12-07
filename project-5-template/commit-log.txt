@@ -1,3 +1,26 @@
+commit 9a653d7f240a60ac93aab28f0f909d226dbcc8fa
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Dec 7 00:28:39 2026 -0600
+
+    Add enemies (slime, eye, wizard sprites), patrol, health and hitboxes, player hurt and death
+    
+    Import the enemy sprite sheets with Point filtering and set up clip-based
+    animations and prefabs. The slime and eye patrol, take whip damage, hurt and
+    die (the eye falls as it dies), and hurt the player on contact with knockback
+    and a pause. The player gets hurt and death animations from the last PSD rows,
+    a PlayerHealth component and a 0.75 s hurt pose. Includes tests, the session
+    transcript and the updated credits.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+commit d19a71d739b2007808147ab4807c3470314dd697
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Sun Dec 6 22:56:16 2026 -0600
+
+    Update commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
 commit f16c74a8fc797f4054ac00b93234353eb4fa2f7d
 Author: Jack Lepien <jacklepien@gmail.com>
 Date:   Sun Dec 6 22:56:16 2026 -0600
