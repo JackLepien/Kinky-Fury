@@ -15,7 +15,7 @@ namespace KinkedFury.Whip
     /// PlayerMover or PlayerController on the same object if there is one (so the whip faces the way the sprite
     /// does); otherwise A/D (or arrow keys) just set facing.
     /// </summary>
-    public class WhipAttack : MonoBehaviour
+    public class WhipAttack : MonoBehaviour, ISwingPose
     {
         [Header("References")]
         [Tooltip("Prototype source: swings the tester's latest drawing. Ignored when a Loadout Source is set.")]
@@ -109,6 +109,12 @@ namespace KinkedFury.Whip
         /// <summary>True from the moment a swing starts until the whip has fully retracted.</summary>
         public bool IsSwinging => swinging;
 
+        /// <summary>The swing's current phase (None between swings); the player's animation follows it.</summary>
+        public SwingPhase Phase { get; private set; }
+
+        /// <summary>Progress through the current phase by time, 0 to 1 (not eased).</summary>
+        public float PhaseProgress { get; private set; }
+
         private void Update()
         {
             ReadInput();
@@ -189,15 +195,22 @@ namespace KinkedFury.Whip
             if (extending)
             {
                 fraction = extendCurve.Evaluate(elapsed / sweepTime);
+                Phase = SwingPhase.Extending;
+                PhaseProgress = elapsed / sweepTime;
             }
             else if (elapsed < sweepTime + holdTime)
             {
                 fraction = 1f;
+                Phase = SwingPhase.Holding;
+                PhaseProgress = (elapsed - sweepTime) / holdTime;
             }
             else
             {
-                fraction = retractCurve.Evaluate((elapsed - sweepTime - holdTime) / retract);
+                float retractProgress = (elapsed - sweepTime - holdTime) / retract;
+                fraction = retractCurve.Evaluate(retractProgress);
                 canHit = hitWhileRetracting;
+                Phase = SwingPhase.Retracting;
+                PhaseProgress = retractProgress;
             }
             fraction = Mathf.Clamp01(fraction);
             List<Vector2> visibleLocal = WhipSweep.VisiblePrefix(shape.LocalPoints, fraction);
@@ -287,6 +300,8 @@ namespace KinkedFury.Whip
         private void EndSwing()
         {
             swinging = false;
+            Phase = SwingPhase.None;
+            PhaseProgress = 0f;
             foreach (LineRenderer zoneLine in zoneLines) zoneLine.positionCount = 0;
             worldCenters.Clear();
         }

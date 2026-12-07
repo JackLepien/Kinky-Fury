@@ -334,12 +334,28 @@ MonoBehaviour:
   - {fileID: 3692803154130099706, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
   landing:
   - {fileID: 5907707612092206390, guid: bd78151c96863de1064ab4d2fcff0983, type: 3}
+  whip:
+  - {fileID: 4220803300960701541, guid: a971b75d4cd2ce96c2dbea0726f85ee9, type: 3}
+  - {fileID: 1944686911256396485, guid: a971b75d4cd2ce96c2dbea0726f85ee9, type: 3}
+  - {fileID: 7205164745336082626, guid: a971b75d4cd2ce96c2dbea0726f85ee9, type: 3}
+  - {fileID: 8625870518935780822, guid: a971b75d4cd2ce96c2dbea0726f85ee9, type: 3}
+  - {fileID: 1808809833024497645, guid: a971b75d4cd2ce96c2dbea0726f85ee9, type: 3}
+  - {fileID: 5553223845203768966, guid: a971b75d4cd2ce96c2dbea0726f85ee9, type: 3}
   idleFps: 8
   runFps: 12
   jumpFps: 16
   riseFps: 10
   fallFps: 10
   landingFps: 16
+  whipExtendFrames: 4
+  hand: {fileID: 479332267}
+  whipHandOffsets:
+  - {x: 0.3478, y: 0.6957}
+  - {x: 0.4348, y: 0.3478}
+  - {x: 0.7391, y: 0.5652}
+  - {x: 0.9565, y: 0.413}
+  - {x: 0.6957, y: 0.2826}
+  - {x: 0.3913, y: 0.0}
   moveThreshold: 0.1
   verticalThreshold: 0.5
 --- !u!212 &194569344

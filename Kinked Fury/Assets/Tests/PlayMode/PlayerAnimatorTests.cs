@@ -26,7 +26,25 @@ namespace KinkedFury.Tests
             public Vector2 Velocity => CurrentVelocity;
         }
 
+        private class FakeSwing : MonoBehaviour, ISwingPose
+        {
+            public SwingPhase CurrentPhase;
+            public float CurrentProgress;
+
+            public SwingPhase Phase => CurrentPhase;
+            public float PhaseProgress => CurrentProgress;
+        }
+
+        private static readonly Vector2[] FistOffsets =
+        {
+            new Vector2(0.3f, 0.7f), new Vector2(0.4f, 0.3f), new Vector2(0.7f, 0.6f),
+            new Vector2(1f, 0.4f), new Vector2(0.7f, 0.3f), new Vector2(0.4f, 0f),
+        };
+        private static readonly Vector3 RestHand = new Vector3(0.43f, 0f, 0f);
+
         private GameObject root;
+        private FakeSwing swing;
+        private Transform hand;
         private FakeMotion motion;
         private PlayerAnimator animator;
         private SpriteRenderer spriteRenderer;
@@ -38,6 +56,10 @@ namespace KinkedFury.Tests
             root = new GameObject("Player");
             root.SetActive(false); // wire everything before Awake runs
             motion = root.AddComponent<FakeMotion>();
+            swing = root.AddComponent<FakeSwing>();
+            hand = new GameObject("Hand").transform;
+            hand.SetParent(root.transform, false);
+            hand.localPosition = RestHand;
 
             var visual = new GameObject("Visual");
             visual.transform.SetParent(root.transform, false);
@@ -46,9 +68,11 @@ namespace KinkedFury.Tests
             animator = visual.AddComponent<PlayerAnimator>();
             foreach (string state in new[] { "idle", "run", "jump", "rise", "fall", "landing" })
             {
-                typeof(PlayerAnimator).GetField(state, BindingFlags.NonPublic | BindingFlags.Instance)
-                    .SetValue(animator, MakeFrames(state));
+                SetField(state, MakeFrames(state, 4));
             }
+            SetField("whip", MakeFrames("whip", 6)); // four frames for the extension, two for the retraction
+            SetField("hand", hand);
+            SetField("whipHandOffsets", FistOffsets);
             visual.SetActive(true);
             root.SetActive(true);
         }
@@ -61,10 +85,15 @@ namespace KinkedFury.Tests
             foreach (Texture2D texture in textures) Object.DestroyImmediate(texture);
         }
 
-        /// <summary>Four distinct, named stand-in frames per animation.</summary>
-        private Sprite[] MakeFrames(string state)
+        private void SetField(string name, object value)
         {
-            var frames = new Sprite[4];
+            typeof(PlayerAnimator).GetField(name, BindingFlags.NonPublic | BindingFlags.Instance).SetValue(animator, value);
+        }
+
+        /// <summary>Distinct, named stand-in frames for an animation.</summary>
+        private Sprite[] MakeFrames(string state, int count)
+        {
+            var frames = new Sprite[count];
             for (int i = 0; i < frames.Length; i++)
             {
                 var texture = new Texture2D(2, 2);
@@ -192,6 +221,80 @@ namespace KinkedFury.Tests
             yield return null;
             yield return null;
             Assert.AreEqual(PlayerAnimState.Run, animator.State);
+        }
+
+        [UnityTest]
+        public IEnumerator WhipSwing_OnTheGround_ShowsTheThrowFramesInStepWithThePhases()
+        {
+            yield return null;
+            Stand();
+
+            swing.CurrentPhase = SwingPhase.Extending;
+            swing.CurrentProgress = 0f;
+            yield return null;
+            Assert.AreEqual("whip_0", spriteRenderer.sprite.name, "wind-up as the swing starts");
+
+            swing.CurrentProgress = 0.6f;
+            yield return null;
+            Assert.AreEqual("whip_2", spriteRenderer.sprite.name);
+
+            swing.CurrentPhase = SwingPhase.Holding;
+            swing.CurrentProgress = 0.5f;
+            yield return null;
+            Assert.AreEqual("whip_3", spriteRenderer.sprite.name, "fully extended while the whip is out");
+
+            swing.CurrentPhase = SwingPhase.Retracting;
+            swing.CurrentProgress = 0.2f;
+            yield return null;
+            Assert.AreEqual("whip_4", spriteRenderer.sprite.name);
+            swing.CurrentProgress = 0.8f;
+            yield return null;
+            Assert.AreEqual("whip_5", spriteRenderer.sprite.name);
+
+            swing.CurrentPhase = SwingPhase.None;
+            yield return null;
+            StringAssert.StartsWith("idle_", spriteRenderer.sprite.name, "back to the normal animation when the swing ends");
+        }
+
+        [UnityTest]
+        public IEnumerator WhipSwing_WhileRunning_ShowsTheThrow_AndFacingStillMirrorsIt()
+        {
+            yield return null;
+            RunLeft();
+            swing.CurrentPhase = SwingPhase.Holding;
+            yield return new WaitForSeconds(0.1f);
+            Assert.AreEqual("whip_3", spriteRenderer.sprite.name);
+            Assert.IsTrue(spriteRenderer.flipX);
+        }
+
+        [UnityTest]
+        public IEnumerator WhipSwing_MovesTheHandToTheFist_AndBackToRest()
+        {
+            yield return null;
+            Stand();
+
+            swing.CurrentPhase = SwingPhase.Holding;
+            yield return null;
+            Assert.AreEqual(FistOffsets[3].x, hand.localPosition.x, 0.0001f);
+            Assert.AreEqual(FistOffsets[3].y, hand.localPosition.y, 0.0001f);
+
+            swing.CurrentPhase = SwingPhase.None;
+            yield return null;
+            Assert.AreEqual(RestHand.x, hand.localPosition.x, 0.0001f);
+            Assert.AreEqual(RestHand.y, hand.localPosition.y, 0.0001f);
+        }
+
+        [UnityTest]
+        public IEnumerator WhipSwing_InTheAir_KeepsTheAirAnimation_AndTheHandAtRest()
+        {
+            yield return null;
+            motion.Grounded = false;
+            motion.CurrentVelocity = new Vector2(0f, -6f);
+            swing.CurrentPhase = SwingPhase.Holding;
+            yield return null;
+            yield return null;
+            StringAssert.StartsWith("fall_", spriteRenderer.sprite.name);
+            Assert.AreEqual(RestHand.x, hand.localPosition.x, 0.0001f);
         }
 
         [UnityTest]

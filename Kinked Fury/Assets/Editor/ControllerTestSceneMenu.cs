@@ -124,7 +124,7 @@ namespace KinkedFury.EditorTools
             if (animator == null) animator = visual.gameObject.AddComponent<PlayerAnimator>();
 
             var serialized = new SerializedObject(animator);
-            foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing" })
+            foreach (string row in new[] { "idle", "run", "jump", "rise", "fall", "landing", "whip" })
             {
                 SetSprites(serialized.FindProperty(row), PlayerSpriteSheets.Load(row));
             }
@@ -203,6 +203,16 @@ namespace KinkedFury.EditorTools
             if (attack == null) attack = playerObject.AddComponent<WhipAttack>();
             SetReference(attack, "hand", hand);
             SetReference(attack, "loadoutSource", holder);
+
+            // The player's throw animation moves the Hand to the fist, so the whip starts from it.
+            PlayerAnimator animator = playerObject.GetComponentInChildren<PlayerAnimator>();
+            SetReference(animator, "hand", hand);
+            var animatorObject = new SerializedObject(animator);
+            SerializedProperty handOffsets = animatorObject.FindProperty("whipHandOffsets");
+            Vector2[] offsets = PlayerSpriteSheets.WhipHandOffsets();
+            handOffsets.arraySize = offsets.Length;
+            for (int i = 0; i < offsets.Length; i++) handOffsets.GetArrayElementAtIndex(i).vector2Value = offsets[i];
+            animatorObject.ApplyModifiedPropertiesWithoutUndo();
 
             WhipDrawingMenu menu = Object.FindFirstObjectByType<WhipDrawingMenu>();
             if (menu == null) menu = new GameObject("Whip Drawing Menu").AddComponent<WhipDrawingMenu>();

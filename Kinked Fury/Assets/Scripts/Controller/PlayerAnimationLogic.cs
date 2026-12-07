@@ -95,6 +95,29 @@ namespace KinkedFury.Controller
         }
 
         /// <summary>
+        /// Index of the arm pose to show during a whip swing. The first <paramref name="extendFrames"/> frames play
+        /// across the extension and the last of them is held while the whip stays out; the remaining frames play
+        /// across the retraction.
+        /// </summary>
+        public static int WhipFrameIndex(SwingPhase phase, float progress, int frameCount, int extendFrames)
+        {
+            if (frameCount <= 0) return 0;
+            extendFrames = Mathf.Clamp(extendFrames, 1, frameCount);
+            int retractFrames = frameCount - extendFrames;
+            progress = Mathf.Clamp01(progress);
+            switch (phase)
+            {
+                case SwingPhase.Extending:
+                    return Mathf.Min(Mathf.FloorToInt(progress * extendFrames), extendFrames - 1);
+                case SwingPhase.Retracting:
+                    if (retractFrames == 0) return extendFrames - 1;
+                    return extendFrames + Mathf.Min(Mathf.FloorToInt(progress * retractFrames), retractFrames - 1);
+                default: // holding, or no swing: the fully extended pose
+                    return extendFrames - 1;
+            }
+        }
+
+        /// <summary>
         /// Index of the frame to show <paramref name="time"/> seconds into an animation. Looping animations wrap;
         /// one-shot animations hold their last frame.
         /// </summary>

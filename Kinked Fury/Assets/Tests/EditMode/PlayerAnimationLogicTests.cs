@@ -213,6 +213,45 @@ namespace KinkedFury.Tests
             Assert.AreEqual(3, PlayerAnimationLogic.FrameIndex(5f, 10f, 4, false));
         }
 
+        // ---------- whip pose ----------
+
+        [Test]
+        public void WhipFrame_Extending_StepsThroughTheFirstFrames()
+        {
+            // Six frames, four of them for the extension: each gets a quarter of it.
+            Assert.AreEqual(0, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 0f, 6, 4));
+            Assert.AreEqual(1, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 0.3f, 6, 4));
+            Assert.AreEqual(2, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 0.6f, 6, 4));
+            Assert.AreEqual(3, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 0.8f, 6, 4));
+            Assert.AreEqual(3, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 1f, 6, 4), "the end of the phase stays in range");
+        }
+
+        [Test]
+        public void WhipFrame_Holding_KeepsTheFullyExtendedPose()
+        {
+            Assert.AreEqual(3, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Holding, 0f, 6, 4));
+            Assert.AreEqual(3, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Holding, 0.9f, 6, 4));
+        }
+
+        [Test]
+        public void WhipFrame_Retracting_PlaysTheRemainingFrames()
+        {
+            Assert.AreEqual(4, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Retracting, 0f, 6, 4));
+            Assert.AreEqual(4, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Retracting, 0.4f, 6, 4));
+            Assert.AreEqual(5, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Retracting, 0.6f, 6, 4));
+            Assert.AreEqual(5, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Retracting, 1f, 6, 4));
+        }
+
+        [Test]
+        public void WhipFrame_BadInputs_StayInRange()
+        {
+            Assert.AreEqual(0, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 0.5f, 0, 4), "no frames");
+            Assert.AreEqual(3, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Retracting, 0.5f, 4, 4), "no retract frames: hold the last");
+            Assert.AreEqual(0, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 0.9f, 4, 0), "extend count below one");
+            Assert.AreEqual(3, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, 5f, 4, 9), "progress and extend count too big");
+            Assert.AreEqual(0, PlayerAnimationLogic.WhipFrameIndex(SwingPhase.Extending, -1f, 6, 4), "negative progress");
+        }
+
         [Test]
         public void FrameIndex_BadInputs_StayInRange()
         {
