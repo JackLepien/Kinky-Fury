@@ -1,3 +1,31 @@
+commit dd10ce72926f3f320ef48ecd57b535674144ff73
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Thu Dec 10 14:59:05 2026 -0600
+
+    Finish Kinked Fury project breakdown
+    
+    Add the illustrated Markdown breakdown, verified PDF export, and session transcript.
+
+commit 02f94977c4a6af5f8fc5ff900c11a50479358d4a
+Author: JackLepien <jacklepien@gmail.com>
+Date:   Mon Dec 7 16:49:02 2026 -0600
+
+    Added Presentations
+
+commit 7c5c758f495c58492024c8ec6e50dc67120116d9
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Dec 7 02:17:49 2026 -0600
+
+    Code-Complete`
+
+commit da4e9d2ae6f6b2395b808812b34c17d8b6b68e6f
+Author: Jack Lepien <jacklepien@gmail.com>
+Date:   Mon Dec 7 00:49:16 2026 -0600
+
+    Update commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
 commit 1100db5976623d6c3e235931a60a3d174f197ddd
 Author: Jack Lepien <jacklepien@gmail.com>
 Date:   Mon Dec 7 00:49:15 2026 -0600
